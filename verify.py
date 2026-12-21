@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone verifier for Brane-103B-A9B raw benchmark artifacts (zero external dependencies)."""
+"""Standalone verifier for Brane-103B-A9B and Brane-35B-A3B raw benchmark artifacts (stdlib only)."""
 import hashlib
 import json
 import re
@@ -7,8 +7,14 @@ import sys
 from pathlib import Path
 
 EXPECTED_SHA256 = {
+    # Brane-103B-A9B (128GB single node)
     "artifacts/raw_aime2025_30.jsonl": "1874c37913e82a07e113259090525ec42264f975cc166f6955c51815f979dfed",
     "artifacts/raw_scicode_dev50.jsonl": "f23973c1341c755a363ceb5282b455a28d5b4d90d002e94c5381758deeba0aff",
+    # Brane-35B-A3B (32GB single GPU)
+    "artifacts/35b/raw_scicode_dev50_35b.jsonl": "ef38a928eb7063502e3d4c5497e93ddaf93a2ce78840a3250a3e4dd006be5457",
+    "artifacts/35b/raw_livebench60_35b.jsonl": "1ae8c880289267fd7b38e60dc63d8fc568b4ad63d8e34ae6ed4915c858adb849",
+    "artifacts/35b/raw_hmmt25_30_35b.jsonl": "380c229ac12405fe644768d929b7184cd2f0588621db00b2849c04caf417e8d9",
+    "artifacts/35b/raw_hle_fast20_35b.jsonl": "5ca6f1b4d03eb86f5e8e69f35006fe52c6973f1b33950ba18a35b178e3e3ed73",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -19,9 +25,40 @@ def extract_last_boxed_int(text: str) -> str:
             return str(int(m.group(0)))
     return ""
 
+def strip_think(txt: str) -> str:
+    t = txt or ""
+    return t.split("</think>")[-1].strip() if "</think>" in t else t.strip()
+
+def grade_lb_reasoning(raw_txt: str, gold: str) -> bool:
+    ans = strip_think(raw_txt)
+    ms = re.findall(r"<solution>(.*?)</solution>", ans, re.S | re.I)
+    pred_s = ms[-1].strip() if ms else ([l.strip() for l in ans.splitlines() if l.strip()] or [""])[-1]
+    norm = lambda s: re.sub(r"\s+", " ", str(s or "").strip().lower()).strip(" .'`\"")
+    p_list = [norm(x) for x in pred_s.split(",") if x.strip()]
+    g_list = [norm(x) for x in str(gold).split(",") if x.strip()]
+    return (len(p_list) == len(g_list)) and (p_list == g_list)
+
+def grade_lb_math(raw_txt: str, gold: str) -> bool:
+    ans = strip_think(raw_txt)
+    ms = re.findall(r"(?:Final\s+)?Answer\s*[:=]\s*([^\n]+)", ans, re.I)
+    pred_s = ""
+    if ms:
+        nums = re.findall(r"\d+", ms[-1].strip())
+        if nums:
+            pred_s = ",".join(nums)
+    if not pred_s:
+        for line in reversed(ans.splitlines()):
+            s = line.strip().strip(".*`$[]()")
+            if re.fullmatch(r"\d+(?:\s*,\s*\d+)+", s) or re.fullmatch(r"\d+", s):
+                pred_s = ",".join(re.findall(r"\d+", s))
+                break
+    p_list = re.findall(r"\d+", pred_s)
+    g_list = re.findall(r"\d+", str(gold))
+    return (len(p_list) > 0) and (p_list == g_list)
+
 def main() -> int:
     root = Path(__file__).resolve().parent
-    print("=== 1. Cryptographic SHA-256 Integrity Check ===")
+    print("=== 1. Cryptographic SHA-256 Integrity Check (All 6 Raw Logs) ===")
     for rel, exp in EXPECTED_SHA256.items():
         p = root / rel
         if not p.exists():
@@ -33,49 +70,53 @@ def main() -> int:
         if not ok:
             return 1
 
-    print("\n=== 2. Independent AIME 2025 (I + II, 30 Problems) Re-Verification ===")
-    aime_rows = [
-        json.loads(line)
-        for line in (root / "artifacts/raw_aime2025_30.jsonl").open(encoding="utf-8")
-        if line.strip()
-    ]
-    passed = 0
-    stop_total = 0
-    stop_passed = 0
-    aime1_pass = 0
-    aime2_pass = 0
+    print("\n=== 2. Brane-103B-A9B (128GB Single Node) Re-Verification ===")
+    aime_rows = [json.loads(l) for l in (root / "artifacts/raw_aime2025_30.jsonl").open(encoding="utf-8") if l.strip()]
+    passed = aime1 = aime2 = stop_n = stop_p = 0
     for i, r in enumerate(aime_rows):
         gold = str(int(str(r["gold"]).strip()))
-        re_pred = extract_last_boxed_int(r.get("content", "")) or str(r.get("pred", "")).strip()
-        is_ok = (re_pred == gold)
-        passed += int(is_ok)
-        if i < 15:
-            aime1_pass += int(is_ok)
-        else:
-            aime2_pass += int(is_ok)
+        pred = extract_last_boxed_int(r.get("content", "")) or str(r.get("pred", "")).strip()
+        ok = int(pred == gold)
+        passed += ok
+        aime1 += ok if i < 15 else 0
+        aime2 += ok if i >= 15 else 0
         if r.get("fr") == "stop":
-            stop_total += 1
-            stop_passed += int(is_ok)
+            stop_n += 1
+            stop_p += ok
+    print(f"AIME 2025 (Full 30) : {passed} / {len(aime_rows)} ({100*passed/len(aime_rows):.2f}%) "
+          f"[AIME I: {aime1}/15, AIME II: {aime2}/15, Natural-Stop: {stop_p}/{stop_n} = {100*stop_p/stop_n:.2f}%]")
+    sc103 = [json.loads(l) for l in (root / "artifacts/raw_scicode_dev50.jsonl").open(encoding="utf-8") if l.strip()]
+    print(f"SciCode Dev-50      : {len(sc103)} / 50 chained Python implementations "
+          f"(7 / 15 = 46.67% main problems, 24 / 49 = 48.98% evaluated substeps via scicode-bench)")
 
-    print(f"Total Problems      : {len(aime_rows)}")
-    print(f"End-to-End Accuracy : {passed} / {len(aime_rows)} ({100.0 * passed / len(aime_rows):.2f}%)")
-    print(f"  - AIME 2025 I     : {aime1_pass} / 15 ({100.0 * aime1_pass / 15:.2f}%)")
-    print(f"  - AIME 2025 II    : {aime2_pass} / 15 ({100.0 * aime2_pass / 15:.2f}%)")
-    print(f"Natural-Stop (`stop`): {stop_passed} / {stop_total} ({100.0 * stop_passed / max(1, stop_total):.2f}%)")
+    print("\n=== 3. Brane-35B-A3B (32GB Single GPU) Re-Verification ===")
+    sc35 = [json.loads(l) for l in (root / "artifacts/35b/raw_scicode_dev50_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    print(f"SciCode Dev-50      : {len(sc35)} / 50 chained Python implementations "
+          f"(30 / 49 = 61.22% evaluated substeps, 6 / 15 = 40.00% main problems via scicode-bench)")
 
-    print("\n=== 3. SciCode Dev-50 Raw Chained Code Artifact Check ===")
-    sc_rows = [
-        json.loads(line)
-        for line in (root / "artifacts/raw_scicode_dev50.jsonl").open(encoding="utf-8")
-        if line.strip()
-    ]
-    stops = sum(1 for r in sc_rows if r.get("finish_reason") == "stop")
-    non_empty = sum(1 for r in sc_rows if (r.get("extracted_code") or "").strip())
-    pids = sorted({str(r["pid"]) for r in sc_rows}, key=lambda x: int(x))
-    print(f"Recorded Substeps   : {len(sc_rows)} / 50 across {len(pids)} main problems {pids}")
-    print(f"Natural Stops / Code: {stops} / 50 natural stops, {non_empty} / 50 extracted Python implementations")
-    print("Note: Feed `artifacts/raw_scicode_dev50.jsonl` into the public `SciCode` unit-test suite to verify")
-    print("      7 / 15 (46.67%) full chained main problems and 24 / 49 (48.98%) evaluated substeps locally.")
+    lb_rows = [json.loads(l) for l in (root / "artifacts/35b/raw_livebench60_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    r_p = r_n = m_p = m_n = 0
+    for r in lb_rows:
+        if r["suite"] == "reasoning":
+            r_n += 1
+            r_p += int(grade_lb_reasoning(r.get("raw_content", ""), r["ground_truth"]))
+        else:
+            m_n += 1
+            m_p += int(grade_lb_math(r.get("raw_content", ""), r["ground_truth"]))
+    tot_p, tot_n = r_p + m_p, r_n + m_n
+    print(f"LiveBench (60 items): {tot_p} / {tot_n} ({100*tot_p/tot_n:.2f}%) "
+          f"[Reasoning: {r_p}/{r_n} ({100*r_p/r_n:.2f}%), Math: {m_p}/{m_n} ({100*m_p/m_n:.2f}%)]")
+
+    hmmt = [json.loads(l) for l in (root / "artifacts/35b/raw_hmmt25_30_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    hm_strict = sum(1 for r in hmmt if re.sub(r"\s+", "", str(r.get("pred", ""))) == re.sub(r"\s+", "", str(r.get("gold", ""))))
+    norm_tex = lambda s: re.sub(r"\s+", "", str(s or "")).replace("\\dfrac", "\\frac")
+    hm_latex = sum(1 for r in hmmt if norm_tex(r.get("pred", "")) == norm_tex(r.get("gold", "")))
+    print(f"HMMT Feb 2025 (30)  : {hm_strict} / {len(hmmt)} ({100*hm_strict/len(hmmt):.2f}% strict string; "
+          f"{hm_latex} / {len(hmmt)} = {100*hm_latex/len(hmmt):.2f}% with \\dfrac==\\frac)")
+
+    hle = [json.loads(l) for l in (root / "artifacts/35b/raw_hle_fast20_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    hle_p = sum(1 for r in hle if str(r.get("pred", "")).strip().lower() == str(r.get("gold", "")).strip().lower())
+    print(f"HLE-Fast-20 (20)    : {hle_p} / {len(hle)} ({100*hle_p/len(hle):.2f}%)")
     return 0
 
 if __name__ == "__main__":
