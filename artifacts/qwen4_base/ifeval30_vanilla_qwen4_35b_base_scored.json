@@ -1,0 +1,8 @@
+{
+  "label": "vanilla_qwen4_35b_base_sp2",
+  "prompt_strict": "22/30 (73.33%)",
+  "prompt_loose": "23/30 (76.67%)",
+  "inst_strict": "37/45 (82.22%)",
+  "total_tokens": 0,
+  "avg_tokens": 0.0
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone verifier for Brane-103B-A9B and Brane-35B-A3B raw benchmark artifacts (stdlib only)."""
+"""Standalone verifier for Brane-103B-A9B, Brane-35B-A3B, and vanilla Qwen4-35B-A3B baseline artifacts (stdlib only)."""
 import hashlib
 import json
 import re
@@ -15,6 +15,12 @@ EXPECTED_SHA256 = {
     "artifacts/35b/raw_livebench60_35b.jsonl": "1ae8c880289267fd7b38e60dc63d8fc568b4ad63d8e34ae6ed4915c858adb849",
     "artifacts/35b/raw_hmmt25_30_35b.jsonl": "380c229ac12405fe644768d929b7184cd2f0588621db00b2849c04caf417e8d9",
     "artifacts/35b/raw_hle_fast20_35b.jsonl": "5ca6f1b4d03eb86f5e8e69f35006fe52c6973f1b33950ba18a35b178e3e3ed73",
+    # Vanilla Qwen4-35B-A3B base baselines
+    "artifacts/qwen4_base/aime2025_i_vanilla_qwen4_35b_base_16k.json": "5ac9ce818299e0d7edf37c6109cced9c5746f30e311a0847576d1276c351f054",
+    "artifacts/qwen4_base/lcb_hard20_vanilla_qwen4_35b_base_16k.json": "2beae66161a768138b11f9ee679cbce8117ba9e7a446307135ebbfba21a9f549",
+    "artifacts/qwen4_base/lcb_v6_base_qwen4_35b.json": "ac501e9b5b872d5bd1f5ef00618c36cca5baad450f1cc747866157905f2e9bb8",
+    "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base.jsonl": "d6c5d311f9a57921a53a60ee1f6c0ed4d4213f906fd64d3fb7577d96cfbb9893",
+    "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base_scored.json": "2d855de46a6f1f8f32fb99321d2d81201f55443684a4923276876f6567be6498",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -58,7 +64,7 @@ def grade_lb_math(raw_txt: str, gold: str) -> bool:
 
 def main() -> int:
     root = Path(__file__).resolve().parent
-    print("=== 1. Cryptographic SHA-256 Integrity Check (All 6 Raw Logs) ===")
+    print("=== 1. Cryptographic SHA-256 Integrity Check (All 11 Artifacts) ===")
     for rel, exp in EXPECTED_SHA256.items():
         p = root / rel
         if not p.exists():
@@ -117,7 +123,17 @@ def main() -> int:
     hle = [json.loads(l) for l in (root / "artifacts/35b/raw_hle_fast20_35b.jsonl").open(encoding="utf-8") if l.strip()]
     hle_p = sum(1 for r in hle if str(r.get("pred", "")).strip().lower() == str(r.get("gold", "")).strip().lower())
     print(f"HLE-Fast-20 (20)    : {hle_p} / {len(hle)} ({100*hle_p/len(hle):.2f}%)")
+
+    print("\n=== 4. Vanilla Qwen4-35B-A3B Base Baselines ===")
+    ba = json.loads((root / "artifacts/qwen4_base/aime2025_i_vanilla_qwen4_35b_base_16k.json").read_text(encoding="utf-8"))
+    print(f"AIME 2025-I (15)    : {sum(1 for d in ba['details'] if d['ok'])} / {len(ba['details'])} ({ba['acc_pct']:.2f}%, truncated={ba['truncated']})")
+    bl = json.loads((root / "artifacts/qwen4_base/lcb_hard20_vanilla_qwen4_35b_base_16k.json").read_text(encoding="utf-8"))
+    print(f"LCB-Hard (20)       : {sum(1 for d in bl['details'] if d['full'])} / {len(bl['details'])} ({bl['acc_pct']:.2f}%, tc={bl['tc_passed']}/{bl['tc_total']}, truncated={bl['truncated']})")
+    bv6 = json.loads((root / "artifacts/qwen4_base/lcb_v6_base_qwen4_35b.json").read_text(encoding="utf-8"))
+    print(f"LCB v6 (175)        : {sum(1 for d in bv6['results'] if d['passed'])} / {len(bv6['results'])} ({bv6['pass_at_1_pct']:.2f}%, truncated={bv6['truncated']})")
+    bif = json.loads((root / "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base_scored.json").read_text(encoding="utf-8"))
+    print(f"IFEval (30)         : strict={bif['prompt_strict']}, loose={bif['prompt_loose']}, inst_strict={bif['inst_strict']}")
     return 0
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())
