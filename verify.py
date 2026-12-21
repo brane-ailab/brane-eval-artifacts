@@ -21,6 +21,14 @@ EXPECTED_SHA256 = {
     "artifacts/qwen4_base/lcb_v6_base_qwen4_35b.json": "ac501e9b5b872d5bd1f5ef00618c36cca5baad450f1cc747866157905f2e9bb8",
     "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base.jsonl": "d6c5d311f9a57921a53a60ee1f6c0ed4d4213f906fd64d3fb7577d96cfbb9893",
     "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base_scored.json": "2d855de46a6f1f8f32fb99321d2d81201f55443684a4923276876f6567be6498",
+    # Dec 2026 active ceiling & control-node logs (AIME 2025 excluded from active tracking)
+    "artifacts/103b/raw_gpqa_diamond198_part0_50_v31.jsonl": "e9c9df4f72fd82187b0a2efffffa61ce3408dee3e5c4b7fb1b8b8ec024de2ce6",
+    "artifacts/103b/raw_livebench60_evo103b_v22_m8fix.jsonl": "ab0f62ca0c7decbe3f178d285e48351747f95615fd10c23bff3661fd7009e337",
+    "artifacts/103b/raw_scicode_dev50_evo103b_v22_pre_m8fix.jsonl": "e3bb50d4d4f3281196541a01c018d772ebf0a22da8f68ed64e5e9f5775e77abb",
+    "artifacts/103b/evo_v22_control_leak_audit.json": "e6998cf67fa16d5df5e2bbddac52692d32b0046b03d5e48da236d8393218cfe7",
+    "artifacts/35b/raw_scicode_dev50_evo35b_m3v2.jsonl": "1c2698448255e2a80d050e5948e37772c04379809774000a901d434a75dd9867",
+    "artifacts/35b/raw_livebench60_evo35b_m3v2.jsonl": "2b8acebb61e9d3533a40fc876c4a5c440798dde12dfb82194d30bd4fb8c04757",
+    "artifacts/35b/tb41_stratified12_partial5_zeno35b_zh5.jsonl": "afd3297785279086595f8fd2c5985184bd678097e54b9cec799cafe108f05e90",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -64,7 +72,7 @@ def grade_lb_math(raw_txt: str, gold: str) -> bool:
 
 def main() -> int:
     root = Path(__file__).resolve().parent
-    print("=== 1. Cryptographic SHA-256 Integrity Check (All 11 Artifacts) ===")
+    print("=== 1. Cryptographic SHA-256 Integrity Check (All 18 Artifacts) ===")
     for rel, exp in EXPECTED_SHA256.items():
         p = root / rel
         if not p.exists():
@@ -133,6 +141,24 @@ def main() -> int:
     print(f"LCB v6 (175)        : {sum(1 for d in bv6['results'] if d['passed'])} / {len(bv6['results'])} ({bv6['pass_at_1_pct']:.2f}%, truncated={bv6['truncated']})")
     bif = json.loads((root / "artifacts/qwen4_base/ifeval30_vanilla_qwen4_35b_base_scored.json").read_text(encoding="utf-8"))
     print(f"IFEval (30)         : strict={bif['prompt_strict']}, loose={bif['prompt_loose']}, inst_strict={bif['inst_strict']}")
+
+    print("\n=== 5. Dec 2026 Active Ceiling & Control-Node Logs ===")
+    gpqa = [json.loads(l) for l in (root / "artifacts/103b/raw_gpqa_diamond198_part0_50_v31.jsonl").open(encoding="utf-8") if l.strip()]
+    gpqa_ok = sum(1 for r in gpqa if r.get("ok"))
+    print(f"GPQA-Diamond (0..50): {gpqa_ok} / {len(gpqa)} ({100*gpqa_ok/len(gpqa):.2f}%) [Brane-103B-v3.1-CoreZH5]")
+    lbe = [json.loads(l) for l in (root / "artifacts/103b/raw_livebench60_evo103b_v22_m8fix.jsonl").open(encoding="utf-8") if l.strip()]
+    er_p = er_n = em_p = em_n = 0
+    for r in lbe:
+        if r["suite"] == "reasoning":
+            er_n += 1
+            er_p += int(grade_lb_reasoning(r.get("raw_content", ""), r["ground_truth"]))
+        else:
+            em_n += 1
+            em_p += int(grade_lb_math(r.get("raw_content", ""), r["ground_truth"]))
+    print(f"EVO LB-60 (m8fix)   : {er_p+em_p} / {er_n+em_n} ({100*(er_p+em_p)/(er_n+em_n):.2f}%) [Reasoning: {er_p}/{er_n}, Math: {em_p}/{em_n}]")
+    tb_rows = [json.loads(l) for l in (root / "artifacts/35b/tb41_stratified12_partial5_zeno35b_zh5.jsonl").open(encoding="utf-8") if l.strip()]
+    tb_ok = sum(1 for r in tb_rows if r.get("passed"))
+    print(f"Zeno TB4.1 (partial): {tb_ok} / {len(tb_rows)} completed tasks (len_cuts={sum(r.get('proxy_stats',{}).get('len_cuts',0) for r in tb_rows)})")
     return 0
 
 if __name__ == "__main__":

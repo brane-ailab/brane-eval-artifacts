@@ -1,0 +1,27 @@
+{
+  "ts": "2026-12-21 14:49:25 CST",
+  "control_node": "EVO (:8732, unmerged Brane-103B-A9B-v2.2-Abs-a1p0 bf16+m8fix)",
+  "livebench60_leak_check": {
+    "n": 60,
+    "cuts_count": 0,
+    "empty_output_count": 0,
+    "repetition_loop_count": 0,
+    "repetition_loop_ids": [],
+    "zh5_35b_ref_overall": {
+      "passed": 34,
+      "total": 60,
+      "pct": 56.67
+    }
+  },
+  "swe_promax_v2_rust_leak_check": {
+    "active_trajectories": [
+      {
+        "instance": "iced-rs__iced-3278",
+        "size_kb": 408.5,
+        "assistant_turns": 75,
+        "empty_assistant_leaks": 0,
+        "unparsed_fenced_code_leaks": 0
+      }
+    ]
+  }
+}
