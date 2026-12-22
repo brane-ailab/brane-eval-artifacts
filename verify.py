@@ -33,6 +33,9 @@ EXPECTED_SHA256 = {
     "artifacts/103b/raw_hmmt25_30_103b_v32.jsonl": "32a9743a2b06ff43d2234dd4aa077fbe551739167a250a6bdd9ca2252a49d94e",
     "artifacts/103b/raw_livebench60_103b_v32.jsonl": "7fc0e9a9c37011a8b830715ab5bffdfda55e418e21e6e48a820790d670c43ffa",
     "artifacts/103b/raw_scicode_dev50_103b_v32.jsonl": "8b7ddc31e303f5fcea66e85d06aa17f3c7015f8eb6095dd14a3a021c36a117fb",
+    # Dec 22, 2026 Brane-35B-A3B AA-Omniscience v1.1 Full 300Q
+    "artifacts/35b/raw_omniscience_v11_300_35b.jsonl": "6848221f81945ddfcc6cd263741674b3aa13f326d477859d68582ef2678b8445",
+    "artifacts/35b/summary_omniscience_v11_300_35b.json": "007abc6a7bf3cc5f8fae0a7f7cc7cb2c025b337328f5ad55650afebe7bc3510d",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -195,6 +198,16 @@ def main() -> int:
     uniq_sc = {(r.get("pid"), r.get("step")) for r in sc103_v32}
     print(f"SciCode Dev-50      : {len(uniq_sc)} / 50 unique chained Python implementations ({len(sc103_v32)} raw rows; "
           f"29 / 49 = 59.18% evaluated substeps, 6 / 15 = 40.00% main problems via scipy scicode-bench) [Brane-103B-A9B-v3.2]")
+
+    print("\n=== 7. Dec 22, 2026 AA-Omniscience v1.1 Full 300Q Verification (Brane-35B-A3B) ===")
+    omni35_raw = [json.loads(l) for l in (root / "artifacts/35b/raw_omniscience_v11_300_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    omni35_sum = json.loads((root / "artifacts/35b/summary_omniscience_v11_300_35b.json").read_text(encoding="utf-8"))
+    om_m = omni35_sum["metrics"]
+    om_cuts = sum(1 for r in omni35_raw if r.get("fr") == "length")
+    om_errs = sum(1 for r in omni35_raw if r.get("err"))
+    print(f"AA-Omniscience (300): Acc {om_m['correct']}/{om_m['total']} ({om_m['accuracy_pct']:.2f}%), "
+          f"Non-Halluc {om_m['non_hallucination_pct']:.2f}%, Index {om_m['omniscience_index']:.2f} "
+          f"(raw_rows={len(omni35_raw)}, cuts={om_cuts}, errs={om_errs}) [Brane-35B-A3B]")
     return 0
 
 if __name__ == "__main__":

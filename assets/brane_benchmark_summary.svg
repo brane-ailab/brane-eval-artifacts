@@ -138,7 +138,8 @@
   <!-- Row 5: AA-Omniscience v1.1 Accuracy -->
   <text x="18" y="304" class="bench">AA-Omniscience v1.1</text>
   <text x="18" y="319" class="bench-sub">Accuracy (Knowledge)</text>
-  <text x="287" y="310" class="val-muted">Pending</text>
+  <rect x="232" y="291" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="287" y="310" class="pill-txt">22.7% (+3.8%p)</text>
   <rect x="372" y="291" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="427" y="310" class="pill-txt">26.7% (+7.8%p)</text>
   <text x="548" y="310" class="val">18.9%</text>
@@ -152,7 +153,7 @@
   <!-- Row 6: AA-Omniscience Non-Hallucination -->
   <text x="18" y="347" class="bench">AA-Omniscience v1.1</text>
   <text x="18" y="362" class="bench-sub">Non-Hallucination</text>
-  <text x="287" y="353" class="val-muted">Pending</text>
+  <text x="287" y="353" class="val-b35">62.5%</text>
   <text x="427" y="353" class="val-b103">64.6%</text>
   <text x="548" y="353" class="val">79.6%</text>
   <text x="645" y="353" class="val">53.2%</text>
@@ -219,5 +220,5 @@
   <rect x="18" y="553" width="14" height="14" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
   <text x="38" y="564" class="foot"><tspan class="foot-b">Brane Columns</tspan> (single-node local models)</text>
   <rect x="278" y="553" width="14" height="14" rx="3" fill="#d1fae5" stroke="#10b981"/>
-  <text x="298" y="564" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = verified breakthroughs (HMMT 70%, GPQA 84-85.5%, SciCode 61.2%, Omniscience Acc 26.7% &gt; 35B/95B/125B peers)</text>
+  <text x="298" y="564" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = verified breakthroughs (HMMT 70%, SciCode 61.2%, Omniscience Acc 22.7% / 26.7% &gt; Base &amp; 95B peers)</text>
 </svg>

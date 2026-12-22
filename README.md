@@ -19,8 +19,8 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **GPQA Diamond** | <mark>86.8% *(59/68)*</mark> | <mark>**84.0%** *(42/50)* / **85.5%** *(153/179)*</mark> | — | — | — | — | — | — | — |
 | **SciCode Dev-50** *(Sub / Main)* | <mark>**61.2%** / 40.0%</mark> | <mark>**59.2%** / 40.0%</mark> | — | — | — | — | — | — | — |
 | **LiveBench-60** *(Reason / Math)* | <mark>**56.7%** *(90.0% / 23.3%)*</mark> | <mark>**55.0%** *(76.7% / 33.3%)*</mark> | — | — | — | — | — | — | — |
-| **AA-Omniscience v1.1 Acc** | <mark>Pending</mark> | <mark>**26.7%** *(150Q)*</mark> | 18.9% | 23.5% | 19.7% | 33.8% | 32.3% | 36.7% | 38.8% |
-| **AA-Omniscience Non-Halluc.** | <mark>Pending</mark> | <mark>64.6% *(150Q)*</mark> | 79.6% | 53.2% | 82.4% | 73.3% | 61.1% | 54.9% | 35.8% |
+| **AA-Omniscience v1.1 Acc** | <mark>**22.7%** *(300Q)*</mark> | <mark>**26.7%** *(150Q)*</mark> | 18.9% | 23.5% | 19.7% | 33.8% | 32.3% | 36.7% | 38.8% |
+| **AA-Omniscience Non-Halluc.** | <mark>**62.5%** *(300Q)*</mark> | <mark>64.6% *(150Q)*</mark> | 79.6% | 53.2% | 82.4% | 73.3% | 61.1% | 54.9% | 35.8% |
 | **Terminal-Bench 4.1** | <mark>In Progress</mark> | <mark>In Progress</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
 | **Terminal-Bench-Science 0.1** | <mark>In Progress</mark> | <mark>In Progress</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
 | **CritPt v2 Hard** | <mark>Pending</mark> | <mark>Pending</mark> | 13.5% | 24.5% | 40.0% | 35.0% | 33.5% | 53.5% | 42.0% |
@@ -47,6 +47,7 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 
 | Benchmark | Protocol | Final Score | Key Breakdown | Raw Artifact & SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
+| **AA-Omniscience v1.1 (Full 300)** | Official public 300Q + template judge | **22.67%** Acc / **62.50%** Non-Halluc. | `68/300` correct (`+3.77%p` over `Qwen4-35B` Base `18.9%`, ahead of `Mistral 5 Nano` `19.7%`); `0` cuts / `0` errs; Index `-6.33` (SE `+5.00`, Law `+2.22`, STEM `+1.67`) | `artifacts/35b/raw_omniscience_v11_300_35b.jsonl` (`6848221f...8445`) & `summary_omniscience_v11_300_35b.json` (`007abc6a...510d`) |
 | **SciCode (Dev-50, `ZH5`)** | Zero-oracle chained AST | **30 / 49 (61.22%)** substeps | **6 / 15 (40.00%)** full main problems (`26/44 = 59.1%` matched slice, `0` cuts) | `artifacts/35b/raw_scicode_dev50_35b.jsonl` (`ef38a928...e5457`) |
 | **SciCode (Dev-50, `M3v2`)** | Legacy core reference | **3 / 15 (20.00%)** main | `19 / 44 (43.2%)` on matched 44-substep slice | `artifacts/35b/raw_scicode_dev50_evo35b_m3v2.jsonl` (`1c269844...d9867`) |
 | **LiveBench (60, `ZH5`)** | `Reasoning 30 + Math 30` | **34 / 60 (56.67%)** | **Reasoning `27 / 30` (90.00%)**, Math `7 / 30` (`23.33%`), `0` cuts | `artifacts/35b/raw_livebench60_35b.jsonl` (`1ae8c880...db849`) |
@@ -72,4 +73,4 @@ Standalone single-pass baseline evaluations run on the unmodified `Qwen4-35B-A3B
 python3 verify.py
 ```
 
-`verify.py` verifies all 21 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
+`verify.py` verifies all 24 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
