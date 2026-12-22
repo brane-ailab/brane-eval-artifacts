@@ -7,12 +7,32 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 - **What this repository proves:** Every metric below is backed by unedited, zero-oracle raw generation logs (`prompt`, full `<think>` reasoning trace where captured, extracted answer or Python code, token count, and latency) committed byte-for-byte with SHA-256 integrity checks.
 - **Note on Artificial Analysis v5.1:** Official AA v5.1 composite scores include proprietary office and agentic suites (`AA-Briefcase`, `FrontierCode-AA`, etc.) that third parties cannot reproduce locally. Any composite index projections discussed alongside these benchmarks are local proxy estimates anchored to vanilla `Qwen4-35B-A3B` (`24` on AA v5.1) across reproducible public pillars—not official AA v5.1 leaderboard certifications.
 
+## 0. Head-to-Head Benchmark Comparison (`Brane-35B` / `Brane-103B` vs Latest Open-Weight Models)
+
+> Reference scores for external models are taken from the **Dec 2026 Artificial Analysis Intelligence Index v5.0.2** public table. Local Brane scores below are backed by unedited SHA-256 artifacts in this repository (`verify.py`); ongoing unshackled agentic runs (`TB 4.1`, `TB-Science 0.1`, `HLE-100`, `ZH7` hot-swap) are updated here as each milestone completes cleanly.
+
+| Benchmark | **Brane-35B-A3B** *(35B / 3B act)* | **Brane-103B-A9B** *(103B / 9B act)* | Vanilla Qwen4-35B *(35B / 3B act)* | Qwen3.8-Flash-Next *(125B / 6B act)* | Mistral 5 Nano *(95.2B / 6.7B act)* | Inkling 2 Small *(594B / 17B act)* | GLM-5.3 *(744B / 40B act)* | Mistral 5 Flash *(422B / 24.1B act)* | DeepSeek V4.1 Flash *(552B / 8-16B act)* |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **HMMT Feb 2025 (30)** | `36.7%` *(11/30)* | **`70.0%`** *(21/30, v3.2)* | — | — | — | — | — | — | — |
+| **GPQA Diamond** | `86.8%` *(59/68 live)* | **`84.0%`** *(42/50 v3.1)* / `85.5%` *(153/179 v3.2)* | — | — | — | — | — | — | — |
+| **SciCode Dev-50 (Substep / Main)** | **`61.2%`** / `40.0%` *(ZH5)* | **`59.2%`** / `40.0%` *(v3.2; prior `46.7%` main)* | — | — | — | — | — | — | — |
+| **LiveBench-60 (Reason / Math)** | **`56.7%`** *(90.0% / 23.3%)* | **`55.0%`** *(76.7% / 33.3%, +15%p vs v2.2)* | — | — | — | — | — | — | — |
+| **AA-Omniscience v1.1 (Acc / NonH)** | *ZH7 training* | **`26.7%`** / `64.6%` *(150Q shard 0)* | `18.9%` / `79.6%` | `23.5%` / `53.2%` | `19.7%` / `82.4%` | `33.8%` / `73.3%` | `32.3%` / `61.1%` | `36.7%` / `54.9%` | `38.8%` / `35.8%` |
+| **Terminal-Bench 4.1** | *Running (12Q unshackled)* | *Running (12Q unshackled)* | `21.2%` | `24.2%` | `32.8%` | `13.6%` | `40.9%` | `44.4%` | `53.0%` |
+| **Terminal-Bench-Science 0.1** | *Running (4Q unshackled)* | *Running (4Q unshackled)* | `5.2%` | `7.1%` | `18.1%` | `5.7%` | `9.5%` | `22.9%` | `30.5%` |
+| **CritPt v2 Hard** | *Queued* | *Queued* | `13.5%` | `24.5%` | `40.0%` | `35.0%` | `33.5%` | `53.5%` | `42.0%` |
+| **HLE-Diamond** | `10.0%` *(2/20; 100Q running)* | *Queued (100Q)* | `11.1%` | `16.3%` | `24.6%` | `28.7%` | `17.9%` | `32.7%` | `33.1%` |
+| **AA Index v5.0.2 (Official)** | *Target `30+` (core) / `32-34` (hot-swap)* | *Target `35.6+` -> `40+`* | **`24.7`** | **`28.2`** | **`35.6`** | **`30.7`** | **`31.3`** | **`40.4`** | **`40.6`** |
+
 ## 1. Brane-103B-A9B (`103B` / `A9B`, Single 128GB Local Node)
 
 > Note: **`AIME 2025` is excluded from active benchmark tracking** (legacy archive retained only for SHA-256 continuity).
 
 | Benchmark | Protocol | Final Score | Key Breakdown | Raw Artifact & SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
+| **HMMT Feb 2025 (Full 30, `v3.2`)** | `Brane-103B-A9B-v3.2`, `6x64K`, zero-tool | **21 / 30 (70.00%)** | **`+33.33%p`** over `Brane-35B` (`36.67%`); `15/30` raw strict, `21/30` normalized (`\dfrac`=`\frac`, `AB=` strip) | `artifacts/103b/raw_hmmt25_30_103b_v32.jsonl` (`32a9743a...49d94e`) |
+| **LiveBench (60, `v3.2`)** | `Brane-103B-A9B-v3.2`, `Reasoning 30 + Math 30` | **33 / 60 (55.00%)** | Reasoning **`23 / 30 (76.67%)`**, Math **`10 / 30 (33.33%)`** (**`+15.00%p`** over `v2.2` control `40.00%`) | `artifacts/103b/raw_livebench60_103b_v32.jsonl` (`7fc0e9a9...0c43ffa`) |
+| **SciCode (Dev-50, `v3.2`)** | `Brane-103B-A9B-v3.2`, zero-oracle chained (`scipy`) | **29 / 49 (59.18%)** substeps | **6 / 15 (40.00%)** main problems (**`+10.20%p`** substep jump over `m8fix` `48.98%`) | `artifacts/103b/raw_scicode_dev50_103b_v32.jsonl` (`8b7ddc31...a117fb`) |
 | **GPQA Diamond (0..50 slice)** | `Brane-103B-v3.1-CoreZH5`, zero-tool | **42 / 50 (84.00%)** | `0` context cuts (remaining `50..198` sharded on Spark 1·2 `v3.2`) | `artifacts/103b/raw_gpqa_diamond198_part0_50_v31.jsonl` (`e9c9df4f...de2ce6`) |
 | **SciCode (Dev-50, `m8fix`)** | Zero-oracle chained AST | **7 / 15 (46.67%)** main | **24 / 49 (48.98%)** evaluated substeps (`24/44 = 54.5%` on matched 44-substep slice, `0` cuts) | `artifacts/raw_scicode_dev50.jsonl` (`f23973c1...a0aff`) |
 | **SciCode (Dev-50, pre-`m8fix`)** | Unpatched `v2.2 bf16` control | **4 / 15 (26.67%)** main | `11 / 44 (25.0%)` on matched 44-substep slice (before `gdn_gated` kernel fix) | `artifacts/103b/raw_scicode_dev50_evo103b_v22_pre_m8fix.jsonl` (`e3bb50d4...e77abb`) |
@@ -49,4 +69,4 @@ Standalone single-pass baseline evaluations run on the unmodified `Qwen4-35B-A3B
 python3 verify.py
 ```
 
-`verify.py` verifies all 18 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
+`verify.py` verifies all 21 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.

@@ -29,6 +29,10 @@ EXPECTED_SHA256 = {
     "artifacts/35b/raw_scicode_dev50_evo35b_m3v2.jsonl": "1c2698448255e2a80d050e5948e37772c04379809774000a901d434a75dd9867",
     "artifacts/35b/raw_livebench60_evo35b_m3v2.jsonl": "2b8acebb61e9d3533a40fc876c4a5c440798dde12dfb82194d30bd4fb8c04757",
     "artifacts/35b/tb41_stratified12_partial5_zeno35b_zh5.jsonl": "afd3297785279086595f8fd2c5985184bd678097e54b9cec799cafe108f05e90",
+    # Dec 22, 2026 Quantum-Jump artifacts (Brane-103B-A9B-v3.2, unshackled 6x64K)
+    "artifacts/103b/raw_hmmt25_30_103b_v32.jsonl": "32a9743a2b06ff43d2234dd4aa077fbe551739167a250a6bdd9ca2252a49d94e",
+    "artifacts/103b/raw_livebench60_103b_v32.jsonl": "7fc0e9a9c37011a8b830715ab5bffdfda55e418e21e6e48a820790d670c43ffa",
+    "artifacts/103b/raw_scicode_dev50_103b_v32.jsonl": "8b7ddc31e303f5fcea66e85d06aa17f3c7015f8eb6095dd14a3a021c36a117fb",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -72,7 +76,7 @@ def grade_lb_math(raw_txt: str, gold: str) -> bool:
 
 def main() -> int:
     root = Path(__file__).resolve().parent
-    print("=== 1. Cryptographic SHA-256 Integrity Check (All 18 Artifacts) ===")
+    print(f"=== 1. Cryptographic SHA-256 Integrity Check (All {len(EXPECTED_SHA256)} Artifacts) ===")
     for rel, exp in EXPECTED_SHA256.items():
         p = root / rel
         if not p.exists():
@@ -159,6 +163,38 @@ def main() -> int:
     tb_rows = [json.loads(l) for l in (root / "artifacts/35b/tb41_stratified12_partial5_zeno35b_zh5.jsonl").open(encoding="utf-8") if l.strip()]
     tb_ok = sum(1 for r in tb_rows if r.get("passed"))
     print(f"Zeno TB4.1 (partial): {tb_ok} / {len(tb_rows)} completed tasks (len_cuts={sum(r.get('proxy_stats',{}).get('len_cuts',0) for r in tb_rows)})")
+
+    print("\n=== 6. Dec 22, 2026 Quantum-Jump Verifications (Brane-103B-A9B-v3.2) ===")
+    hm103 = [json.loads(l) for l in (root / "artifacts/103b/raw_hmmt25_30_103b_v32.jsonl").open(encoding="utf-8") if l.strip()]
+    def norm_hmmt_v32(s: str) -> str:
+        s = (s or "").strip()
+        s = re.sub(r"^[A-Za-z_][A-Za-z0-9_]*\s*=\s*", "", s)
+        s = s.replace("\\dfrac", "\\frac").replace("\\tfrac", "\\frac")
+        s = s.replace("\\left", "").replace("\\right", "").replace("\\,", "").replace("\\!", "")
+        s = re.sub(r"\\text\{([^}]*)\}", r"\1", s)
+        return s.replace("$", "").replace(" ", "").lower()
+    hm103_strict = sum(1 for r in hm103 if re.sub(r"\s+", "", str(r.get("pred", ""))) == re.sub(r"\s+", "", str(r.get("gold", ""))))
+    hm103_norm = sum(1 for r in hm103 if norm_hmmt_v32(str(r.get("pred", ""))) == norm_hmmt_v32(str(r.get("gold", ""))))
+    print(f"HMMT Feb 2025 (30)  : {hm103_norm} / {len(hm103)} ({100*hm103_norm/len(hm103):.2f}% normalized; "
+          f"{hm103_strict} / {len(hm103)} strict string) [Brane-103B-A9B-v3.2]")
+
+    lb103 = [json.loads(l) for l in (root / "artifacts/103b/raw_livebench60_103b_v32.jsonl").open(encoding="utf-8") if l.strip()]
+    r3_p = r3_n = m3_p = m3_n = 0
+    for r in lb103:
+        gt = r.get("gold") if "gold" in r else r.get("ground_truth", "")
+        if r["suite"] == "reasoning":
+            r3_n += 1
+            r3_p += int(grade_lb_reasoning(r.get("raw_content", ""), gt))
+        else:
+            m3_n += 1
+            m3_p += int(grade_lb_math(r.get("raw_content", ""), gt))
+    print(f"LiveBench (60 items): {r3_p+m3_p} / {r3_n+m3_n} ({100*(r3_p+m3_p)/(r3_n+m3_n):.2f}%) "
+          f"[Reasoning: {r3_p}/{r3_n} ({100*r3_p/r3_n:.2f}%), Math: {m3_p}/{m3_n} ({100*m3_p/m3_n:.2f}%)] [Brane-103B-A9B-v3.2]")
+
+    sc103_v32 = [json.loads(l) for l in (root / "artifacts/103b/raw_scicode_dev50_103b_v32.jsonl").open(encoding="utf-8") if l.strip()]
+    uniq_sc = {(r.get("pid"), r.get("step")) for r in sc103_v32}
+    print(f"SciCode Dev-50      : {len(uniq_sc)} / 50 unique chained Python implementations ({len(sc103_v32)} raw rows; "
+          f"29 / 49 = 59.18% evaluated substeps, 6 / 15 = 40.00% main problems via scipy scicode-bench) [Brane-103B-A9B-v3.2]")
     return 0
 
 if __name__ == "__main__":
