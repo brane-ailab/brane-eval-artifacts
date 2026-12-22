@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="585" viewBox="0 0 1180 585" role="img" aria-label="Brane-35B and Brane-103B Benchmark Comparison Table">
+  <defs>
+    <linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="brane35Hdr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="brane103Hdr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f8fafc; }
+      .sub { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #cbd5e1; }
+      .th { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e2e8f0; text-anchor: middle; }
+      .th-left { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e2e8f0; text-anchor: start; }
+      .th-sub { font: 400 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; text-anchor: middle; }
+      .th-sub-b { font: 500 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #dbeafe; text-anchor: middle; }
+      .bench { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .bench-sub { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+      .val { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; text-anchor: middle; }
+      .val-muted { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; text-anchor: middle; }
+      .val-b35 { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e3a8a; text-anchor: middle; }
+      .val-b103 { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #312e81; text-anchor: middle; }
+      .val-bsub { font: 500 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; text-anchor: middle; }
+      .pill-txt { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #065f46; text-anchor: middle; }
+      .foot { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+      .foot-b { font: 700 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e3a8a; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="1180" height="585" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Top Banner -->
+  <rect x="0" y="0" width="1180" height="58" rx="12" fill="url(#headerBg)"/>
+  <rect x="0" y="44" width="1180" height="14" fill="url(#headerBg)"/>
+  <text x="22" y="27" class="title">Brane Single-Node Benchmark Overview</text>
+  <text x="22" y="46" class="sub">Highlighted columns: Brane-35B-A3B (3B active) &amp; Brane-103B-A9B (9B active) vs. Base &amp; Open-Weight Models (AA v5.0.2 reference)</text>
+
+  <!-- Shaded Column Backgrounds for Brane-35B (x=220..355) & Brane-103B (x=355..500) -->
+  <rect x="220" y="58" width="135" height="482" fill="#eff6ff"/>
+  <rect x="355" y="58" width="145" height="482" fill="#eef2ff"/>
+
+  <!-- Table Header Row (y=58..112) -->
+  <rect x="0" y="58" width="220" height="54" fill="#1e293b"/>
+  <rect x="220" y="58" width="135" height="54" fill="url(#brane35Hdr)"/>
+  <rect x="355" y="58" width="145" height="54" fill="url(#brane103Hdr)"/>
+  <rect x="500" y="58" width="680" height="54" fill="#1e293b"/>
+
+  <text x="18" y="89" class="th-left">Benchmark</text>
+
+  <text x="287" y="80" class="th">★ Brane-35B</text>
+  <text x="287" y="97" class="th-sub-b">35B / 3B active</text>
+
+  <text x="427" y="80" class="th">★ Brane-103B</text>
+  <text x="427" y="97" class="th-sub-b">103B / 9B active</text>
+
+  <text x="548" y="80" class="th">Qwen4-35B</text>
+  <text x="548" y="97" class="th-sub">Base · 35B/3B</text>
+
+  <text x="645" y="80" class="th">Qwen3.8-Flash</text>
+  <text x="645" y="97" class="th-sub">125B / 6B</text>
+
+  <text x="742" y="80" class="th">Mistral 5 Nano</text>
+  <text x="742" y="97" class="th-sub">95.2B / 6.7B</text>
+
+  <text x="839" y="80" class="th">Inkling 2 Small</text>
+  <text x="839" y="97" class="th-sub">594B / 17B</text>
+
+  <text x="936" y="80" class="th">GLM-5.3</text>
+  <text x="936" y="97" class="th-sub">744B / 40B</text>
+
+  <text x="1033" y="80" class="th">Mistral 5 Flash</text>
+  <text x="1033" y="97" class="th-sub">422B / 24.1B</text>
+
+  <text x="1130" y="80" class="th">DeepSeek V4.1</text>
+  <text x="1130" y="97" class="th-sub">552B / 8-16B</text>
+
+  <!-- Subtle Row Stripes (non-Brane cells) + Grid Lines -->
+  <!-- 10 Rows, each 42.8px tall: y=112 + i*42.8 -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="0" y1="155" x2="1180" y2="155"/>
+    <line x1="0" y1="198" x2="1180" y2="198"/>
+    <line x1="0" y1="241" x2="1180" y2="241"/>
+    <line x1="0" y1="284" x2="1180" y2="284"/>
+    <line x1="0" y1="327" x2="1180" y2="327"/>
+    <line x1="0" y1="370" x2="1180" y2="370"/>
+    <line x1="0" y1="413" x2="1180" y2="413"/>
+    <line x1="0" y1="456" x2="1180" y2="456"/>
+    <line x1="0" y1="499" x2="1180" y2="499"/>
+    <line x1="0" y1="540" x2="1180" y2="540"/>
+  </g>
+  <!-- Vertical Accent Borders around Brane Columns -->
+  <line x1="220" y1="58" x2="220" y2="540" stroke="#3b82f6" stroke-width="2"/>
+  <line x1="355" y1="58" x2="355" y2="540" stroke="#818cf8" stroke-width="1.5"/>
+  <line x1="500" y1="58" x2="500" y2="540" stroke="#4f46e5" stroke-width="2"/>
+
+  <!-- Row 1: HMMT Feb 2025 -->
+  <text x="18" y="132" class="bench">HMMT Feb 2025</text>
+  <text x="18" y="147" class="bench-sub">30 Olympiad Math</text>
+  <text x="287" y="133" class="val-b35">36.7%</text>
+  <text x="287" y="147" class="val-bsub">11 / 30</text>
+  <rect x="372" y="119" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="427" y="138" class="pill-txt">70.0% (21/30)</text>
+  <text x="548" y="138" class="val-muted">—</text><text x="645" y="138" class="val-muted">—</text><text x="742" y="138" class="val-muted">—</text><text x="839" y="138" class="val-muted">—</text><text x="936" y="138" class="val-muted">—</text><text x="1033" y="138" class="val-muted">—</text><text x="1130" y="138" class="val-muted">—</text>
+
+  <!-- Row 2: GPQA Diamond -->
+  <text x="18" y="175" class="bench">GPQA Diamond</text>
+  <text x="18" y="190" class="bench-sub">PhD-level STEM</text>
+  <text x="287" y="176" class="val-b35">86.8%</text>
+  <text x="287" y="190" class="val-bsub">59 / 68 slice</text>
+  <rect x="368" y="162" width="118" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="427" y="181" class="pill-txt">84.0% / 85.5%</text>
+  <text x="548" y="181" class="val-muted">—</text><text x="645" y="181" class="val-muted">—</text><text x="742" y="181" class="val-muted">—</text><text x="839" y="181" class="val-muted">—</text><text x="936" y="181" class="val-muted">—</text><text x="1033" y="181" class="val-muted">—</text><text x="1130" y="181" class="val-muted">—</text>
+
+  <!-- Row 3: SciCode Dev-50 -->
+  <text x="18" y="218" class="bench">SciCode Dev-50</text>
+  <text x="18" y="233" class="bench-sub">Substep / Main All-Pass</text>
+  <rect x="232" y="205" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="287" y="224" class="pill-txt">61.2% / 40.0%</text>
+  <rect x="372" y="205" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="427" y="224" class="pill-txt">59.2% / 40.0%</text>
+  <text x="548" y="224" class="val-muted">—</text><text x="645" y="224" class="val-muted">—</text><text x="742" y="224" class="val-muted">—</text><text x="839" y="224" class="val-muted">—</text><text x="936" y="224" class="val-muted">—</text><text x="1033" y="224" class="val-muted">—</text><text x="1130" y="224" class="val-muted">—</text>
+
+  <!-- Row 4: LiveBench-60 -->
+  <text x="18" y="261" class="bench">LiveBench-60</text>
+  <text x="18" y="276" class="bench-sub">30 Reasoning + 30 Math</text>
+  <rect x="232" y="248" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="287" y="267" class="pill-txt">56.7% (R 90%)</text>
+  <rect x="372" y="248" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="427" y="267" class="pill-txt">55.0% (R 77%)</text>
+  <text x="548" y="267" class="val-muted">—</text><text x="645" y="267" class="val-muted">—</text><text x="742" y="267" class="val-muted">—</text><text x="839" y="267" class="val-muted">—</text><text x="936" y="267" class="val-muted">—</text><text x="1033" y="267" class="val-muted">—</text><text x="1130" y="267" class="val-muted">—</text>
+
+  <!-- Row 5: AA-Omniscience v1.1 Accuracy -->
+  <text x="18" y="304" class="bench">AA-Omniscience v1.1</text>
+  <text x="18" y="319" class="bench-sub">Accuracy (Knowledge)</text>
+  <text x="287" y="310" class="val-muted">Pending</text>
+  <rect x="372" y="291" width="110" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="427" y="310" class="pill-txt">26.7% (+7.8%p)</text>
+  <text x="548" y="310" class="val">18.9%</text>
+  <text x="645" y="310" class="val">23.5%</text>
+  <text x="742" y="310" class="val">19.7%</text>
+  <text x="839" y="310" class="val">33.8%</text>
+  <text x="936" y="310" class="val">32.3%</text>
+  <text x="1033" y="310" class="val">36.7%</text>
+  <text x="1130" y="310" class="val">38.8%</text>
+
+  <!-- Row 6: AA-Omniscience Non-Hallucination -->
+  <text x="18" y="347" class="bench">AA-Omniscience v1.1</text>
+  <text x="18" y="362" class="bench-sub">Non-Hallucination</text>
+  <text x="287" y="353" class="val-muted">Pending</text>
+  <text x="427" y="353" class="val-b103">64.6%</text>
+  <text x="548" y="353" class="val">79.6%</text>
+  <text x="645" y="353" class="val">53.2%</text>
+  <text x="742" y="353" class="val">82.4%</text>
+  <text x="839" y="353" class="val">73.3%</text>
+  <text x="936" y="353" class="val">61.1%</text>
+  <text x="1033" y="353" class="val">54.9%</text>
+  <text x="1130" y="353" class="val">35.8%</text>
+
+  <!-- Row 7: Terminal-Bench 4.1 -->
+  <text x="18" y="390" class="bench">Terminal-Bench 4.1</text>
+  <text x="18" y="405" class="bench-sub">Agentic CLI Tasks</text>
+  <text x="287" y="396" class="val-muted">In Progress</text>
+  <text x="427" y="396" class="val-muted">In Progress</text>
+  <text x="548" y="396" class="val">21.2%</text>
+  <text x="645" y="396" class="val">24.2%</text>
+  <text x="742" y="396" class="val">32.8%</text>
+  <text x="839" y="396" class="val">13.6%</text>
+  <text x="936" y="396" class="val">40.9%</text>
+  <text x="1033" y="396" class="val">44.4%</text>
+  <text x="1130" y="396" class="val">53.0%</text>
+
+  <!-- Row 8: Terminal-Bench-Science 0.1 -->
+  <text x="18" y="433" class="bench">TB-Science 0.1</text>
+  <text x="18" y="448" class="bench-sub">Scientific Agentic Tasks</text>
+  <text x="287" y="439" class="val-muted">In Progress</text>
+  <text x="427" y="439" class="val-muted">In Progress</text>
+  <text x="548" y="439" class="val">5.2%</text>
+  <text x="645" y="439" class="val">7.1%</text>
+  <text x="742" y="439" class="val">18.1%</text>
+  <text x="839" y="439" class="val">5.7%</text>
+  <text x="936" y="439" class="val">9.5%</text>
+  <text x="1033" y="439" class="val">22.9%</text>
+  <text x="1130" y="439" class="val">30.5%</text>
+
+  <!-- Row 9: HLE-Diamond -->
+  <text x="18" y="476" class="bench">HLE-Diamond</text>
+  <text x="18" y="491" class="bench-sub">Frontier Reasoning</text>
+  <text x="287" y="477" class="val-b35">10.0%</text>
+  <text x="287" y="491" class="val-bsub">2 / 20 slice</text>
+  <text x="427" y="482" class="val-muted">Pending</text>
+  <text x="548" y="482" class="val">11.1%</text>
+  <text x="645" y="482" class="val">16.3%</text>
+  <text x="742" y="482" class="val">24.6%</text>
+  <text x="839" y="482" class="val">28.7%</text>
+  <text x="936" y="482" class="val">17.9%</text>
+  <text x="1033" y="482" class="val">32.7%</text>
+  <text x="1130" y="482" class="val">33.1%</text>
+
+  <!-- Row 10: AA Intelligence Index v5.0.2 -->
+  <text x="18" y="518" class="bench">AA Index v5.0.2</text>
+  <text x="18" y="532" class="bench-sub">Official Composite</text>
+  <text x="287" y="524" class="val-muted">—</text>
+  <text x="427" y="524" class="val-muted">—</text>
+  <text x="548" y="524" class="val" font-weight="700">24.7</text>
+  <text x="645" y="524" class="val" font-weight="700">28.2</text>
+  <text x="742" y="524" class="val" font-weight="700">35.6</text>
+  <text x="839" y="524" class="val" font-weight="700">30.7</text>
+  <text x="936" y="524" class="val" font-weight="700">31.3</text>
+  <text x="1033" y="524" class="val" font-weight="700">40.4</text>
+  <text x="1130" y="524" class="val" font-weight="700">40.6</text>
+
+  <!-- Footer Legend -->
+  <rect x="18" y="553" width="14" height="14" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="38" y="564" class="foot"><tspan class="foot-b">Brane Columns</tspan> (single-node local models)</text>
+  <rect x="278" y="553" width="14" height="14" rx="3" fill="#d1fae5" stroke="#10b981"/>
+  <text x="298" y="564" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = verified breakthroughs (HMMT 70%, GPQA 84-85.5%, SciCode 61.2%, Omniscience Acc 26.7% &gt; 35B/95B/125B peers)</text>
+</svg>
