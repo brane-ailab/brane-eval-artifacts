@@ -1,0 +1,53 @@
+{
+  "benchmark": "AA-Omniscience v1.1 (Shard 0, 150 items)",
+  "model": "Brane-103B-A9B-v3.2",
+  "judge_protocol": "Official AA-Omniscience 4-way grading template (CORRECT / PARTIALLY_CORRECT / INCORRECT / NOT_ATTEMPTED)",
+  "metrics": {
+    "total": 150,
+    "correct": 40,
+    "incorrect": 41,
+    "partial": 7,
+    "not_attempted": 62,
+    "accuracy_pct": 26.67,
+    "hallucination_rate_pct": 37.27,
+    "non_hallucination_pct": 62.73,
+    "omniscience_index": -0.67
+  },
+  "by_domain": {
+    "Finance": {
+      "total": 30,
+      "correct": 6,
+      "incorrect": 5,
+      "partial": 2,
+      "not_attempted": 17,
+      "accuracy_pct": 20.0,
+      "hallucination_rate_pct": 20.83,
+      "non_hallucination_pct": 79.17,
+      "omniscience_index": 3.33
+    },
+    "Science Engineering and Mathematics": {
+      "total": 60,
+      "correct": 17,
+      "incorrect": 17,
+      "partial": 1,
+      "not_attempted": 25,
+      "accuracy_pct": 28.33,
+      "hallucination_rate_pct": 39.53,
+      "non_hallucination_pct": 60.47,
+      "omniscience_index": 0.0
+    },
+    "Software Engineering": {
+      "total": 60,
+      "correct": 17,
+      "incorrect": 19,
+      "partial": 4,
+      "not_attempted": 20,
+      "accuracy_pct": 28.33,
+      "hallucination_rate_pct": 44.19,
+      "non_hallucination_pct": 55.81,
+      "omniscience_index": -3.33
+    }
+  },
+  "cuts": 6,
+  "errs": 0
+}

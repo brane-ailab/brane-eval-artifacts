@@ -23,8 +23,8 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **AA-Omniscience Non-Halluc.** | <mark>**62.5%** *(300Q)*</mark> | <mark>64.6% *(150Q)*</mark> | 79.6% | 53.2% | 82.4% | 73.3% | 61.1% | 54.9% | 35.8% |
 | **Terminal-Bench 4.1** | <mark>In Progress</mark> | <mark>In Progress</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
 | **Terminal-Bench-Science 0.1** | <mark>In Progress</mark> | <mark>In Progress</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
-| **CritPt v2 Hard** | <mark>Pending</mark> | <mark>Pending</mark> | 13.5% | 24.5% | 40.0% | 35.0% | 33.5% | 53.5% | 42.0% |
-| **HLE-Diamond** | <mark>10.0% *(2/20)*</mark> | <mark>Pending</mark> | 11.1% | 16.3% | 24.6% | 28.7% | 17.9% | 32.7% | 33.1% |
+| **CritPt v2 Hard** | <mark>In Progress</mark> | <mark>Pending</mark> | 13.5% | 24.5% | 40.0% | 35.0% | 33.5% | 53.5% | 42.0% |
+| **HLE-Diamond** | <mark>**8.0%** *(8/100 32K)* / 10.0% *(2/20)*</mark> | <mark>In Progress</mark> | 11.1% | 16.3% | 24.6% | 28.7% | 17.9% | 32.7% | 33.1% |
 | **AA Index v5.0.2** *(Official)* | <mark>—</mark> | <mark>—</mark> | 24.7 | 28.2 | 35.6 | 30.7 | 31.3 | 40.4 | 40.6 |
 
 ## 1. Brane-103B-A9B (`103B` / `A9B`, Single 128GB Local Node)
@@ -36,6 +36,8 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **HMMT Feb 2025 (Full 30, `v3.2`)** | `Brane-103B-A9B-v3.2`, zero-tool | **21 / 30 (70.00%)** | **`+33.33%p`** over `Brane-35B` (`36.67%`); `15/30` strict string, `21/30` normalized (`\dfrac`=`\frac`) | `artifacts/103b/raw_hmmt25_30_103b_v32.jsonl` (`32a9743a...49d94e`) |
 | **LiveBench (60, `v3.2`)** | `Brane-103B-A9B-v3.2`, `Reasoning 30 + Math 30` | **33 / 60 (55.00%)** | Reasoning **`23 / 30 (76.67%)`**, Math **`10 / 30 (33.33%)`** (**`+15.00%p`** over `v2.2` control `40.00%`) | `artifacts/103b/raw_livebench60_103b_v32.jsonl` (`7fc0e9a9...0c43ffa`) |
 | **SciCode (Dev-50, `v3.2`)** | `Brane-103B-A9B-v3.2`, zero-oracle chained | **29 / 49 (59.18%)** substeps | **6 / 15 (40.00%)** main problems (**`+10.20%p`** substep jump over prior `48.98%`) | `artifacts/103b/raw_scicode_dev50_103b_v32.jsonl` (`8b7ddc31...a117fb`) |
+| **GPQA Diamond (`v3.2`)** | `Brane-103B-A9B-v3.2`, zero-tool | **153 / 179 (85.47%)** completed | **`153 / 198 (77.27%)`** counting 19 unrun timeouts as `0`; **Physics `79 / 86 (91.86%)`**, Chem `62/93 (66.67%)`, Bio `12/19 (63.16%)` | `artifacts/103b/raw_gpqa_diamond198_103b_v32.jsonl` (`6a0ab70d...7403d8`) |
+| **AA-Omniscience v1.1 (Shard 0, 150Q)** | `Brane-103B-A9B-v3.2`, 4-way template judge | **26.67%** Acc / **62.73%** Non-Halluc. | `40/150` correct (**`+7.74%p`** recall gain over `Qwen4-35B` Base `18.9%`); Finance `+3.33`, Index `-0.67` stabilized (`+0.67` initial `64.55%` Non-Halluc.) | `artifacts/103b/raw_omniscience_v11_150_103b_v32.jsonl` (`48164fc9...94fefe`) & `summary_omniscience_v11_150_103b_v32.json` (`391a9cc9...4cd2de`) |
 | **GPQA Diamond (0..50 slice)** | `Brane-103B-v3.1`, zero-tool | **42 / 50 (84.00%)** | `0` context cuts | `artifacts/103b/raw_gpqa_diamond198_part0_50_v31.jsonl` (`e9c9df4f...de2ce6`) |
 | **SciCode (Dev-50, `m8fix`)** | Zero-oracle chained AST | **7 / 15 (46.67%)** main | **24 / 49 (48.98%)** evaluated substeps (`24/44 = 54.5%` on matched 44-substep slice, `0` cuts) | `artifacts/raw_scicode_dev50.jsonl` (`f23973c1...a0aff`) |
 | **SciCode (Dev-50, pre-`m8fix`)** | Unpatched `v2.2 bf16` control | **4 / 15 (26.67%)** main | `11 / 44 (25.0%)` on matched 44-substep slice (before `gdn_gated` kernel fix) | `artifacts/103b/raw_scicode_dev50_evo103b_v22_pre_m8fix.jsonl` (`e3bb50d4...e77abb`) |
@@ -54,6 +56,7 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **LiveBench (60, `M3v2`)** | Legacy core reference | See `verify.py` | Paired comparison baseline against `ZH5` | `artifacts/35b/raw_livebench60_evo35b_m3v2.jsonl` (`2b8acebb...04757`) |
 | **Terminal-Bench 4.1 (partial 5/12)** | `Brane-35B-ZH5`, unshackled | **0 / 5** (in progress) | `len_cuts=0` across 5 completed stratified tasks (`6/12` running) | `artifacts/35b/tb41_stratified12_partial5_zeno35b_zh5.jsonl` (`afd32977...f05e90`) |
 | **HMMT Feb 2025 (30)** | Full 30, zero-tool | **9 / 30 (30.00%)** | `11 / 30 (36.67%)` when normalizing `\dfrac` to `\frac` | `artifacts/35b/raw_hmmt25_30_35b.jsonl` (`380c229a...7e8d9`) |
+| **HLE-Diamond-100 (`32K` Full-Open)** | Full 100 text-only subset, zero-tool | **8 / 100 (8.00%)** Judge | `5 / 100` deterministic exact, `0` errors / `0` timeouts (`avg_ct=16,771`, `MC 1/14`, `ExactMatch 7/86`) | `artifacts/35b/raw_hle_diamond100_32k_35b.jsonl` (`c1071e5b...3b4ceb`) & `summary_hle_diamond100_32k_35b_judge.json` (`b6284bf6...661c6`) |
 | **HLE-Fast-20 (20)** | 20-item slice, zero-tool | **2 / 20 (10.00%)** | `0` context cuts | `artifacts/35b/raw_hle_fast20_35b.jsonl` (`5ca6f1b4...3ed73`) |
 
 ## 3. Vanilla `Qwen4-35B-A3B` Base Reference Logs (Comparison Baseline)
@@ -73,4 +76,4 @@ Standalone single-pass baseline evaluations run on the unmodified `Qwen4-35B-A3B
 python3 verify.py
 ```
 
-`verify.py` verifies all 24 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
+`verify.py` verifies all 29 SHA-256 digests and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.

@@ -36,6 +36,12 @@ EXPECTED_SHA256 = {
     # Dec 22, 2026 Brane-35B-A3B AA-Omniscience v1.1 Full 300Q
     "artifacts/35b/raw_omniscience_v11_300_35b.jsonl": "6848221f81945ddfcc6cd263741674b3aa13f326d477859d68582ef2678b8445",
     "artifacts/35b/summary_omniscience_v11_300_35b.json": "007abc6a7bf3cc5f8fae0a7f7cc7cb2c025b337328f5ad55650afebe7bc3510d",
+    # Dec 23, 2026 HLE-Diamond-100 32K Full-Open (35B) & GPQA-198 / Omniscience-150 (103B-v3.2)
+    "artifacts/35b/raw_hle_diamond100_32k_35b.jsonl": "c1071e5b7e8ef057ace981d78de3dd8aa144517b154ec93ca20833ab4e3b4ceb",
+    "artifacts/35b/summary_hle_diamond100_32k_35b_judge.json": "b6284bf689c7199eceb62764bc0a53820ff24977bbb4335155e9a9993b1661c6",
+    "artifacts/103b/raw_gpqa_diamond198_103b_v32.jsonl": "6a0ab70de0524ec7d383fbe61ab6338347b14ff6aba3943079e8c0c3f77403d8",
+    "artifacts/103b/raw_omniscience_v11_150_103b_v32.jsonl": "48164fc96f4fbd2e6de9205d93dbc26bc63d477451bae23bea5a6924dc94fefe",
+    "artifacts/103b/summary_omniscience_v11_150_103b_v32.json": "391a9cc96840ab37d6dbb693c2eb28e3e063cf234f119ad4f0212532164cd2de",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -208,6 +214,25 @@ def main() -> int:
     print(f"AA-Omniscience (300): Acc {om_m['correct']}/{om_m['total']} ({om_m['accuracy_pct']:.2f}%), "
           f"Non-Halluc {om_m['non_hallucination_pct']:.2f}%, Index {om_m['omniscience_index']:.2f} "
           f"(raw_rows={len(omni35_raw)}, cuts={om_cuts}, errs={om_errs}) [Brane-35B-A3B]")
+
+    print("\n=== 8. Dec 23, 2026 HLE-Diamond-100 32K (35B) & GPQA-198 / Omniscience-150 (103B-v3.2) ===")
+    hle100 = [json.loads(l) for l in (root / "artifacts/35b/raw_hle_diamond100_32k_35b.jsonl").open(encoding="utf-8") if l.strip()]
+    hle100_j = json.loads((root / "artifacts/35b/summary_hle_diamond100_32k_35b_judge.json").read_text(encoding="utf-8"))
+    hle100_errs = sum(1 for r in hle100 if r.get("err") or r.get("finish_reason") == "error")
+    print(f"HLE-Diamond-100 32K : {hle100_j['llm_judge_ok']} / {len(hle100)} ({hle100_j['llm_judge_pct']:.2f}% official HLE Judge; "
+          f"strict_exact={hle100_j['strict_exact_ok']}/100, errs={hle100_errs}/100) [Brane-35B-A3B]")
+
+    gp103 = [json.loads(l) for l in (root / "artifacts/103b/raw_gpqa_diamond198_103b_v32.jsonl").open(encoding="utf-8") if l.strip()]
+    gp103_ok = sum(1 for r in gp103 if r.get("ok"))
+    gp103_phys = sum(1 for r in gp103 if r.get("domain") == "Physics" and r.get("ok"))
+    print(f"GPQA-Diamond (v3.2) : {gp103_ok} / {len(gp103)} ({100*gp103_ok/len(gp103):.2f}% completed; "
+          f"{gp103_ok}/198 = {100*gp103_ok/198:.2f}% full-198; Physics {gp103_phys}/86 = {100*gp103_phys/86:.2f}%) [Brane-103B-A9B-v3.2]")
+
+    om103_raw = [json.loads(l) for l in (root / "artifacts/103b/raw_omniscience_v11_150_103b_v32.jsonl").open(encoding="utf-8") if l.strip()]
+    om103_m = json.loads((root / "artifacts/103b/summary_omniscience_v11_150_103b_v32.json").read_text(encoding="utf-8"))["metrics"]
+    print(f"AA-Omniscience (150): Acc {om103_m['correct']}/{om103_m['total']} ({om103_m['accuracy_pct']:.2f}%), "
+          f"Non-Halluc {om103_m['non_hallucination_pct']:.2f}%, Index {om103_m['omniscience_index']:+.2f} "
+          f"(raw_rows={len(om103_raw)}) [Brane-103B-A9B-v3.2]")
     return 0
 
 if __name__ == "__main__":
