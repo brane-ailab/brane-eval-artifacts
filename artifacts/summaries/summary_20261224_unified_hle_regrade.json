@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-24",
+  "protocol": "Unified single fixed T=0.0 LLM judge across all 3 Brane tiers (HLE-Diamond-100 text-only subset)",
+  "judge_model": "Brane Pulse (51B, T=0.0 fixed judge)",
+  "results": {
+    "brane_spark_35b_pass1": {
+      "recorded": 100,
+      "valid": 100,
+      "http_errors": 0,
+      "self_judge_pass": 6,
+      "unified_judge_pass": 4,
+      "exact_match": 3,
+      "abstains": 9,
+      "unified_pct_valid": 4.0
+    },
+    "brane_spark_35b_track_b2": {
+      "recorded": 100,
+      "valid": 100,
+      "http_errors": 0,
+      "self_judge_pass": 7,
+      "unified_judge_pass": 7,
+      "exact_match": 4,
+      "abstains": 3,
+      "unified_pct_valid": 7.0
+    },
+    "brane_pulse_51b_pass1": {
+      "recorded": 100,
+      "valid": 100,
+      "http_errors": 0,
+      "self_judge_pass": 8,
+      "unified_judge_pass": 8,
+      "exact_match": 5,
+      "abstains": 18,
+      "unified_pct_valid": 8.0
+    },
+    "brane_pulse_51b_track_b2": {
+      "recorded": 100,
+      "valid": 100,
+      "http_errors": 0,
+      "self_judge_pass": 11,
+      "unified_judge_pass": 11,
+      "exact_match": 5,
+      "abstains": 14,
+      "unified_pct_valid": 11.0
+    },
+    "brane_deep_103b_partial_snapshot": {
+      "recorded_at_audit": 52,
+      "valid_at_audit": 42,
+      "http_errors_at_audit": 10,
+      "self_judge_pass": 7,
+      "unified_judge_pass": 7,
+      "exact_match": 5,
+      "abstains": 0,
+      "unified_pct_valid": 16.67,
+      "unified_pct_recorded": 13.46,
+      "note": "Paused cleanly at 58/100 recorded (47 valid, 7/47 = 14.89% valid) to prioritize Terminal-Bench evaluation"
+    }
+  }
+}

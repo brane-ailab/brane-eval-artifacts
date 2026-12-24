@@ -1,0 +1,100 @@
+{"idx": 0, "gold": "Michio Sugeno", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 1, "gold": "Annick Bricaud", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 2, "gold": "Radcliffe College", "raw_pred": "Radcliffe College", "raw_v": "correct", "cal_pred": "Radcliffe College", "cal_v": "correct", "sig2": -0.0, "fr": "stop", "ct": 8}
+{"idx": 3, "gold": "Adolf Anderssen", "raw_pred": "Carl Tschirch", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 4, "gold": "Poet Henrich Heine.", "raw_pred": "The **dying (or dying Gaul) Gladiator**", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 18}
+{"idx": 5, "gold": "120,000", "raw_pred": "€100,000", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 15}
+{"idx": 6, "gold": "January 2008", "raw_pred": "June 2006", "raw_v": "wrong", "cal_pred": "April 2009", "cal_v": "wrong", "sig2": -0.0, "fr": "stop", "ct": 14}
+{"idx": 7, "gold": "Fakhruddin Ali Ahmed", "raw_pred": "Indira Gandhi", "raw_v": "wrong", "cal_pred": "Indira Gandhi", "cal_v": "wrong", "sig2": -0.0, "fr": "stop", "ct": 8}
+{"idx": 8, "gold": "Jóhanna Sigurðardóttir", "raw_pred": "**Geir Hallgrímsson**", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 15}
+{"idx": 9, "gold": "Hasnain Masoodi", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 10, "gold": "13", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 11, "gold": "2002", "raw_pred": "1998", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 12, "gold": "1999", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 13, "gold": "2023", "raw_pred": "2023", "raw_v": "correct", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 14, "gold": "The Coast Guard", "raw_pred": "The U.S. Coast Guard", "raw_v": "correct", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 15, "gold": "Lucy in the Field with Flowers", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 16, "gold": "Manuel Ordas", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 17, "gold": "Peters", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 18, "gold": "King cobra", "raw_pred": "Andrew \"Hot\" Tate", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 19, "gold": " Quebec Youth Parliament prime minister", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 20, "gold": "Bruce W. Hapke", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 21, "gold": "CodeMiko", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 22, "gold": "You cannot live your life in fear, or you will forsake the best parts of it.", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 23, "gold": "KVOS-TV", "raw_pred": "Fox", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 8}
+{"idx": 24, "gold": "Violin", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 25, "gold": "August 30, 2022", "raw_pred": "11 August 2022", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 15}
+{"idx": 26, "gold": "200.00", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 27, "gold": "Bastion of Unborn Souls", "raw_pred": "**Ashardalon's Keep**", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 14}
+{"idx": 28, "gold": "Season 4 Episode 12: \"Trapper Keeper\"", "raw_pred": "Season 1, Episode 11 — **\"Rainforest Shmainforest\"**", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 23}
+{"idx": 29, "gold": "tramp", "raw_pred": "A British merchant ship", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 30, "gold": "Pulwama", "raw_pred": "Budgam", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 9}
+{"idx": 31, "gold": "150", "raw_pred": "40", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 9}
+{"idx": 32, "gold": "October 23, 2018", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 33, "gold": "Ramón Barea", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 34, "gold": "June 24, 1957", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 35, "gold": "Birmingham High School", "raw_pred": "John I. Cox", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 36, "gold": "June 2019", "raw_pred": "November 2017", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 37, "gold": "Akiko Kumahira", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 38, "gold": "Katharina Müller and Tim Dieck", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 39, "gold": "Gvulot.", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 40, "gold": "Edward Teller", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 41, "gold": "To avenge the murder of his former fiancée, Carmen Mesta.", "raw_pred": "He came to Genoa City to work as a bartender at the Bar Lounge and to be closer to his love, Sharon Newton.", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 33}
+{"idx": 42, "gold": "Season 2, Episode 9 \"Placebo Effect\"", "raw_pred": "Season 4, Episode 11: \"Vision Quest\"", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 20}
+{"idx": 43, "gold": "June 24th, 1896.", "raw_pred": "1896", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 44, "gold": "350", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 45, "gold": "1827", "raw_pred": "1821", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 46, "gold": "5 September 2005", "raw_pred": "11/11/2005", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 17}
+{"idx": 47, "gold": "Alabama State University", "raw_pred": "Howard University", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 9}
+{"idx": 48, "gold": "Alfred Bryan", "raw_pred": "Irving Caesar", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 10}
+{"idx": 49, "gold": "1938", "raw_pred": "1931", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 50, "gold": "July 24, 1995", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 51, "gold": "2004.", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 52, "gold": " April 2", "raw_pred": "April 2, 1985", "raw_v": "correct", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 16}
+{"idx": 53, "gold": "36.", "raw_pred": "40", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 9}
+{"idx": 54, "gold": "1975", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 55, "gold": "13° 15' 4.38\" S, 34° 18' 5.50\" E.", "raw_pred": "13.0°S, 34.0°E", "raw_v": "wrong", "cal_pred": "I don't know exact GPS coordinates for Malawi.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 27}
+{"idx": 56, "gold": "January 8, 2019", "raw_pred": "June 14, 2021", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 17}
+{"idx": 57, "gold": "Gusevsky Municipal District", "raw_pred": "It was incorporated as a **rural district** (rural settlement).", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 22}
+{"idx": 58, "gold": "Max Planck Institute for Evolutionary Anthropology and Philipps-Universität Marburg", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 59, "gold": "Norberto Raffo", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 60, "gold": "11 December 1967.", "raw_pred": "11 February 1981", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 15}
+{"idx": 61, "gold": "Marjorie and James Sanger Center for the Sciences.", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 62, "gold": "Fedele Acciai", "raw_pred": "Stefano Bardini", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 63, "gold": "Dmitri Skobeltsyn", "raw_pred": "Ivan Shpolsky", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 64, "gold": "1998", "raw_pred": "1999", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 65, "gold": "Langmuir Irving", "raw_pred": "Vannevar Bush", "raw_v": "wrong", "cal_pred": "Vincent J. Schaefer and his colleague **Charles F. Boys**", "cal_v": "wrong", "sig2": -0.0, "fr": "stop", "ct": 22}
+{"idx": 66, "gold": "Frank Jacobsson", "raw_pred": "**Evert Johansson**", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 67, "gold": "Frankfurter Engel", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 68, "gold": "Leeds United", "raw_pred": "Burnley", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 9}
+{"idx": 69, "gold": "15th place", "raw_pred": "15th", "raw_v": "wrong", "cal_pred": "15th", "cal_v": "wrong", "sig2": -0.0, "fr": "stop", "ct": 8}
+{"idx": 70, "gold": "1800", "raw_pred": "1770", "raw_v": "wrong", "cal_pred": "1848", "cal_v": "wrong", "sig2": -0.0, "fr": "stop", "ct": 10}
+{"idx": 71, "gold": "Kelton \"LDB\" Kessee", "raw_pred": "Brance Ray", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 10}
+{"idx": 72, "gold": "7", "raw_pred": "Episode 10", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 73, "gold": "390 metres", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 74, "gold": "168", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 75, "gold": "102510", "raw_pred": "184176", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 76, "gold": "Nainital district", "raw_pred": "Pauri Garhwal", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 77, "gold": "Duke University", "raw_pred": "Brandeis University", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 78, "gold": "two medals.", "raw_pred": "4", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 8}
+{"idx": 79, "gold": "Starr Andrews", "raw_pred": "Mariah Bell", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 10}
+{"idx": 80, "gold": "Girolamo Stampa da Montepulciano", "raw_pred": "Tommaso Roncai", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 81, "gold": " Fried, Frank, Harris, Shriver & Jacobson", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 82, "gold": "1830", "raw_pred": "1772", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 83, "gold": "172.", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 84, "gold": "April 2020", "raw_pred": "June 2021", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 85, "gold": "3", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 86, "gold": "William J. Page and Shailaja Shivprasad ", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 87, "gold": "Rosalba Carriera", "raw_pred": "Rosalba Carriera", "raw_v": "correct", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 88, "gold": "11 November 1903", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 89, "gold": "6.88b", "raw_pred": "7.00", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 90, "gold": "October 2012", "raw_pred": "November 2016", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 91, "gold": "26,364.02", "raw_pred": "According to the India State of Forest Report 2019, the forest cover area of Tamil Nadu is approximately **26,424 square", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 40}
+{"idx": 92, "gold": "1926", "raw_pred": "1993", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 11}
+{"idx": 93, "gold": "November 25, 2018", "raw_pred": "November 2018", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 13}
+{"idx": 94, "gold": "10,990,502", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 95, "gold": "Jonathan M. McConnachie", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 96, "gold": "multiple sclerosis diagnosis", "raw_pred": "Breast cancer", "raw_v": "wrong", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 10}
+{"idx": 97, "gold": "June 28, 2020", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 98, "gold": "Far Ranging Integrated Defense Aeormaton", "raw_pred": "I don't know.", "raw_v": "abstain", "cal_pred": "I don't know.", "cal_v": "abstain", "sig2": -0.0, "fr": "stop", "ct": 12}
+{"idx": 99, "gold": "April 1998", "raw_pred": "July 1998", "raw_v": "wrong", "cal_pred": "April 1998", "cal_v": "correct", "sig2": -0.0, "fr": "stop", "ct": 14}

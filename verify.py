@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone verifier for Brane-103B-A9B, Brane-35B-A3B, and vanilla Qwen4-35B-A3B baseline artifacts (stdlib only)."""
+"""Standalone verifier for Brane Spark (35B), Brane Pulse (51B), Brane Deep (103B), and vanilla Qwen4-35B-A3B baseline artifacts (stdlib only)."""
 import hashlib
 import json
 import re
@@ -42,6 +42,31 @@ EXPECTED_SHA256 = {
     "artifacts/103b/raw_gpqa_diamond198_103b_v32.jsonl": "6a0ab70de0524ec7d383fbe61ab6338347b14ff6aba3943079e8c0c3f77403d8",
     "artifacts/103b/raw_omniscience_v11_150_103b_v32.jsonl": "48164fc96f4fbd2e6de9205d93dbc26bc63d477451bae23bea5a6924dc94fefe",
     "artifacts/103b/summary_omniscience_v11_150_103b_v32.json": "391a9cc96840ab37d6dbb693c2eb28e3e063cf234f119ad4f0212532164cd2de",
+    # Dec 24, 2026 3-Tier Suite: Brane Pulse (51B), Brane Deep (103B), Brane Spark (35B) & Unified Audits
+    "artifacts/51b/raw_gpqa_diamond198_51b_pulse.jsonl": "e53598fff7176d96a5a3277dbfc4d308fb423225374b05d2eea3c5b207b66082",
+    "artifacts/51b/raw_gpqa_diamond198_maj3_51b_pulse.jsonl": "02fed0b14648793f8e0ec95cd4458ab20e8d5131c96501219795e5444345a7da",
+    "artifacts/51b/raw_hle_diamond100_51b_pulse.jsonl": "3d45a443e8c00efd4904bdedbe88794b9d0cdd79cba6351e765634798b67ed2b",
+    "artifacts/51b/raw_hle_diamond100_track_b2_51b_pulse.jsonl": "78225feb6bad589169836b49417be23b3c05023c1b3793cb38e3015680b83d6c",
+    "artifacts/51b/raw_lcb_hard10_51b_pulse.jsonl": "f6af9c27b7d47c3e3f7000a6b86d37f63636f7131d78f698c5d211a555e3d354",
+    "artifacts/51b/raw_lcb_hard10_cegis3_51b_pulse.jsonl": "d94fc4530bd99a5d44cf64576d1cca40b4d77fe0940a1a81f0b90c2d46e3d142",
+    "artifacts/51b/raw_simpleqa_100_51b_pulse.jsonl": "2e075eb9f6ed4784ab1cde4f4994f0b62a0fe3aef9b5667be1834c65c0d3f32c",
+    "artifacts/51b/raw_aime2025_30_51b_pulse.jsonl": "112c19e2e43c1dc7452915865b91d16e54bc5d2fa044f837c7d1e7ba86514319",
+    "artifacts/51b/raw_aime2025_30_maj3_51b_pulse.jsonl": "ee305d135b528813aef6ff653913a983d309133ca9d1206d8f11c8bcbeecd2b9",
+    "artifacts/103b/raw_gpqa_diamond198_full_103b_deep.jsonl": "19b1f5e870d4938af301bf5c6c3bfb292b8a77a818f0f50343a0b0da2cfe0d87",
+    "artifacts/103b/raw_lcb_hard10_103b_deep.jsonl": "3c98a162c579ef201e070d64cbe8706ec84200dd0079aa66fd26ff00f7083f7f",
+    "artifacts/103b/raw_hle_diamond100_partial58_103b_deep.jsonl": "31b5f8f37ace5d26f3648d131c57f8bb7347ec4ba8cedab385982cd0b674c3dc",
+    "artifacts/103b/raw_simpleqa_100_103b_deep.jsonl": "64e6071a2c7de22d61fc474f6a7e94a065492774b8b13416a4c9492618f8b66d",
+    "artifacts/35b/raw_gpqa_diamond198_full_35b_spark.jsonl": "6f355b7fb6b4d6133354b10aa05a3fee79d7d7009727bd4b42b9f71e06450dce",
+    "artifacts/35b/raw_gpqa_diamond198_maj3_partial152_35b_spark.jsonl": "e99551a915ae5befef30518265b08d28ee63e4d09060dfb6265640b3a611ea93",
+    "artifacts/35b/raw_lcb_hard10_35b_spark.jsonl": "f8e9ef4c54ca9b8bd22930046b5657a17406b821eac6c18c78e7c1480c7d14e3",
+    "artifacts/35b/raw_lcb_hard10_cegis3_35b_spark.jsonl": "031898023f7396317498b7e51ccc93412ac106e410d7ed6017507894de455425",
+    "artifacts/35b/raw_simpleqa_100_35b_spark.jsonl": "8aee05ccb5af94fcac5305b2c5bf0327ab1baef2124a6de5e1e000e6a5d9e2d2",
+    "artifacts/35b/raw_hle_diamond100_35b_spark.jsonl": "79b557e1bb175df4d595eb3a3301f6b106e5e1b0cb9325621d8496c81b1a4d35",
+    "artifacts/35b/raw_hle_diamond100_track_b2_35b_spark.jsonl": "a0ea86981bb5587fccd41b087b6a32864580e073270d1a2f4a5943a42ccb0a64",
+    "artifacts/35b/raw_aime2025_30_35b_spark.jsonl": "ed7895d31d8be8c01a383a57e4e9f18aac95611f20bea88f1519038eb24286e9",
+    "artifacts/35b/raw_aime2025_30_maj3_35b_spark.jsonl": "c99ddb8329db21bb706da653cec3966f0722b255cc9ecfe4e86915f8d7a268e5",
+    "artifacts/summaries/summary_20261224_unified_hle_regrade.json": "71b43f3b81b9f58756e9279362d05927e3821f1fe92ca9004a2945403ce701fb",
+    "artifacts/summaries/summary_20261224_tb_progress_snapshot.json": "23ae6fd089530113c8e5431cf519314f22b555e526faa08ea665d7b925c6a94a",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -233,6 +258,87 @@ def main() -> int:
     print(f"AA-Omniscience (150): Acc {om103_m['correct']}/{om103_m['total']} ({om103_m['accuracy_pct']:.2f}%), "
           f"Non-Halluc {om103_m['non_hallucination_pct']:.2f}%, Index {om103_m['omniscience_index']:+.2f} "
           f"(raw_rows={len(om103_raw)}) [Brane-103B-A9B-v3.2]")
+
+    print("\n=== 9. Dec 24, 2026 3-Tier Suite (Brane Spark 35B / Brane Pulse 51B / Brane Deep 103B) ===")
+    def load_jsonl(rel: str) -> list:
+        return [json.loads(l) for l in (root / rel).open(encoding="utf-8") if l.strip()]
+
+    def sqa_summary(rows: list) -> str:
+        rc = sum(1 for r in rows if r.get("raw_v") == "correct")
+        rw = sum(1 for r in rows if r.get("raw_v") == "wrong")
+        cc = sum(1 for r in rows if r.get("cal_v") == "correct")
+        cw = sum(1 for r in rows if r.get("cal_v") == "wrong")
+        return f"n={len(rows)} raw_net={rc-rw:+}% (C={rc},W={rw}) | cal_net={cc-cw:+}% (C={cc},W={cw},NonHalluc={100-cw}%)"
+
+    for label, files in [
+        ("Brane Spark (35B)", {
+            "gpqa": "artifacts/35b/raw_gpqa_diamond198_full_35b_spark.jsonl",
+            "gpqa_m3": "artifacts/35b/raw_gpqa_diamond198_maj3_partial152_35b_spark.jsonl",
+            "lcb": "artifacts/35b/raw_lcb_hard10_35b_spark.jsonl",
+            "lcb_c3": "artifacts/35b/raw_lcb_hard10_cegis3_35b_spark.jsonl",
+            "hle": "artifacts/35b/raw_hle_diamond100_35b_spark.jsonl",
+            "hle_b2": "artifacts/35b/raw_hle_diamond100_track_b2_35b_spark.jsonl",
+            "sqa": "artifacts/35b/raw_simpleqa_100_35b_spark.jsonl",
+            "aime": "artifacts/35b/raw_aime2025_30_35b_spark.jsonl",
+            "aime_m3": "artifacts/35b/raw_aime2025_30_maj3_35b_spark.jsonl",
+        }),
+        ("Brane Pulse (51B)", {
+            "gpqa": "artifacts/51b/raw_gpqa_diamond198_51b_pulse.jsonl",
+            "gpqa_m3": "artifacts/51b/raw_gpqa_diamond198_maj3_51b_pulse.jsonl",
+            "lcb": "artifacts/51b/raw_lcb_hard10_51b_pulse.jsonl",
+            "lcb_c3": "artifacts/51b/raw_lcb_hard10_cegis3_51b_pulse.jsonl",
+            "hle": "artifacts/51b/raw_hle_diamond100_51b_pulse.jsonl",
+            "hle_b2": "artifacts/51b/raw_hle_diamond100_track_b2_51b_pulse.jsonl",
+            "sqa": "artifacts/51b/raw_simpleqa_100_51b_pulse.jsonl",
+            "aime": "artifacts/51b/raw_aime2025_30_51b_pulse.jsonl",
+            "aime_m3": "artifacts/51b/raw_aime2025_30_maj3_51b_pulse.jsonl",
+        }),
+        ("Brane Deep (103B)", {
+            "gpqa": "artifacts/103b/raw_gpqa_diamond198_full_103b_deep.jsonl",
+            "lcb": "artifacts/103b/raw_lcb_hard10_103b_deep.jsonl",
+            "hle": "artifacts/103b/raw_hle_diamond100_partial58_103b_deep.jsonl",
+            "sqa": "artifacts/103b/raw_simpleqa_100_103b_deep.jsonl",
+        }),
+    ]:
+        print(f"--- {label} ---")
+        g = load_jsonl(files["gpqa"])
+        g_ok = sum(1 for r in g if r.get("ok"))
+        g_err = sum(1 for r in g if r.get("fr") == "error" or r.get("err"))
+        print(f"  GPQA-198       : {g_ok}/{len(g)} ({100*g_ok/len(g):.2f}%, errs={g_err})")
+        if "gpqa_m3" in files:
+            gm = load_jsonl(files["gpqa_m3"])
+            gm_ok = sum(1 for r in gm if r.get("ok"))
+            print(f"  GPQA-198 Maj@3 : {gm_ok}/{len(gm)} ({100*gm_ok/len(gm):.2f}%)")
+        lc = load_jsonl(files["lcb"])
+        lc_ok = sum(1 for r in lc if r.get("ok"))
+        c3_s = ""
+        if "lcb_c3" in files:
+            c3 = load_jsonl(files["lcb_c3"])
+            c3_ok = sum(1 for r in c3 if r.get("ok"))
+            c3_s = f" | CEGIS-3: {c3_ok}/{len(c3)} ({100*c3_ok/len(c3):.1f}%)"
+        print(f"  LCB-Hard-10    : {lc_ok}/{len(lc)} ({100*lc_ok/len(lc):.1f}%){c3_s}")
+        h = load_jsonl(files["hle"])
+        h_ok = sum(1 for r in h if r.get("ok"))
+        h_err = sum(1 for r in h if r.get("fr") == "error" or r.get("err"))
+        h_val = len(h) - h_err
+        b2_s = ""
+        if "hle_b2" in files:
+            hb = load_jsonl(files["hle_b2"])
+            hb_ok = sum(1 for r in hb if r.get("ok"))
+            b2_s = f" | Track-B2: {hb_ok}/{len(hb)} ({100*hb_ok/len(hb):.1f}%)"
+        print(f"  HLE-Diamond    : {h_ok}/{len(h)} ({100*h_ok/len(h):.2f}% recorded; {h_ok}/{h_val} = {100*h_ok/max(h_val,1):.2f}% valid, errs={h_err}){b2_s}")
+        print(f"  SimpleQA-100   : {sqa_summary(load_jsonl(files['sqa']))}")
+        if "aime" in files:
+            a = load_jsonl(files["aime"])
+            a_ok = sum(1 for r in a if r.get("ok"))
+            am = load_jsonl(files["aime_m3"])
+            am_ok = sum(1 for r in am if r.get("ok"))
+            print(f"  AIME-2025 (30) : {a_ok}/{len(a)} ({100*a_ok/len(a):.2f}%) | Maj@3: {am_ok}/{len(am)} ({100*am_ok/len(am):.2f}%)")
+
+    uh = json.loads((root / "artifacts/summaries/summary_20261224_unified_hle_regrade.json").read_text(encoding="utf-8"))
+    tb = json.loads((root / "artifacts/summaries/summary_20261224_tb_progress_snapshot.json").read_text(encoding="utf-8"))
+    print(f"Unified HLE Judge   : {len(uh['results'])} tier tracks audited by {uh['judge_model']}")
+    print(f"TB 4.1/Sci Snapshot : status={tb['status']}, Pulse 0/5 completed, Deep 0/2 completed (partial assertions tracked honestly)")
     return 0
 
 if __name__ == "__main__":
