@@ -268,8 +268,8 @@
   <!-- Row 13: AA Intelligence Index v5.0.2 (Official vs Est. Local Proxy*) -->
   <text x="16" y="648" class="bench">AA Index v5.0.2</text>
   <text x="16" y="662" class="bench-sub">Official / Est. Proxy*</text>
-  <text x="270" y="648" class="val-b35">~26.8*</text>
-  <text x="270" y="662" class="val-bsub">Est. 26.0–27.5</text>
+  <text x="270" y="648" class="val-b35">~27.2*</text>
+  <text x="270" y="662" class="val-bsub">Est. 26.4–27.9</text>
   <text x="400" y="648" class="val-b51">~30.0*</text>
   <text x="400" y="662" class="val-bsub">Est. 29.0–31.0</text>
   <text x="535" y="648" class="val-b103">~33.8*</text>

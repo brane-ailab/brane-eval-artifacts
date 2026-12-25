@@ -70,9 +70,9 @@ EXPECTED_SHA256 = {
     # Dec 25, 2026 2x2 Controlled A/B Proofs, Spark v1.2b-StageA & Official Harbor Agentic Snapshots
     "artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl": "d6d46dfd060341e4375754444856bc467c294a83ee74f3b9033b97ceff3f069a",
     "artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl": "241a50e0b0b7999abec3d9b97f286433bbdc5d49a476e904cf48d54a1673d0a2",
-    "artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl": "3f8a916610d6e8c6ee149421d9b1a86aba12c09ecd831b06cc945642eca31d56",
+    "artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl": "20655569cf1a52c96fea61446560ab775dde2fa13b0db1f8746cdaa7729233c7",
     "artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl": "49e135b9cf4114d5349f4a5ff4a8607302778f835ae829549f469073efb58467",
-    "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json": "3db8835c2447af2678a45cd78fd5fdff4baef31bde0ea38a41aa98e963e447c8",
+    "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json": "5db61eaf786635dec23679cc7341ad5040c08ed15d27de44289666a1c491994e",
 }
 
 def extract_last_boxed_int(text: str) -> str:
