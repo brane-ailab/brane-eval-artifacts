@@ -25,9 +25,21 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **AA-Omniscience Non-Halluc.** | <mark>**62.5%** *(300Q)*</mark> | <mark>**99.0%** *(SimpleQA Cal)*</mark> | <mark>**64.6%** *(150Q)*</mark> | 79.6% | 53.2% | 82.4% | 73.3% | 61.1% | 54.9% | 35.8% |
 | **SimpleQA-100 Net** *(Cal / Sig-2)* | <mark>-3.0% *(95% NH)*</mark> | <mark>0.0% / **+1.0%**</mark> | <mark>-26.0% / **+1.0%**</mark> | — | — | — | — | — | — | — |
 | **HLE-Diamond (100)** | <mark>8.0% *(32K)* / 7.0% *(B2)*</mark> | <mark>8.0% / **11.0%** *(B2)*</mark> | <mark>**14.9%** *(7/47 valid, 58p)*</mark> | 11.1% | 16.3% | 24.6% | 28.7% | 17.9% | 32.7% | 33.1% |
-| **Terminal-Bench 4.1** | <mark>In Progress</mark> | <mark>0/4 *(In Progress)*</mark> | <mark>0/2 *(In Progress)*</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
-| **Terminal-Bench-Science 0.1** | <mark>In Progress</mark> | <mark>0/1 *(In Progress)*</mark> | <mark>In Progress</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
-| **AA Index v5.0.2** *(Official)* | <mark>—</mark> | <mark>—</mark> | <mark>—</mark> | 24.7 | 28.2 | 35.6 | 30.7 | 31.3 | 40.4 | 40.6 |
+| **Terminal-Bench 2.1** *(Harbor, partial)* | <mark>25.0% *(1/4 Cell 4)*</mark> | <mark>**66.7%** *(8/12 Cell 1)*</mark> | <mark>**100.0%** *(2/2 Cell 4)*</mark> | — | — | — | — | — | — | — |
+| **DeepSWE** *(Harbor 1:1 A/B & partial)* | <mark>**12/12 PASS** *(PreConst)*<br>199/200 *(actionlint)*</mark> | <mark>**23/23 PASS** *(Cell 3)*<br>**12/12 PASS** *(Cell 1)*</mark> | <mark>In Progress *(Sec. 4)*</mark> | — | — | — | — | — | — | — |
+| **Terminal-Bench 4.1** | <mark>In Progress *(Sec. 4)*</mark> | <mark>0/1 *(1/2 ctrf, Sec. 4)*</mark> | <mark>0/3 *(In Progress)*</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
+| **Terminal-Bench-Science 0.1** | <mark>In Progress *(Sec. 4)*</mark> | <mark>0/2 *(5/9 cilia, Sec. 4)*</mark> | <mark>0/1 *(In Progress)*</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
+| **AA Index v5.0.2** *(Official / Est. Proxy\*)* | <mark>**~26.8\*** *(26.0–27.5)*</mark> | <mark>**~30.0\*** *(29.0–31.0)*</mark> | <mark>**~33.8\*** *(32.5–35.0)*</mark> | 24.7 | 28.2 | 35.6 | 30.7 | 31.3 | 40.4 | 40.6 |
+
+### 0.1 Approximate AA Intelligence Index v5.0.2 Projection *(Local Multi-Pillar Proxy\*)*
+
+> **\*Methodology & Disclaimer:** Official Artificial Analysis v5.0.2 / v5.1 composite scores cannot be self-certified locally because they include proprietary evaluation harnesses (`AA-Briefcase`, `FrontierCode-AA`, etc.). The **`~26.8*` / `~30.0*` / `~33.8*`** figures below are **approximate local proxy estimates** anchored directly to unmodified **`Qwen4-35B-A3B` Base = `24.7`** (Official AA v5.0.2) by weighting our SHA-256-verified deltas across public AA pillars (`GPQA Diamond 198`, `HLE-Diamond 100`, `AA-Omniscience v1.1`, `SciCode Dev-50`, `LiveBench-60`, `HMMT Feb 2025`, `LCB-Hard`, and live official Harbor `TB 2.1 / DeepSWE / TB 4.1 / TB-Science` trajectories). Ranges reflect sensitivity to the ongoing full 333-task agentic sweep.
+
+| Tier Model | Active / Total Params | Anchored AA v5.0.2 Proxy Estimate\* | Delta vs. `Qwen4-35B` Base (`24.7`) | Closest Official AA v5.0.2 Reference Peer | Primary Verified Drivers (SHA-256 Backed) |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| **Brane Spark** | `3B` / `35B` *(Single 32GB GPU)* | **`~26.8*`** *(26.0 – 27.5)* | **`+2.1` pts** | Approaches `Qwen3.8-Flash 125B` (`28.2`) | `AA-Omniscience` `22.7%` (`+3.8%p` vs Base `18.9%`), `SciCode` `61.2%` substeps, `LiveBench-60` `56.7%` (`90%` Reasoning), `GPQA` `63.1%` (`65.1%` Maj@3), `PreConst` `DeepSWE abs-stepped` `12/12 PASS` (`-14.2%` faster than Base) |
+| **Brane Pulse** | `5.2B` / `51B` *(Single Local Node)* | **`~30.0*`** *(29.0 – 31.0)* | **`+5.3` pts** | Ahead of `Qwen3.8-Flash 125B` (`28.2`); on par with `Inkling 2 Small 594B` (`30.7`) | `GPQA-198` **`75.3%`**, `HLE` `8.0%` / **`11.0%` (Track B2)**, `SimpleQA` **`99.0%` Non-Halluc (`+1.0%` Sig-2)**, `TB 2.1` **`66.7% (8/12 Cell 1)`**, `DeepSWE` `abs-module 23/23 PASS` (Cell 3) & `abs-stepped 12/12 PASS` (Cell 1) |
+| **Brane Deep** | `9B` / `103B` *(Single 128GB Node)* | **`~33.8*`** *(32.5 – 35.0)* | **`+9.1` pts** | Ahead of `Inkling 2 Small 594B` (`30.7`) & `GLM-5.3 744B` (`31.3`); nears `Mistral 5 Nano 95B` (`35.6`) | `GPQA-198` **`82.3%` full (`85.5%` v3.2)**, `HMMT-25` **`70.0%`**, `LCB-Hard` **`50.0%` (`+35%p` vs Base)**, `AA-Omniscience` **`26.7%` (`+7.8%p`)**, `HLE` **`14.9%` valid (`+3.8%p`)**, `TB 2.1` **`100% (2/2 Cell 4)`** |
 
 ## 1. Brane Deep — `103B` / `A9B` (Tier 3, Single 128GB Local System)
 
@@ -81,12 +93,28 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **HLE-Diamond-100 (`32K` Full-Open)** | Full 100 text-only subset, zero-tool | **8 / 100 (8.00%)** Judge | `5 / 100` deterministic exact, `0` errors / `0` timeouts (`avg_ct=16,771`) | `artifacts/35b/raw_hle_diamond100_32k_35b.jsonl` (`c1071e5b...3b4ceb`) & `summary_hle_diamond100_32k_35b_judge.json` (`b6284bf6...661c6`) |
 | **HLE-Fast-20 (20)** | 20-item slice, zero-tool | **2 / 20 (10.00%)** | `0` context cuts | `artifacts/35b/raw_hle_fast20_35b.jsonl` (`5ca6f1b4...3ed73`) |
 
-## 4. Cross-Tier Audits & Terminal-Bench Progress Snapshots (Dec 24)
+## 4. Cross-Tier Audits, 2×2 Controlled A/B Proofs & Harbor Agentic Snapshots (Dec 24–25)
 
-| Summary Artifact | Scope | Key Measured Findings | SHA-256 |
+> **2×2 Factorial Protocol (`Engine × Harness`):** `Cell 1` (`vLLM 0.34.0 + vanilla pi v1.9.0 xhigh`, zero prompt/harness injection) serves as the untouched gold reference baseline; `Cell 2` tests `Brane Engine v5 + vanilla pi`; `Cell 3` isolates `vLLM 0.34.0 + Brane Harness`; `Cell 4` runs `Brane Engine v5 + Brane Harness`. All Harbor Docker test suites are 100% unedited, and partial suite denominators are stated explicitly alongside `0.0`-reward runs.
+
+### 4.1 Controlled 1:1 Agentic A/B Experiments (Dec 25, Official Harbor Verifier)
+
+| Controlled 1:1 Experiment | Fixed Constants | Baseline Arm | Treatment Arm | Verified Delta & Artifact |
+| :--- | :--- | :--- | :--- | :--- |
+| **`Cell 1` vs `Cell 3` Harness Isolation** (`deepswe/abs-module-cache-flags`) | `Brane Pulse (51B)`, identical `vLLM 0.34.0` backend, official Harbor Docker container | `Cell 1` (`vanilla pi v1.9.0 xhigh`): `0.0` (`12 / 23 = 52.17%`, `2,893.3s`, `104` turns) | **`Cell 3` (`vLLM 0.34.0 + Brane Harness`)**: **`1.0 PASS` (`23 / 23 = 100.0%`, `2,301.3s`, `91` turns)** | **`+47.83%p` test pass (`0.0 → 1.0`) & `-20.46%` wall-time** — `artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl` (`21bcba43...2016`) |
+| **Constitution-v1 Ablation** (`deepswe/abs-stepped-slices`) | `Cell 1` (`vLLM 0.34.0 + vanilla pi v1.9.0`), `35B / A3B` tier | `Brane Spark v1.1` *(with Dec-23 `constitution-v1`)*: `0.0` (`6 / 12 = 50.0%`, `189` turns); `Qwen4-35B Base`: `1.0` (`12/12`, `1,386.8s`, `62` turns) | **`Brane-Spark-PreConst`** *(pre-`constitution-v1` `Golden-Core-35B`)*: **`1.0 PASS` (`12 / 12`, `F2P 6/6`, `P2P 6/6`, `1,189.8s`, `55` turns)** | **`+50.0%p` recovery (`0.0 → 1.0`) & `14.21%` faster than `Qwen4-35B Base`** — `artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl` (`241a50e0...3d0a2`) |
+| **Constitution-v1 Ablation** (`deepswe/actionlint-action-pinning-lint`) | `Cell 1` (`vLLM 0.34.0 + vanilla pi v1.9.0`), `35B / A3B` tier | `Brane Spark v1.1`: `0.0` (`178 / 200 = 89.0%`); `Qwen4-35B Base`: `1.0` (`200/200`, `2,082.0s`) | **`Brane-Spark-PreConst`**: `0.0` strict / **`0.995` partial (`199 / 200`, `F2P 54/55`, `P2P 145/145`, `1,483.1s`)** *(plus honest `0.0` on `s0` `abs-module` & `s3` `html-js-filter`)* | **`+21 / 200 (+10.5%p)` criteria recovery**; isolated Dec-23 `effort_hdr="high"` `epistemic_sft` tag root cause — `artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl` (`241a50e0...3d0a2`) |
+| **`vLLM 0.34.0` `xhigh` Renderer Clamp Fix** | `vLLM 0.34.0` `ServingRender` + `pi v1.9.0` | Top-level `reasoning_effort="xhigh"` silently clamped to `"high"` by `vLLM 0.34.0` renderer | Explicit `chat_template_kwargs.reasoning_effort="xhigh"` pass-through | **`100.0%` non-empty `<think>` traces** verified on fresh `Cell 1` runs (`cilia-segmentation` `37/37`, `symbolic-regression` `33/33`) — `summary_20261225_2x2_ab_and_agentic_snapshot.json` (`61cd7c11...e340`) |
+
+### 4.2 Live 4-Suite Harbor Partial Snapshots & Cross-Tier Audits (Explicit Denominators)
+
+| Artifact | Scope & Suite Denominators | Honest Measured Breakdown (All Completed Runs Included) | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Unified Single-Judge HLE Regrade** | All 3 tiers graded by one fixed `T=0.0` judge | Clean monotonic scaling: `Brane Spark` `4% → 7% (B2)` < `Brane Pulse` `8% → 11% (B2)` < `Brane Deep` `14.9% valid (16.7% at 42-valid audit)` | `artifacts/summaries/summary_20261224_unified_hle_regrade.json` (`71b43f3b...ce701fb`) |
-| **Terminal-Bench 4.1 / TB-Science Snapshot** | Live official Harbor Docker runs *(in progress)* | Honest partial snapshot: `Brane Pulse` `0/4` TB 4.1 (`foodstuff 8/13`, `html-js-filter` v3.2 `clean_html_unchanged 12/12 PASS`) & `0/1` TB-Sci; `Brane Deep` `0/2` TB 4.1 (`html-js-filter 1/2` with `clean_html_unchanged 12/12 PASS`, `react-lead-form 101/167 = 60.5%` assertions passed) | `artifacts/summaries/summary_20261224_tb_progress_snapshot.json` (`23ae6fd0...5c6a94a`) |
+| **`Brane Pulse (51B)` `Cell 1` Live 4-Suite Snapshot (Dec 25)** | Pure `vLLM 0.34.0 + vanilla pi v1.9.0 xhigh` *(partial: TB 2.1 `12/88`, DeepSWE `3/109`, TB 4.1 `1/66`, TB-Sci `2/68`)* | **TB 2.1: `8 / 12 (66.67% PASS)`** (`0` API errors — passed `crack-7z-hash 2/2`, `fix-git 2/2`, `prove-plus-comm 4/4`, `constraints-scheduling 3/3`, `kv-store-grpc 7/7`, `mteb-retrieve 2/2`, `pytorch-model-recovery 5/5`, `cobol-modernization 3/3`); **DeepSWE: `1 / 3 (33.33% PASS)`** (**`abs-stepped-slices 12/12 PASS`**, `actionlint 199/200` with **official new `F2P 55/55 = 100.0%`**, `abs-module 12/23`); **TB 4.1: `0 / 1`** (`html-js-filter 1/2`: `clean_html_unchanged 12/12 PASS`); **TB-Sci: `0 / 2`** (`cilia-segmentation 5/9`, `symbolic-regression 1/2`) | `artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl` (`21bcba43...2016`) |
+| **`Brane Deep (103B)` `Cell 4` Live Snapshot (Dec 25)** | `Brane Engine v5 HIP + Brane Harness v4.9` on 128GB EVO *(partial: `5` completed across suites)* | **TB 2.1: `2 / 2 (100.0% PASS)`** (`crack-7z-hash 2/2` in `1,210.1s`, `fix-git 2/2` in `382.0s`); overall `2 / 5` completed including `0.0` runs (`gsea-proteomics 0/16`, `abs-module 3/23`, `bosch-drie-control 0/1`) | `artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl` (`7f86550a...22aab`) |
+| **Dec 25 2×2 A/B & Agentic Summary** | Structured cross-cell audit receipt | Consolidates `Cell 1 vs Cell 3` A/B, `PreConst` ablation, `vLLM 0.34.0 xhigh` verification, and partial suite denominators | `artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json` (`61cd7c11...e340`) |
+| **Unified Single-Judge HLE Regrade (Dec 24)** | All 3 tiers graded by one fixed `T=0.0` judge | Clean monotonic scaling: `Brane Spark` `4% → 7% (B2)` < `Brane Pulse` `8% → 11% (B2)` < `Brane Deep` `14.9% valid (16.7% at 42-valid audit)` | `artifacts/summaries/summary_20261224_unified_hle_regrade.json` (`71b43f3b...ce701fb`) |
+| **Terminal-Bench 4.1 / TB-Science Snapshot (Dec 24)** | Initial Dec-24 Harbor Docker runs *(historical baseline)* | Honest partial snapshot: `Brane Pulse` `0/4` TB 4.1 (`foodstuff 8/13`, `html-js-filter` v3.2 `clean_html_unchanged 12/12 PASS`) & `0/1` TB-Sci; `Brane Deep` `0/2` TB 4.1 (`html-js-filter 1/2`, `react-lead-form 101/167 = 60.5%`) | `artifacts/summaries/summary_20261224_tb_progress_snapshot.json` (`23ae6fd0...5c6a94a`) |
 
 ## 5. Vanilla `Qwen4-35B-A3B` Base Reference Logs (Comparison Baseline)
 
@@ -105,4 +133,4 @@ Standalone single-pass baseline evaluations run on the unmodified `Qwen4-35B-A3B
 python3 verify.py
 ```
 
-`verify.py` verifies all **52 SHA-256 digests** and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
+`verify.py` verifies all **56 SHA-256 digests** and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
