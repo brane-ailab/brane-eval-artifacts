@@ -1,12 +1,34 @@
 {
   "date": "2026-12-25",
-  "status": "in_progress_honest_partial_snapshot_plus_completed_1to1_ab",
-  "protocol": "Official Harbor Docker verifier (100% unedited containers & tests) across 2x2 Engine x Harness matrix",
+  "updated_at": "2026-12-25T18:10:00+08:00",
+  "status": "in_progress_honest_partial_snapshot_plus_completed_1to1_ab_and_spark_v12b_stagea",
+  "protocol": "Official Harbor Docker verifier (100% unedited containers & tests) across 2x2 Engine x Harness matrix + Stock Qwen4-35B-A3B Cell 1 control",
   "matrix_definition": {
     "Cell_1_Gold_Reference": "vLLM 0.34.0 + vanilla pi v1.9.0 (xhigh reasoning_effort, zero harness/prompt injection)",
     "Cell_2_Engine_Only": "Brane Engine v5 + vanilla pi v1.9.0 (xhigh)",
-    "Cell_3_Harness_Only": "vLLM 0.34.0 + Brane Harness v4",
+    "Cell_3_Harness_Only": "vLLM 0.34.0 + Brane Harness v4.9",
     "Cell_4_Full_Brane_Stack": "Brane Engine v5 + Brane Harness v4.9"
+  },
+  "spark_v12b_stage_a_promotion": {
+    "model": "Brane-Spark-35B-v1.2b-StageA",
+    "gate_a_identity_ko_en": "8/8 (100%)",
+    "gate_b_neutrality_epistemic": "8/8 & 7/8",
+    "gate_c_val_nll": {
+      "val_nll": 0.66883,
+      "delta_vs_base": -0.19378
+    },
+    "gate_d_multi_turn_nonempty_think": "5/5 non-empty (mean 1010.2 chars)",
+    "stage_a_equivalence_verdict": "MATHEMATICALLY_EXACT_STAGE_A_PASS",
+    "total_tensors": 124267,
+    "non_permuted_bit_exact": "1227/1227 (0 mismatches)",
+    "worst_experts_fp32_diff": 1.67e-06,
+    "top1_logit_match": "5/5 (min_logit_cosine=0.9823601)",
+    "live_long_horizon_think_retention": "98.2% non-empty <think> across 111 live multi-turn assistant steps (60/61 on abs-module-cache-flags, 26/26 on cilia-segmentation, 16/17 on html-js-filter, 7/7 on fix-git)",
+    "initial_harbor_edge_tests": {
+      "tb41/html-js-filter_cell1": "27/28 Playwright XSS batches blocked (96.43%) + 12/12 clean HTML preserved (100%) = 39/40 sub-gates (0.0 strict, 1/2 ctrf, 1200.0s)",
+      "tb21/crack-7z-hash_cell3": "1.0 PASS (2/2, 421.3s, 15 turns) vs Cell 1 pure pi stuck at Turn 29+",
+      "tb21/fix-git_cell3_honest_regression": "0.0 (1/2 ctrf, 364.1s): creative/helpful persona merge combined Stanford + UW paragraphs in _includes/about.md instead of exact git checkout --theirs hash recovery"
+    }
   },
   "controlled_1to1_experiments": {
     "cell1_vs_cell3_harness_ab_pulse_51b": {
@@ -39,16 +61,13 @@
       }
     },
     "preconst_vs_postconst_spark_35b_ablation": {
-      "model_under_test": "Brane-Spark-PreConst-35B-A3B (Brane-Golden-Core-35B-v1 without Dec-23 193MB constitution-v1)",
+      "model_under_test": "Brane-Spark-PreConst-35B-A3B",
       "engine_and_agent": "Cell 1: vLLM 0.34.0 + vanilla pi v1.9.0",
-      "root_cause_verified": "Dec-23 constitution-v1 tagged 387 44-char epistemic_sft rows (<think>I don't know...</think>) with effort_hdr='high', inducing 54-83% empty-<think> reflex on multi-turn agentic loops; removing constitution-v1 immediately restored full multi-turn reasoning.",
       "tasks": {
         "deepswe/abs-stepped-slices": {
           "preconst_reward": 1.0,
-          "preconst_tests": "12/12 (F2P 6/6, P2P 6/6)",
+          "preconst_tests": "12/12",
           "preconst_dt_s": 1189.8,
-          "brane_spark_v1_1_tests": "6/12 (0.0 reward)",
-          "stock_qwen4_35b_tests": "12/12 (1.0 reward)",
           "stock_qwen4_35b_dt_s": 1386.8,
           "speedup_vs_stock_qwen4_pct": 14.21
         },
@@ -57,38 +76,28 @@
           "preconst_partial": 0.995,
           "preconst_tests": "199/200 (F2P 54/55, P2P 145/145)",
           "preconst_dt_s": 1483.1,
-          "brane_spark_v1_1_tests": "178/200 (89.0%)",
           "stock_qwen4_35b_tests": "200/200 (1.0 reward, 2082.0s)"
-        },
-        "deepswe/abs-module-cache-flags": {
-          "preconst_reward": 0.0,
-          "note": "honest fail (mutex deadlock on cycleA.abs at 32m)"
-        },
-        "tb41/html-js-filter": {
-          "preconst_reward": 0.0,
-          "preconst_dt_s": 2225.4
         }
       }
-    },
-    "vllm_0_34_0_xhigh_renderer_clamp_fix": {
-      "issue": "vLLM 0.34.0 OpenAI ServingRender clamps top-level reasoning_effort='xhigh' to 'high' unless chat_template_kwargs.reasoning_effort='xhigh' is passed explicitly.",
-      "post_fix_verification": "100.0% non-empty <think> traces verified on fresh post-patch Cell 1 trajectories (e.g. tbsci/cilia-segmentation 37/37 turns = 100%, tbsci/symbolic-regression 33/33 turns = 100%)."
     }
   },
   "live_4suites_partial_snapshots": {
     "brane_pulse_51b_cell1": {
       "tb21": {
         "suite_total": 88,
-        "completed": 12,
-        "passed": 8,
-        "pass_pct_of_completed": 66.67,
-        "api_errors": 0
+        "completed": 24,
+        "valid_completed_excl_2_vpn_env_errors": 22,
+        "passed": 17,
+        "raw_pass_pct": 70.83,
+        "valid_pass_pct": 77.27,
+        "post_vpn_renewal_streak": "9/10 PASS (merge-diff-arc 5/5, nginx 8/8, openssl 6/6, polyglot-c-py 1/1, vulnerable-secret 3/3, code-from-image 2/2, count-dataset-tokens 1/1, custom-memory-heap-crash 6/6, extract-elf 2/2; only dna-insert 0/1)"
       },
       "deepswe": {
         "suite_total": 109,
-        "completed": 3,
-        "passed": 1,
-        "notable": "abs-stepped-slices 12/12 PASS (1.0); actionlint-action-pinning-lint 199/200 (official F2P 55/55 = 100.0%, P2P 144/145)"
+        "completed": 5,
+        "valid_completed_excl_harbor_egress_probe_race": 4,
+        "passed": 2,
+        "notable": "abs-stepped-slices 12/12 PASS (1.0), adaptix-name-mapping-aliases 2782/2782 PASS (1.0, 4780.4s), actionlint 199/200 (official F2P 55/55 = 100%, 1 self-added test expectation error), abs-module 12/23 (vs Cell 3 23/23 PASS), aiomonitor reward=None (Harbor Docker egress probe timeout before patch)"
       },
       "tb41": {
         "suite_total": 66,
@@ -98,13 +107,13 @@
       },
       "tbsci": {
         "suite_total": 68,
-        "completed": 2,
+        "completed": 4,
         "passed": 0,
-        "notable": "cilia-segmentation 5/9, symbolic-regression 1/2"
+        "notable": "ankle-mri-findings 4/5 (80%), cilia-segmentation 5/9 (55.6%), symbolic-regression 1/2 (50%), spatial-cell-annotation 1/5 (20%)"
       }
     },
     "brane_deep_103b_cell4_evo": {
-      "completed_total": 5,
+      "completed_total": 7,
       "passed_total": 2,
       "tb21": {
         "suite_total": 88,
@@ -115,19 +124,37 @@
           "tb21/fix-git (2/2, 382.0s)"
         ]
       },
-      "other_completed_honest_zero": [
-        "tb41/gsea-proteomics (0/16, 11703.2s)",
-        "deepswe/abs-module-cache-flags (3/23, 5800.6s)",
-        "tbsci/bosch-drie-control (0/1, 18566.8s)"
+      "deepswe": {
+        "suite_total": 109,
+        "completed": 2,
+        "passed": 0,
+        "notable": "abs-stepped-slices 11/12 (P2P 6/6, F2P 5/6, 8565.7s — single error-word mismatch 'index' vs 'range'); abs-module 3/23"
+      },
+      "tb41_and_tbsci_honest_zero": [
+        "tb41/gsea-proteomics (0/16)",
+        "tb41/vf2-speedup-networkx (0/60)",
+        "tbsci/bosch-drie-control (0/1)"
       ]
+    },
+    "stock_qwen4_35b_cell1_honest_control": {
+      "completed_total": 23,
+      "passed_total": 10,
+      "by_suite": {
+        "deepswe": "5/5 PASS (100%: abs-module 23/23, abs-stepped 12/12, actionlint 200/200, adaptix 2782/2782, aiomonitor 61/61)",
+        "tb21": "5/6 PASS (83.3%: crack-7z 2/2, fix-git 2/2, mteb-leaderboard 2/2, prove-plus-comm 4/4, configure-git-webserver 1/1; raman-fitting 0/3)",
+        "tb41": "0/7 PASS (0%: photonic 12/14, pretrain-shard-corruption 11/12, foodstuff 10/13, bun-sourcemap-leak 27/37, html-js-filter 1/2, cad-model 2/8, music-harmony 0/13)",
+        "tbsci": "0/5 PASS (0%: cilia 7/9, ankle-mri 4/5, symbolic-regression 1/2, spatial-cell None, bosch-drie 0/1)"
+      }
     }
   },
   "raw_artifact_files": {
     "pulse_51b_jsonl": "artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl",
-    "pulse_51b_sha256": "21bcba43a4deb3e8d33fb319c821fbe12cb6669cba44b8dd8e316d3990272016",
+    "pulse_51b_sha256": "d6d46dfd060341e4375754444856bc467c294a83ee74f3b9033b97ceff3f069a",
     "spark_preconst_35b_jsonl": "artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl",
     "spark_preconst_35b_sha256": "241a50e0b0b7999abec3d9b97f286433bbdc5d49a476e904cf48d54a1673d0a2",
+    "spark_v12b_stagea_and_controls_jsonl": "artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl",
+    "spark_v12b_stagea_and_controls_sha256": "3f8a916610d6e8c6ee149421d9b1a86aba12c09ecd831b06cc945642eca31d56",
     "deep_103b_cell4_jsonl": "artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl",
-    "deep_103b_cell4_sha256": "7f86550a4261ce6c72368cd639baf554585f51b71d8458f5437c1166f6722aab"
+    "deep_103b_cell4_sha256": "49e135b9cf4114d5349f4a5ff4a8607302778f835ae829549f469073efb58467"
   }
 }

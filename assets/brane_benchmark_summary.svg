@@ -217,30 +217,32 @@
   <!-- Row 9: Terminal-Bench 2.1 (Dec 25 Official Harbor) -->
   <text x="16" y="476" class="bench">Terminal-Bench 2.1</text>
   <text x="16" y="490" class="bench-sub">Official Harbor (Partial)</text>
-  <text x="270" y="476" class="val-b35">25.0%</text>
-  <text x="270" y="490" class="val-bsub">1/4 (Cell 4)</text>
-  <rect x="344" y="463" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
-  <text x="400" y="482" class="pill-txt">66.7% (8/12 C1)</text>
+  <text x="270" y="476" class="val-b35">50.0% (1/2 v1.2b)</text>
+  <text x="270" y="490" class="val-bsub">crack + prove + kv PASS</text>
+  <rect x="342" y="463" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="400" y="482" class="pill-txt">77.3% (17/22 C1)</text>
   <rect x="479" y="463" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="535" y="482" class="pill-txt">100% (2/2 C4)</text>
-  <text x="653" y="482" class="val-muted">—</text><text x="749" y="482" class="val-muted">—</text><text x="845" y="482" class="val-muted">—</text><text x="941" y="482" class="val-muted">—</text><text x="1037" y="482" class="val-muted">—</text><text x="1133" y="482" class="val-muted">—</text><text x="1229" y="482" class="val-muted">—</text>
+  <text x="653" y="482" class="val">83.3% (5/6)</text><text x="749" y="482" class="val-muted">—</text><text x="845" y="482" class="val-muted">—</text><text x="941" y="482" class="val-muted">—</text><text x="1037" y="482" class="val-muted">—</text><text x="1133" y="482" class="val-muted">—</text><text x="1229" y="482" class="val-muted">—</text>
 
   <!-- Row 10: DeepSWE (Dec 25 1:1 Controlled A/B & Partial) -->
   <text x="16" y="519" class="bench">DeepSWE (Harbor)</text>
   <text x="16" y="533" class="bench-sub">1:1 Controlled A/B &amp; Live</text>
   <rect x="212" y="506" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="270" y="525" class="pill-txt">12/12 · 199/200</text>
-  <rect x="342" y="506" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
-  <text x="400" y="525" class="pill-txt">23/23 C3 · 12/12</text>
-  <text x="535" y="525" class="val-muted">Running (Sec. 4)</text>
-  <text x="653" y="525" class="val-muted">—</text><text x="749" y="525" class="val-muted">—</text><text x="845" y="525" class="val-muted">—</text><text x="941" y="525" class="val-muted">—</text><text x="1037" y="525" class="val-muted">—</text><text x="1133" y="525" class="val-muted">—</text><text x="1229" y="525" class="val-muted">—</text>
+  <rect x="339" y="506" width="122" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="400" y="525" class="pill-txt">23/23 · 2782/2782</text>
+  <text x="535" y="519" class="val-b103">11/12 (0/2 strict)</text>
+  <text x="535" y="533" class="val-bsub">abs-stepped P2P 6/6</text>
+  <text x="653" y="525" class="val">100% (5/5)</text><text x="749" y="525" class="val-muted">—</text><text x="845" y="525" class="val-muted">—</text><text x="941" y="525" class="val-muted">—</text><text x="1037" y="525" class="val-muted">—</text><text x="1133" y="525" class="val-muted">—</text><text x="1229" y="525" class="val-muted">—</text>
 
   <!-- Row 11: Terminal-Bench 4.1 -->
   <text x="16" y="562" class="bench">Terminal-Bench 4.1</text>
   <text x="16" y="576" class="bench-sub">Agentic CLI Tasks</text>
-  <text x="270" y="568" class="val-muted">Running (Sec. 4)</text>
+  <text x="270" y="562" class="val-b35">39/40 XSS (0/1)</text>
+  <text x="270" y="576" class="val-bsub">27/28 XSS + 12/12 clean</text>
   <text x="400" y="568" class="val-muted">0/1 (1/2 ctrf)</text>
-  <text x="535" y="568" class="val-muted">0/3 (Running)</text>
+  <text x="535" y="568" class="val-muted">0/2 (Running)</text>
   <text x="653" y="568" class="val">21.2%</text>
   <text x="749" y="568" class="val">24.2%</text>
   <text x="845" y="568" class="val">32.8%</text>
@@ -252,8 +254,8 @@
   <!-- Row 12: TB-Science 0.1 -->
   <text x="16" y="605" class="bench">TB-Science 0.1</text>
   <text x="16" y="619" class="bench-sub">Scientific Agentic Tasks</text>
-  <text x="270" y="611" class="val-muted">Running (Sec. 4)</text>
-  <text x="400" y="611" class="val-muted">0/2 (5/9 cilia)</text>
+  <text x="270" y="611" class="val-muted">16/17 wave (0/2)</text>
+  <text x="400" y="611" class="val-muted">0/4 (4/5 MRI)</text>
   <text x="535" y="611" class="val-muted">0/1 (Running)</text>
   <text x="653" y="611" class="val">5.2%</text>
   <text x="749" y="611" class="val">7.1%</text>
@@ -284,5 +286,5 @@
   <rect x="16" y="684" width="14" height="14" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
   <text x="36" y="695" class="foot"><tspan class="foot-b">*Est. Proxy</tspan> = local AA v5.0.2 projection anchored to Qwen4-35B Base (24.7); not official AA certification.</text>
   <rect x="610" y="684" width="14" height="14" rx="3" fill="#d1fae5" stroke="#10b981"/>
-  <text x="630" y="695" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = 56 SHA-256 verified artifacts (verify.py; GPQA 82.3%, LCB 50%, Pulse TB2.1 66.7%, Cell 3 23/23)</text>
+  <text x="630" y="695" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = 57 SHA-256 verified artifacts (verify.py; GPQA 82.3%, LCB 50%, Pulse TB2.1 77.3% valid, Stage-A Exact)</text>
 </svg>

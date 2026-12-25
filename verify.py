@@ -67,11 +67,12 @@ EXPECTED_SHA256 = {
     "artifacts/35b/raw_aime2025_30_maj3_35b_spark.jsonl": "c99ddb8329db21bb706da653cec3966f0722b255cc9ecfe4e86915f8d7a268e5",
     "artifacts/summaries/summary_20261224_unified_hle_regrade.json": "71b43f3b81b9f58756e9279362d05927e3821f1fe92ca9004a2945403ce701fb",
     "artifacts/summaries/summary_20261224_tb_progress_snapshot.json": "23ae6fd089530113c8e5431cf519314f22b555e526faa08ea665d7b925c6a94a",
-    # Dec 25, 2026 2x2 Controlled A/B Proofs & Official Harbor Agentic Snapshots
-    "artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl": "21bcba43a4deb3e8d33fb319c821fbe12cb6669cba44b8dd8e316d3990272016",
+    # Dec 25, 2026 2x2 Controlled A/B Proofs, Spark v1.2b-StageA & Official Harbor Agentic Snapshots
+    "artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl": "d6d46dfd060341e4375754444856bc467c294a83ee74f3b9033b97ceff3f069a",
     "artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl": "241a50e0b0b7999abec3d9b97f286433bbdc5d49a476e904cf48d54a1673d0a2",
-    "artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl": "7f86550a4261ce6c72368cd639baf554585f51b71d8458f5437c1166f6722aab",
-    "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json": "61cd7c11575772b104d5ade463a49847fd8ad75e32dd2e16fe7c83e56414e340",
+    "artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl": "3f8a916610d6e8c6ee149421d9b1a86aba12c09ecd831b06cc945642eca31d56",
+    "artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl": "49e135b9cf4114d5349f4a5ff4a8607302778f835ae829549f469073efb58467",
+    "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json": "3db8835c2447af2678a45cd78fd5fdff4baef31bde0ea38a41aa98e963e447c8",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -345,32 +346,44 @@ def main() -> int:
     print(f"Unified HLE Judge   : {len(uh['results'])} tier tracks audited by {uh['judge_model']}")
     print(f"TB 4.1/Sci Snapshot : status={tb['status']}, Pulse 0/5 completed, Deep 0/2 completed (partial assertions tracked honestly)")
 
-    print("\n=== 10. Dec 25, 2026 2x2 Controlled A/B & Official Harbor Agentic Snapshots ===")
+    print("\n=== 10. Dec 25, 2026 2x2 Controlled A/B, Spark v1.2b-StageA & Official Harbor Snapshots ===")
     p25 = load_jsonl("artifacts/51b/raw_harbor_dec25_2x2_pulse_51b.jsonl")
     ab25 = load_jsonl("artifacts/35b/raw_harbor_dec25_ab_preconst_spark_35b.jsonl")
+    v12b_25 = load_jsonl("artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl")
     d25 = load_jsonl("artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl")
     s25 = json.loads((root / "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json").read_text(encoding="utf-8"))
     if not all(r.get("result_json_sha256") for r in p25 + d25):
         print("[FAIL] Missing Harbor result.json SHA-256 digest in Pulse/Deep Dec-25 rows")
         return 1
+    stga = next(r for r in v12b_25 if r.get("record_type") == "stage_a_permutation_equivalence")
+    if not stga["report"].get("passed") or stga["report"].get("verdict") != "MATHEMATICALLY_EXACT_STAGE_A_PASS":
+        print("[FAIL] Stage A mathematical equivalence check did not pass")
+        return 1
+    v12b_trials = [r for r in v12b_25 if r.get("record_type") == "harbor_spark_v12b_stagea"]
+    stock_trials = [r for r in v12b_25 if r.get("record_type") == "harbor_stock_qwen4_control"]
     c1_rows = [r for r in p25 if r["cell"].startswith("Cell_1")]
     c3_rows = [r for r in p25 if r["cell"].startswith("Cell_3")]
     c1_tb21 = [r for r in c1_rows if r["suite"] == "tb21"]
+    c1_tb21_val = [r for r in c1_tb21 if not r.get("env_note")]
     c1_ds = [r for r in c1_rows if r["suite"] == "deepswe"]
     c1_abs = next(r for r in c1_ds if r["task"] == "abs-module-cache-flags")
     c3_abs = next(r for r in c3_rows if r["task"] == "abs-module-cache-flags")
     ab_s1 = next(r for r in ab25 if r["slot"] == "s1")
     ab_s2 = next(r for r in ab25 if r["slot"] == "s2")
     d_tb21 = [r for r in d25 if r["suite"] == "tb21"]
+    fp32_proof = stga["report"]["all_40_layers_fp32_exact_proof"]
+    print(f"Spark v1.2b-StageA   : {stga['report']['verdict']} (tensors={fp32_proof['total_tensors']}, "
+          f"bit_exact={fp32_proof['non_permuted_bit_exact']}, v12b_trials={len(v12b_trials)}, stock_qwen4_controls={len(stock_trials)})")
     print(f"Pulse 51B Cell 1 vs 3: abs-module-cache-flags {c1_abs['ctrf']} (reward={c1_abs['reward']}, {c1_abs['dt_s']}s) -> "
           f"{c3_abs['ctrf']} (reward={c3_abs['reward']}, {c3_abs['dt_s']}s)")
     print(f"Spark-PreConst A/B   : abs-stepped-slices reward={ab_s1['reward']} (12/12, {ab_s1['dt_s']}s) | "
           f"actionlint partial={ab_s2['rewards_breakdown']['partial']} (199/200, {ab_s2['dt_s']}s) | total_slots={len(ab25)}")
-    print(f"Pulse 51B Cell 1 Live: TB2.1 {sum(1 for r in c1_tb21 if r['passed'])}/{len(c1_tb21)} "
-          f"({100*sum(1 for r in c1_tb21 if r['passed'])/len(c1_tb21):.2f}% of {s25['live_4suites_partial_snapshots']['brane_pulse_51b_cell1']['tb21']['suite_total']} partial) | "
-          f"DeepSWE {sum(1 for r in c1_ds if r['passed'])}/{len(c1_ds)} completed (abs-stepped 12/12 PASS, actionlint 199/200)")
+    print(f"Pulse 51B Cell 1 Live: TB2.1 {sum(1 for r in c1_tb21_val if r['passed'])}/{len(c1_tb21_val)} valid "
+          f"({100*sum(1 for r in c1_tb21_val if r['passed'])/len(c1_tb21_val):.2f}%, {sum(1 for r in c1_tb21 if r['passed'])}/{len(c1_tb21)} raw of "
+          f"{s25['live_4suites_partial_snapshots']['brane_pulse_51b_cell1']['tb21']['suite_total']}) | "
+          f"DeepSWE {sum(1 for r in c1_ds if r['passed'])}/{len(c1_ds)} raw (adaptix 2782/2782 PASS, abs-stepped 12/12 PASS, actionlint 199/200)")
     print(f"Deep 103B Cell 4 Live: TB2.1 {sum(1 for r in d_tb21 if r['passed'])}/{len(d_tb21)} PASS | "
-          f"overall {sum(1 for r in d25 if r['passed'])}/{len(d25)} completed tasks tracked honestly")
+          f"overall {sum(1 for r in d25 if r['passed'])}/{len(d25)} completed tasks (incl. abs-stepped-slices 11/12)")
     return 0
 
 if __name__ == "__main__":
