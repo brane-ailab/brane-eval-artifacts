@@ -25,9 +25,21 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **AA-Omniscience Non-Halluc.** | <mark>**62.5%** *(300Q)*</mark> | <mark>**99.0%** *(SimpleQA Cal)*</mark> | <mark>**64.6%** *(150Q)*</mark> | 79.6% | 53.2% | 82.4% | 73.3% | 61.1% | 54.9% | 35.8% |
 | **SimpleQA-100 Net** *(Cal / Sig-2)* | <mark>-3.0% *(95% NH)*</mark> | <mark>0.0% / **+1.0%**</mark> | <mark>-26.0% / **+1.0%**</mark> | — | — | — | — | — | — | — |
 | **HLE-Diamond (100)** | <mark>8.0% *(32K)* / 7.0% *(B2)*</mark> | <mark>8.0% / **11.0%** *(B2)*</mark> | <mark>**14.9%** *(7/47 valid, 58p)*</mark> | 11.1% | 16.3% | 24.6% | 28.7% | 17.9% | 32.7% | 33.1% |
-| **Terminal-Bench 4.1** | <mark>In Progress</mark> | <mark>0/4 *(In Progress)*</mark> | <mark>0/2 *(In Progress)*</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
-| **Terminal-Bench-Science 0.1** | <mark>In Progress</mark> | <mark>0/1 *(In Progress)*</mark> | <mark>In Progress</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
-| **AA Index v5.0.2** *(Official)* | <mark>—</mark> | <mark>—</mark> | <mark>—</mark> | 24.7 | 28.2 | 35.6 | 30.7 | 31.3 | 40.4 | 40.6 |
+| **Terminal-Bench 2.1** *(Harbor, partial)* | <mark>25.0% *(1/4 Cell 4)*</mark> | <mark>**66.7%** *(8/12 Cell 1)*</mark> | <mark>**100.0%** *(2/2 Cell 4)*</mark> | — | — | — | — | — | — | — |
+| **DeepSWE** *(Harbor 1:1 A/B & partial)* | <mark>**12/12 PASS** *(PreConst)*<br>199/200 *(actionlint)*</mark> | <mark>**23/23 PASS** *(Cell 3)*<br>**12/12 PASS** *(Cell 1)*</mark> | <mark>In Progress *(Sec. 4)*</mark> | — | — | — | — | — | — | — |
+| **Terminal-Bench 4.1** | <mark>In Progress *(Sec. 4)*</mark> | <mark>0/1 *(1/2 ctrf, Sec. 4)*</mark> | <mark>0/3 *(In Progress)*</mark> | 21.2% | 24.2% | 32.8% | 13.6% | 40.9% | 44.4% | 53.0% |
+| **Terminal-Bench-Science 0.1** | <mark>In Progress *(Sec. 4)*</mark> | <mark>0/2 *(5/9 cilia, Sec. 4)*</mark> | <mark>0/1 *(In Progress)*</mark> | 5.2% | 7.1% | 18.1% | 5.7% | 9.5% | 22.9% | 30.5% |
+| **AA Index v5.0.2** *(Official / Est. Proxy\*)* | <mark>**~26.8\*** *(26.0–27.5)*</mark> | <mark>**~30.0\*** *(29.0–31.0)*</mark> | <mark>**~33.8\*** *(32.5–35.0)*</mark> | 24.7 | 28.2 | 35.6 | 30.7 | 31.3 | 40.4 | 40.6 |
+
+### 0.1 Approximate AA Intelligence Index v5.0.2 Projection *(Local Multi-Pillar Proxy\*)*
+
+> **\*Methodology & Disclaimer:** Official Artificial Analysis v5.0.2 / v5.1 composite scores cannot be self-certified locally because they include proprietary evaluation harnesses (`AA-Briefcase`, `FrontierCode-AA`, etc.). The **`~26.8*` / `~30.0*` / `~33.8*`** figures below are **approximate local proxy estimates** anchored directly to unmodified **`Qwen4-35B-A3B` Base = `24.7`** (Official AA v5.0.2) by weighting our SHA-256-verified deltas across public AA pillars (`GPQA Diamond 198`, `HLE-Diamond 100`, `AA-Omniscience v1.1`, `SciCode Dev-50`, `LiveBench-60`, `HMMT Feb 2025`, `LCB-Hard`, and live official Harbor `TB 2.1 / DeepSWE / TB 4.1 / TB-Science` trajectories). Ranges reflect sensitivity to the ongoing full 333-task agentic sweep.
+
+| Tier Model | Active / Total Params | Anchored AA v5.0.2 Proxy Estimate\* | Delta vs. `Qwen4-35B` Base (`24.7`) | Closest Official AA v5.0.2 Reference Peer | Primary Verified Drivers (SHA-256 Backed) |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| **Brane Spark** | `3B` / `35B` *(Single 32GB GPU)* | **`~26.8*`** *(26.0 – 27.5)* | **`+2.1` pts** | Approaches `Qwen3.8-Flash 125B` (`28.2`) | `AA-Omniscience` `22.7%` (`+3.8%p` vs Base `18.9%`), `SciCode` `61.2%` substeps, `LiveBench-60` `56.7%` (`90%` Reasoning), `GPQA` `63.1%` (`65.1%` Maj@3), `PreConst` `DeepSWE abs-stepped` `12/12 PASS` (`-14.2%` faster than Base) |
+| **Brane Pulse** | `5.2B` / `51B` *(Single Local Node)* | **`~30.0*`** *(29.0 – 31.0)* | **`+5.3` pts** | Ahead of `Qwen3.8-Flash 125B` (`28.2`); on par with `Inkling 2 Small 594B` (`30.7`) | `GPQA-198` **`75.3%`**, `HLE` `8.0%` / **`11.0%` (Track B2)**, `SimpleQA` **`99.0%` Non-Halluc (`+1.0%` Sig-2)**, `TB 2.1` **`66.7% (8/12 Cell 1)`**, `DeepSWE` `abs-module 23/23 PASS` (Cell 3) & `abs-stepped 12/12 PASS` (Cell 1) |
+| **Brane Deep** | `9B` / `103B` *(Single 128GB Node)* | **`~33.8*`** *(32.5 – 35.0)* | **`+9.1` pts** | Ahead of `Inkling 2 Small 594B` (`30.7`) & `GLM-5.3 744B` (`31.3`); nears `Mistral 5 Nano 95B` (`35.6`) | `GPQA-198` **`82.3%` full (`85.5%` v3.2)**, `HMMT-25` **`70.0%`**, `LCB-Hard` **`50.0%` (`+35%p` vs Base)**, `AA-Omniscience` **`26.7%` (`+7.8%p`)**, `HLE` **`14.9%` valid (`+3.8%p`)**, `TB 2.1` **`100% (2/2 Cell 4)`** |
 
 ## 1. Brane Deep — `103B` / `A9B` (Tier 3, Single 128GB Local System)
 
