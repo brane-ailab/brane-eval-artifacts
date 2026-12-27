@@ -1,0 +1,90 @@
+{
+  "snapshot_date_cst": "2026-12-27 14:52 CST",
+  "lineup_release": "Stage-A Constitution-v1.2c + Brane Harness v5.4.3b/c (6-Node Cooperative 100%-Full-Dataset Official AA v5.0.2 Sweep)",
+  "note_aime_exclusion": "AIME 2025 items are excluded from active public artifacts per standing repo policy; only the 30 HMMT Feb 2025 items are exported.",
+  "runner_lcb32k_patch": {
+    "runner": "run_canonical_aa_v502_official.py",
+    "sha256": "97640203f84825da33d919aa4edd637f4d31a43a345ad5322948c291e528c635",
+    "lcb_max_tokens": 32768,
+    "soft_close_max_tokens": 4096,
+    "root_cause_verified": "On LCB-Hard-80 under old 20480 cap + 1536 soft_close, natural-stop passed 13/34 (38.24%) on Spark-35B and 7/25 (28.00%) on Pulse-51B, while 20480-truncated items passed 0/46 and 0/55 (0/101 = 0.00%). Upgraded before Deep-103B LCB entry."
+  },
+  "spark_35b_v12c_verified_highlights": {
+    "gpqa_diamond_198": "147/198 (74.24%, +11.11%p over Dec-24 63.13%; Physics 75/86 = 87.21%, Biology 13/19 = 68.42%, Chemistry 59/93 = 63.44%)",
+    "hmmt_feb_2025_30": "17/30 (56.67%, +20.00%p over Dec-22 36.67%)",
+    "lcb_v6_full_175": "78/175 (44.57%, +8.00%p over Qwen4-35B Base full-175 36.57% & +17.77%p over AA 26.8% anchor; Easy 40/43 = 93.02%, Medium 25/52 = 48.08%, Hard 13/80 = 16.25% [2.6x Base 6.25%; 38.24% on natural-stop])",
+    "scicode_dev_50_chained": "29/49 (59.18%) evaluated substeps, 6/15 (40.00%) main problems (+21.18%p over Stock AA 38.0%, ahead of DeepSeek V4.1 Teacher 46.5%)",
+    "aa_omniscience_300": "48 Correct / 60 Incorrect / 192 Abstained -> 80.00% Non-Hallucination (+17.50%p over Dec-22 62.50%), Net Index -4.00 (+58.10pt over Stock -62.10, ahead of DeepSeek V4.1 Teacher -12.40)",
+    "livebench_60": "25/60 (41.67%; Reasoning 19/30 = 63.33%, Math 6/30 = 20.00%)",
+    "hle_diamond_100": "8/100 (8.00%; MC 5/14 = 35.71%, Exact 3/86 = 3.49%)",
+    "gdppdf_full_36": "5/36 (13.89%) strict all-check binary pass, 32.22% mean criterion pass rate (79/266 checks)",
+    "harbor_4suites_dec26_27_wins": "DeepSWE actionlint 200/200 (1.0 PASS, Cell 3 v5.2+), anko-typed-variable-bindings 103/103 (1.0 PASS), TB 2.1 22/48 (45.8%) unique cluster passes"
+  },
+  "pulse_51b_v12c_verified_highlights": {
+    "hmmt_feb_2025_30": "14/30 (46.67%, first full-30 HMMT artifact for Brane Pulse 51B)",
+    "lcb_v6_full_175": "68/175 (38.86%; Easy 38/43 = 88.37%, Medium 23/52 = 44.23%, Hard 7/80 = 8.75% [28.00% on natural-stop; 55/80 = 68.75% hit legacy 20480 cap])",
+    "scicode_live_progress": "17/38 sub (44.74%, 13/15 prob)",
+    "apple_silicon_metal3_rollout": "Both Mac Studio M3 Ultra (BF16, 131K) and MacBook Pro 64GB (FP8, 64K) hot-swapped to Brane-Pulse-51B-v1.2c-StageA (384E / Top-14 / Shared-16384 dynamic MoE Metal 3 engine)"
+  },
+  "deep_103b_v12c_live_progress": {
+    "hle_diamond_100_partial": "87/100 completed with 0% length truncations (100% natural stop via qwen4_hip v6.1b DFlash2)"
+  },
+  "exported_artifacts": {
+    "artifacts/35b/raw_gpqa_diamond198_v12c_35b_spark.jsonl": {
+      "rows": 198,
+      "sha256": "8f29351fdf7f0b738c4417315a00b3ac2443d3bbcb8e9a6e706d28bda650bc65"
+    },
+    "artifacts/35b/raw_lcb_v6_full175_v12c_35b_spark.jsonl": {
+      "rows": 175,
+      "sha256": "2c8a4cd5828de7944291980f1e0b8c9807cfbe4311299ae4fc7518c90133bd54"
+    },
+    "artifacts/35b/raw_scicode_dev50_chained_v12c_35b_spark.jsonl": {
+      "rows": 50,
+      "sha256": "9003b100eddd8221fe7f41a7a6b817f574ef75a2dc984220da5c49d90433d048"
+    },
+    "artifacts/35b/raw_livebench60_v12c_35b_spark.jsonl": {
+      "rows": 60,
+      "sha256": "14a99d6a18b9ddb21adf59711e532558a041100de0a65d21c21663c54d05151f"
+    },
+    "artifacts/35b/raw_omniscience_v11_300_v12c_35b_spark.jsonl": {
+      "rows": 300,
+      "sha256": "745518e3e4c9f3e2b069248613b4afa53e973ec2fd67684e016890e1f8e6cac9"
+    },
+    "artifacts/35b/raw_hle_diamond100_v12c_35b_spark.jsonl": {
+      "rows": 100,
+      "sha256": "c2fa6236bd118755d54a258129f78a493a7002ace3ee1fe393b7c88db20381ac"
+    },
+    "artifacts/35b/raw_hmmt25_30_v12c_35b_spark.jsonl": {
+      "rows": 30,
+      "sha256": "00a1c0312a5afc212d6d38620fbf557f06e0f3ba77018b447a62fbf8d36ce887"
+    },
+    "artifacts/35b/raw_critpt_qec4_v12c_35b_spark.jsonl": {
+      "rows": 4,
+      "sha256": "12382b29110dcccfd248db1b23dceb0226d3cbaee49119946623db8b9db8a13e"
+    },
+    "artifacts/35b/raw_gdppdf_full36_v12c_35b_spark.jsonl": {
+      "rows": 36,
+      "sha256": "78a4224d8d533227101ff27ab0f68871cb7940d857208d4626c04a19bdf36d33"
+    },
+    "artifacts/51b/raw_hmmt25_30_v12c_51b_pulse.jsonl": {
+      "rows": 30,
+      "sha256": "233b8d7eec273d6f109965a0e32ec1cad6468200d97f4d7e5ebb1b4cfcba46f8"
+    },
+    "artifacts/51b/raw_lcb_v6_full175_v12c_51b_pulse.jsonl": {
+      "rows": 175,
+      "sha256": "53267316c637745667ce50d048bb04b6ec0ea19244b07b243508ec4e47c099a3"
+    },
+    "artifacts/51b/raw_hle_diamond100_v12c_51b_pulse.jsonl": {
+      "rows": 100,
+      "sha256": "abff77d0cdfd81ce14cb5a00256e07268fd0d767574207b7163b9aaf59e5b246"
+    },
+    "artifacts/51b/raw_critpt_qec4_v12c_51b_pulse.jsonl": {
+      "rows": 4,
+      "sha256": "c1103431b619f5070bf49d3770d8cf5a4fc5530db73e792b33b270ad4857a074"
+    },
+    "artifacts/103b/raw_hle_diamond100_v12c_partial_103b_deep.jsonl": {
+      "rows": 87,
+      "sha256": "e423079612fc5fffe1f5d23b70b2c37297d06242be581f148168e361915314b1"
+    }
+  }
+}

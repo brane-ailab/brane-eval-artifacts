@@ -1,0 +1,4 @@
+{"id": "quantum_error_correction_main", "ok": false, "smoke_ok0": false, "repaired": true, "smoke_ok1": false, "fr": "length_softclosed", "ct": 46590, "single_host": "192.168.1.81:8000", "err": ""}
+{"id": "quantum_error_correction_sub_2", "ok": false, "smoke_ok0": true, "repaired": false, "smoke_ok1": true, "fr": "stop", "ct": 4866, "single_host": "192.168.1.81:8000", "err": ""}
+{"id": "quantum_error_correction_sub_1", "ok": false, "smoke_ok0": true, "repaired": false, "smoke_ok1": true, "fr": "stop", "ct": 23790, "single_host": "192.168.1.81:8000", "err": ""}
+{"id": "quantum_error_correction_sub_0", "ok": false, "smoke_ok0": true, "repaired": false, "smoke_ok1": true, "fr": "stop", "ct": 12818, "single_host": "192.168.1.81:8000", "err": ""}

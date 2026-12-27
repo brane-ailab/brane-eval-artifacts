@@ -43,7 +43,7 @@
   <!-- Top Banner -->
   <rect x="0" y="0" width="1280" height="58" rx="12" fill="url(#headerBg)"/>
   <rect x="0" y="44" width="1280" height="14" fill="url(#headerBg)"/>
-  <text x="22" y="27" class="title">Brane 3-Tier Single-Node Benchmark Overview (Dec 25, 2026)</text>
+  <text x="22" y="27" class="title">Brane 3-Tier Benchmark Overview — Stage-A v1.2c Full-Dataset Update (Dec 27, 2026)</text>
   <text x="22" y="46" class="sub">Highlighted columns: Brane Spark (35B/3B) · Brane Pulse (51B/5.2B) · Brane Deep (103B/9B) vs. Base &amp; Open-Weight Models (AA v5.0.2)</text>
 
   <!-- Shaded Column Backgrounds: Spark (205..335), Pulse (335..465), Deep (465..605) -->
@@ -115,9 +115,10 @@
   <!-- Row 1: HMMT Feb 2025 -->
   <text x="16" y="132" class="bench">HMMT Feb 2025</text>
   <text x="16" y="146" class="bench-sub">30 Olympiad Math</text>
-  <text x="270" y="132" class="val-b35">36.7%</text>
-  <text x="270" y="146" class="val-bsub">11 / 30</text>
-  <text x="400" y="138" class="val-muted">—</text>
+  <rect x="214" y="119" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="270" y="138" class="pill-txt">56.7% (17/30)</text>
+  <text x="400" y="132" class="val-b51">46.7%</text>
+  <text x="400" y="146" class="val-bsub">14 / 30 (v1.2c)</text>
   <rect x="479" y="119" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="535" y="138" class="pill-txt">70.0% (21/30)</text>
   <text x="653" y="138" class="val-muted">—</text><text x="749" y="138" class="val-muted">—</text><text x="845" y="138" class="val-muted">—</text><text x="941" y="138" class="val-muted">—</text><text x="1037" y="138" class="val-muted">—</text><text x="1133" y="138" class="val-muted">—</text><text x="1229" y="138" class="val-muted">—</text>
@@ -125,8 +126,8 @@
   <!-- Row 2: GPQA Diamond -->
   <text x="16" y="175" class="bench">GPQA Diamond</text>
   <text x="16" y="189" class="bench-sub">Full 198 PhD STEM</text>
-  <text x="270" y="175" class="val-b35">63.1%</text>
-  <text x="270" y="189" class="val-bsub">125/198 · 65.1% M@3</text>
+  <rect x="212" y="162" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="270" y="181" class="pill-txt">74.2% (147/198)</text>
   <rect x="344" y="162" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="400" y="181" class="pill-txt">75.3% (149/198)</text>
   <rect x="475" y="162" width="120" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
@@ -154,12 +155,12 @@
   <text x="653" y="267" class="val-muted">—</text><text x="749" y="267" class="val-muted">—</text><text x="845" y="267" class="val-muted">—</text><text x="941" y="267" class="val-muted">—</text><text x="1037" y="267" class="val-muted">—</text><text x="1133" y="267" class="val-muted">—</text><text x="1229" y="267" class="val-muted">—</text>
 
   <!-- Row 5: LCB-Hard -->
-  <text x="16" y="304" class="bench">LCB-Hard Coding</text>
-  <text x="16" y="318" class="bench-sub">Competitive Hard (10Q)</text>
-  <text x="270" y="304" class="val-b35">10.0%</text>
-  <text x="270" y="318" class="val-bsub">1 / 10</text>
-  <text x="400" y="304" class="val-b51">0% / 10%</text>
-  <text x="400" y="318" class="val-bsub">pass@1 / CEGIS-3</text>
+  <text x="16" y="304" class="bench">LiveCodeBench v6</text>
+  <text x="16" y="318" class="bench-sub">Full-175 / Hard-80 &amp; 10Q</text>
+  <rect x="212" y="291" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="270" y="310" class="pill-txt">44.6% (H 16.3%)</text>
+  <text x="400" y="304" class="val-b51">38.9% (68/175)</text>
+  <text x="400" y="318" class="val-bsub">28.0% Hard-Stop</text>
   <rect x="479" y="291" width="112" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="535" y="310" class="pill-txt">50.0% (5/10)</text>
   <text x="653" y="310" class="val">15.0%</text>
@@ -185,7 +186,8 @@
   <!-- Row 7: AA-Omniscience Non-Hallucination -->
   <text x="16" y="390" class="bench">AA-Omniscience v1.1</text>
   <text x="16" y="404" class="bench-sub">Non-Hallucination</text>
-  <text x="270" y="396" class="val-b35">62.5%</text>
+  <rect x="212" y="377" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+  <text x="270" y="396" class="pill-txt">80.0% (-4.0 Net)</text>
   <text x="400" y="390" class="val-b51">99.0%</text>
   <text x="400" y="404" class="val-bsub">SimpleQA Cal</text>
   <text x="535" y="396" class="val-b103">64.6%</text>
@@ -229,7 +231,7 @@
   <text x="16" y="519" class="bench">DeepSWE (Harbor)</text>
   <text x="16" y="533" class="bench-sub">1:1 Controlled A/B &amp; Live</text>
   <rect x="212" y="506" width="116" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
-  <text x="270" y="525" class="pill-txt">12/12 · 199/200</text>
+  <text x="270" y="525" class="pill-txt">200/200 · 23/23</text>
   <rect x="339" y="506" width="122" height="28" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
   <text x="400" y="525" class="pill-txt">23/23 · 2782/2782</text>
   <text x="535" y="519" class="val-b103">11/12 (0/2 strict)</text>
@@ -268,10 +270,10 @@
   <!-- Row 13: AA Intelligence Index v5.0.2 (Official vs Est. Local Proxy*) -->
   <text x="16" y="648" class="bench">AA Index v5.0.2</text>
   <text x="16" y="662" class="bench-sub">Official / Est. Proxy*</text>
-  <text x="270" y="648" class="val-b35">~27.2*</text>
-  <text x="270" y="662" class="val-bsub">Est. 26.4–27.9</text>
-  <text x="400" y="648" class="val-b51">~30.0*</text>
-  <text x="400" y="662" class="val-bsub">Est. 29.0–31.0</text>
+  <text x="270" y="648" class="val-b35">~27.8*</text>
+  <text x="270" y="662" class="val-bsub">Est. 27.2–28.5</text>
+  <text x="400" y="648" class="val-b51">~30.2*</text>
+  <text x="400" y="662" class="val-bsub">Est. 29.5–31.2</text>
   <text x="535" y="648" class="val-b103">~33.8*</text>
   <text x="535" y="662" class="val-bsub">Est. 32.5–35.0</text>
   <text x="653" y="654" class="val" font-weight="700">24.7</text>
@@ -286,5 +288,5 @@
   <rect x="16" y="684" width="14" height="14" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
   <text x="36" y="695" class="foot"><tspan class="foot-b">*Est. Proxy</tspan> = local AA v5.0.2 projection anchored to Qwen4-35B Base (24.7); not official AA certification.</text>
   <rect x="610" y="684" width="14" height="14" rx="3" fill="#d1fae5" stroke="#10b981"/>
-  <text x="630" y="695" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = 57 SHA-256 verified artifacts (verify.py; GPQA 82.3%, LCB 50%, Pulse TB2.1 77.3% valid, Stage-A Exact)</text>
+  <text x="630" y="695" class="foot"><tspan font-weight="700" fill="#065f46">Green Badges</tspan> = 72 SHA-256 verified artifacts (verify.py; Spark v1.2c GPQA 74.2% &amp; LCB-175 44.6%, Deep GPQA 82.3%, Stage-A Exact)</text>
 </svg>

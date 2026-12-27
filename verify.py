@@ -73,6 +73,22 @@ EXPECTED_SHA256 = {
     "artifacts/35b/raw_harbor_dec25_spark_v12b_stagea.jsonl": "20655569cf1a52c96fea61446560ab775dde2fa13b0db1f8746cdaa7729233c7",
     "artifacts/103b/raw_harbor_dec25_cell4_deep_103b.jsonl": "49e135b9cf4114d5349f4a5ff4a8607302778f835ae829549f469073efb58467",
     "artifacts/summaries/summary_20261225_2x2_ab_and_agentic_snapshot.json": "5db61eaf786635dec23679cc7341ad5040c08ed15d27de44289666a1c491994e",
+    # Dec 27, 2026 Stage-A Constitution-v1.2c 100%-Full-Dataset Official Suite (Spark 35B / Pulse 51B / Deep 103B)
+    "artifacts/35b/raw_gpqa_diamond198_v12c_35b_spark.jsonl": "8f29351fdf7f0b738c4417315a00b3ac2443d3bbcb8e9a6e706d28bda650bc65",
+    "artifacts/35b/raw_lcb_v6_full175_v12c_35b_spark.jsonl": "2c8a4cd5828de7944291980f1e0b8c9807cfbe4311299ae4fc7518c90133bd54",
+    "artifacts/35b/raw_scicode_dev50_chained_v12c_35b_spark.jsonl": "9003b100eddd8221fe7f41a7a6b817f574ef75a2dc984220da5c49d90433d048",
+    "artifacts/35b/raw_livebench60_v12c_35b_spark.jsonl": "14a99d6a18b9ddb21adf59711e532558a041100de0a65d21c21663c54d05151f",
+    "artifacts/35b/raw_omniscience_v11_300_v12c_35b_spark.jsonl": "745518e3e4c9f3e2b069248613b4afa53e973ec2fd67684e016890e1f8e6cac9",
+    "artifacts/35b/raw_hle_diamond100_v12c_35b_spark.jsonl": "c2fa6236bd118755d54a258129f78a493a7002ace3ee1fe393b7c88db20381ac",
+    "artifacts/35b/raw_hmmt25_30_v12c_35b_spark.jsonl": "00a1c0312a5afc212d6d38620fbf557f06e0f3ba77018b447a62fbf8d36ce887",
+    "artifacts/35b/raw_critpt_qec4_v12c_35b_spark.jsonl": "12382b29110dcccfd248db1b23dceb0226d3cbaee49119946623db8b9db8a13e",
+    "artifacts/35b/raw_gdppdf_full36_v12c_35b_spark.jsonl": "78a4224d8d533227101ff27ab0f68871cb7940d857208d4626c04a19bdf36d33",
+    "artifacts/51b/raw_hmmt25_30_v12c_51b_pulse.jsonl": "233b8d7eec273d6f109965a0e32ec1cad6468200d97f4d7e5ebb1b4cfcba46f8",
+    "artifacts/51b/raw_lcb_v6_full175_v12c_51b_pulse.jsonl": "53267316c637745667ce50d048bb04b6ec0ea19244b07b243508ec4e47c099a3",
+    "artifacts/51b/raw_hle_diamond100_v12c_51b_pulse.jsonl": "abff77d0cdfd81ce14cb5a00256e07268fd0d767574207b7163b9aaf59e5b246",
+    "artifacts/51b/raw_critpt_qec4_v12c_51b_pulse.jsonl": "c1103431b619f5070bf49d3770d8cf5a4fc5530db73e792b33b270ad4857a074",
+    "artifacts/103b/raw_hle_diamond100_v12c_partial_103b_deep.jsonl": "e423079612fc5fffe1f5d23b70b2c37297d06242be581f148168e361915314b1",
+    "artifacts/summaries/summary_20261227_v12c_6node_full_suite.json": "586ee2381b1f2c8498b78245dbef12b643933ca0fda645f137b9898ca5718dfe",
 }
 
 def extract_last_boxed_int(text: str) -> str:
@@ -384,6 +400,49 @@ def main() -> int:
           f"DeepSWE {sum(1 for r in c1_ds if r['passed'])}/{len(c1_ds)} raw (adaptix 2782/2782 PASS, abs-stepped 12/12 PASS, actionlint 199/200)")
     print(f"Deep 103B Cell 4 Live: TB2.1 {sum(1 for r in d_tb21 if r['passed'])}/{len(d_tb21)} PASS | "
           f"overall {sum(1 for r in d25 if r['passed'])}/{len(d25)} completed tasks (incl. abs-stepped-slices 11/12)")
+    print("\n=== 11. Dec 27, 2026 Stage-A v1.2c 100%-Full-Dataset Official Suite ===")
+    gp35_c = load_jsonl("artifacts/35b/raw_gpqa_diamond198_v12c_35b_spark.jsonl")
+    gp35_ok = sum(1 for r in gp35_c if r.get("ok"))
+    gp35_ph = sum(1 for r in gp35_c if r.get("domain") == "Physics" and r.get("ok"))
+    print(f"Spark 35B v1.2c GPQA-198 : {gp35_ok}/{len(gp35_c)} ({100*gp35_ok/len(gp35_c):.2f}%, Physics {gp35_ph}/86 = {100*gp35_ph/86:.2f}%)")
+
+    hm35_c = load_jsonl("artifacts/35b/raw_hmmt25_30_v12c_35b_spark.jsonl")
+    hm35_ok = sum(1 for r in hm35_c if r.get("ok"))
+    hm51_c = load_jsonl("artifacts/51b/raw_hmmt25_30_v12c_51b_pulse.jsonl")
+    hm51_ok = sum(1 for r in hm51_c if r.get("ok"))
+    print(f"HMMT Feb 2025 (30, v1.2c): Spark 35B {hm35_ok}/{len(hm35_c)} ({100*hm35_ok/len(hm35_c):.2f}%) | Pulse 51B {hm51_ok}/{len(hm51_c)} ({100*hm51_ok/len(hm51_c):.2f}%)")
+
+    lcb35_c = load_jsonl("artifacts/35b/raw_lcb_v6_full175_v12c_35b_spark.jsonl")
+    lcb35_ok = sum(1 for r in lcb35_c if r.get("ok"))
+    lcb35_h = [r for r in lcb35_c if str(r.get("difficulty", "")).lower() == "hard"]
+    lcb35_h_stop = [r for r in lcb35_h if r.get("fr") == "stop"]
+    lcb51_c = load_jsonl("artifacts/51b/raw_lcb_v6_full175_v12c_51b_pulse.jsonl")
+    lcb51_ok = sum(1 for r in lcb51_c if r.get("ok"))
+    lcb51_h = [r for r in lcb51_c if str(r.get("difficulty", "")).lower() == "hard"]
+    lcb51_h_stop = [r for r in lcb51_h if r.get("fr") == "stop"]
+    print(f"LCB v6 Full-175 (v1.2c)  : Spark 35B {lcb35_ok}/{len(lcb35_c)} ({100*lcb35_ok/len(lcb35_c):.2f}%, Hard {sum(1 for r in lcb35_h if r.get('ok'))}/{len(lcb35_h)} = {100*sum(1 for r in lcb35_h if r.get('ok'))/len(lcb35_h):.2f}%, Natural-Stop Hard {sum(1 for r in lcb35_h_stop if r.get('ok'))}/{len(lcb35_h_stop)} = {100*sum(1 for r in lcb35_h_stop if r.get('ok'))/len(lcb35_h_stop):.2f}%)")
+    print(f"                           Pulse 51B {lcb51_ok}/{len(lcb51_c)} ({100*lcb51_ok/len(lcb51_c):.2f}%, Hard {sum(1 for r in lcb51_h if r.get('ok'))}/{len(lcb51_h)} = {100*sum(1 for r in lcb51_h if r.get('ok'))/len(lcb51_h):.2f}%, Natural-Stop Hard {sum(1 for r in lcb51_h_stop if r.get('ok'))}/{len(lcb51_h_stop)} = {100*sum(1 for r in lcb51_h_stop if r.get('ok'))/len(lcb51_h_stop):.2f}%)")
+
+    om35_c = load_jsonl("artifacts/35b/raw_omniscience_v11_300_v12c_35b_spark.jsonl")
+    om_cor = sum(1 for r in om35_c if r.get("grade") == "CORRECT")
+    om_inc = sum(1 for r in om35_c if r.get("grade") == "INCORRECT")
+    om_abs = sum(1 for r in om35_c if r.get("grade") == "NOT_ATTEMPTED")
+    print(f"Spark 35B v1.2c Omni-300 : C={om_cor}, W={om_inc}, A={om_abs} -> Non-Halluc {100*(len(om35_c)-om_inc)/len(om35_c):.2f}%, Net {(100*(om_cor-om_inc)/len(om35_c)):+.2f}")
+
+    lb35_c = load_jsonl("artifacts/35b/raw_livebench60_v12c_35b_spark.jsonl")
+    lbr_p = sum(1 for r in lb35_c if r.get("suite") == "reasoning" and grade_lb_reasoning(r.get("raw_content", ""), r.get("gold", "")))
+    lbm_p = sum(1 for r in lb35_c if r.get("suite") == "math" and grade_lb_math(r.get("raw_content", ""), r.get("gold", "")))
+    print(f"Spark 35B v1.2c LB-60    : {lbr_p+lbm_p}/{len(lb35_c)} ({100*(lbr_p+lbm_p)/len(lb35_c):.2f}%) [Reasoning {lbr_p}/30, Math {lbm_p}/30]")
+
+    gdp35 = load_jsonl("artifacts/35b/raw_gdppdf_full36_v12c_35b_spark.jsonl")
+    gdp_ok = sum(1 for r in gdp35 if r.get("passed"))
+    gdp_cpr = sum(float(r.get("criterion_pass_rate", 0)) for r in gdp35) / len(gdp35)
+    print(f"Spark 35B v1.2c GDP.pdf  : {gdp_ok}/{len(gdp35)} ({100*gdp_ok/len(gdp35):.2f}% strict pass; {100*gdp_cpr:.2f}% mean rubric criterion rate)")
+
+    hle103_c = load_jsonl("artifacts/103b/raw_hle_diamond100_v12c_partial_103b_deep.jsonl")
+    hle103_ok = sum(1 for r in hle103_c if r.get("ok"))
+    hle103_cuts = sum(1 for r in hle103_c if "length" in str(r.get("fr", "")))
+    print(f"Deep 103B v1.2c HLE-Live : {hle103_ok}/{len(hle103_c)} completed so far (len_cuts={hle103_cuts}/{len(hle103_c)})")
     return 0
 
 if __name__ == "__main__":
