@@ -89,6 +89,8 @@ EXPECTED_SHA256 = {
     "artifacts/51b/raw_critpt_qec4_v12c_51b_pulse.jsonl": "c1103431b619f5070bf49d3770d8cf5a4fc5530db73e792b33b270ad4857a074",
     "artifacts/103b/raw_hle_diamond100_v12c_partial_103b_deep.jsonl": "e423079612fc5fffe1f5d23b70b2c37297d06242be581f148168e361915314b1",
     "artifacts/summaries/summary_20261227_v12c_6node_full_suite.json": "586ee2381b1f2c8498b78245dbef12b643933ca0fda645f137b9898ca5718dfe",
+    # Dec 28, 2026 Two-Track Pure vLLM Vision-ON vs Brane Harness v6.2.1/v6.3 & Offline 10-Pillar Vision Audit
+    "artifacts/summaries/summary_20261228_two_track_vllm_vs_brane_harness_v621.json": "4650efd1437736cd6f15e25b77409067be653aab753764d5cd45ddc509c5f18a",
 }
 
 def extract_last_boxed_int(text: str) -> str:

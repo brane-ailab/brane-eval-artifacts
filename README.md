@@ -41,6 +41,16 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 + answer ver
 | **Brane Pulse** | `5.2B` / `51B` *(Single Local Node)* | **`~30.2*`** *(29.5 – 31.2)* | **`+5.5` pts** | Ahead of `Qwen3.8-Flash 125B` (`28.2`); on par with `Inkling 2 Small 594B` (`30.7`) | `GPQA-198` **`75.3%`**, `HLE` `8.0%` / **`11.0%` (Track B2)**, `SimpleQA` **`99.0%` Non-Halluc (`+1.0%` Sig-2)**, `TB 2.1` **`77.3%` valid (`17/22`, `17/24` raw, `9/10` post-VPN)**, `DeepSWE` **`23/23 PASS`** (C3), **`2,782/2,782 PASS`** & **`12/12 PASS`** (C1) |
 | **Brane Deep** | `9B` / `103B` *(Single 128GB Node)* | **`~33.8*`** *(32.5 – 35.0)* | **`+9.1` pts** | Ahead of `Inkling 2 Small 594B` (`30.7`) & `GLM-5.3 744B` (`31.3`); nears `Mistral 5 Nano 95B` (`35.6`) | `GPQA-198` **`82.3%` full (`85.5%` v3.2)**, `HMMT-25` **`70.0%`**, `LCB-Hard` **`50.0%` (`+35%p` vs Base)**, `AA-Omniscience` **`26.7%` (`+7.8%p`)**, `HLE` **`14.9%` valid (`+3.8%p`)**, `TB 2.1` **`100% (2/2 Cell 4)`**, `DeepSWE` `abs-stepped 11/12` |
 
+### 0.2 Dec 28, 2026 Two-Track Milestone — Pure `vLLM` (Vision-ON) vs. `Brane Engine + Brane Harness v6.2.1`
+
+- **Two-Track Separation (`summary_20261228_two_track_vllm_vs_brane_harness_v621.json`, `4650efd1...c5f18a`)**:
+  - **Track A (Standard Reference — Pure `vLLM` Vision-ON, `Spark 1 & 2`, `T=0.0, pp=0.15`, 131K)**:
+    - **`GDP.pdf` (Full 36/36)**: Jumped from `13.89% -> 27.78%` (text-only) to **`52.78%` (`19/36`, `207/266` checks) in Pure 1-Pass**, and **`55.56%` (`20/36`, `213/266 = 80.08%` checks, `0` false-veto regressions)** with same-model Clean-Room Critic v5. Offline PyMuPDF audit proved **`25/36` (`69.4%`)** tasks contain `chars=0` scanned/faxed PDFs (`2/21 = 9.5% -> 11/21 = 52.4%` 1-Pass / `12/21 = 57.1%` POST on 1-page hybrid scans).
+    - **Updated Pure `vLLM` Non-Agentic & Coding Locks**: `GPQA-198` **`74.24%`** (`87.21%` Physics), `SciCode-50` **`72.92%`**, `LCB-v6 Full-175` **`46.29%` (`81/175`)**, `LiveBench-60` **`46.67%` (`28/60`)**, `AA-Omniscience-300` **`80.00%` Non-Halluc (`23.87%` scaled)**, `HLE-Text100` **`8.00%`**, `AA-Briefcase-151` (`0/151` visual items confirmed offline; live 6-slot pure `vLLM` sweep at `41.67%` early batch).
+  - **Track B (`Brane Engine` + `Brane Harness v6.2.1 / v6.3`)**:
+    - **Official Harbor `TB 4.1` Controlled 3-Arm A/B Win (`terminal-bench/mvcc-lsm-compaction`)**: Legacy `v5.5.5 (xhigh)` `3/15` (`0.0`, `90m`, `91` turns, `76.8K` tok) → `v6.0` (no Pre-Exit Audit) `14/15` (`0.0`, `12.3m`, `10` turns, `14.6K` tok) → **`v6.2.1` (Turn-0 Weapon Discovery + Guard Scrubbing + Pre-Exit Constraint Audit) `15/15` (`Reward = 1.000 PASS` in `9m 30s`, `13` turns, `9.5×` faster)**.
+    - **Offline Compaction Boundary Replay (`4/4` Clean Sweep)**: Verified deterministic file/error fixed slots + guard scrubbing across `uefi-bootkit` (`-61%` tokens, `0` panic), `ankle-mri-findings` (`7.4s` visual read), `vpp-loss-divergence`, and `layout-config-recreation`.
+
 ## 1. Brane Deep — `103B` / `A9B` (Tier 3, Single 128GB Local System)
 
 > Note: **`AIME 2025` is excluded from active benchmark tracking** (archived legacy reference retained for SHA-256 continuity).
@@ -146,4 +156,4 @@ Standalone single-pass baseline evaluations run on the unmodified `Qwen4-35B-A3B
 python3 verify.py
 ```
 
-`verify.py` verifies all **72 SHA-256 digests** and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.
+`verify.py` verifies all **73 SHA-256 digests** and re-grades the raw logs in under 1 second. To re-execute the 50 generated Python functions for either `SciCode` log (`103B` or `35B`), pass the chained `extracted_code` entries (`1..k`) into the official public `scicode-bench` unit-test suite on your own machine.

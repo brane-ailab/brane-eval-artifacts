@@ -1,0 +1,169 @@
+{
+  "artifact_version": "2026-12-28-two-track-v1",
+  "generated_at_cst": "2026-12-28 14:05:00 CST",
+  "model": "Brane-Spark-35B-v1.2c-StageA",
+  "architecture": {
+    "backbone": "Qwen4MoeForConditionalGeneration (35B total / 3B active, Phase 3.5 4x2048 HC-Bus + Shared-16384)",
+    "vision_tower": "qwen4_moe_vision (333 tensors, depth=27, hidden=1152, spatial_merge=2 -> out_hidden=2048, image_token_id=248056, deepstack_visual_indexes=[])"
+  },
+  "benchmark_separation_policy": {
+    "track_a_standard_reference": "Pure Spark 1 & Spark 2 vLLM (Native Vision ON, 131K context, T=0.0, presence_penalty=0.15, Single-Pass Pass@1)",
+    "track_b_brane_stack": "Brane Engine (qwen4_hip ROCm NVFP4+DFlash2 / brane-mac Metal 3 / brane-cuda) + Brane Harness v6.2.1/v6.3 (Turn-0 Weapon Discovery, Ingestion 12KB Trim, Guard Scrubbing, 88K Deterministic 4-Slot Backup, Pre-Exit Constraint Audit, Vision-to-Notebook)"
+  },
+  "offline_vision_audit_10_pillars": {
+    "total_items_scanned": 1176,
+    "pure_text_pillars_0_vision": {
+      "GPQA_Diamond_198": {
+        "vision_items": 0,
+        "total": 198,
+        "vllm_pass1_pct": 74.24,
+        "physics_86_pct": 87.21
+      },
+      "SciCode_50": {
+        "vision_items": 0,
+        "total": 50,
+        "vllm_pass1_pct": 72.92
+      },
+      "LiveCodeBench_v6_175": {
+        "vision_items": 0,
+        "total": 175,
+        "vllm_pass1_pct": 46.29,
+        "passed": 81
+      },
+      "LiveBench_60": {
+        "vision_items": 0,
+        "total": 60,
+        "vllm_pass1_pct": 46.67,
+        "passed": 28,
+        "breakdown": "Reasoning 21/30 (70.0%), Math 7/30 (23.33% with pp=0.15)"
+      },
+      "AA_Omniscience_300": {
+        "vision_items": 0,
+        "total": 300,
+        "vllm_scaled_pct": 23.87,
+        "non_hallucination_pct": 80.0,
+        "net_score": -4.0
+      },
+      "HLE_Diamond_Text100": {
+        "vision_items": 0,
+        "total": 100,
+        "vllm_pass1_pct": 8.0,
+        "passed": 8
+      },
+      "AA_Briefcase_151": {
+        "vision_items": 0,
+        "total": 151,
+        "legacy_crashed_baseline_pct": 25.83,
+        "live_pure_vllm_6slot_progress": "5/12 (41.67% post, 4/12 pre, 0 regressions, running cleanly on Spark 1x3 + Spark 2x3)"
+      }
+    },
+    "vision_bearing_pillars_39_tasks": {
+      "GDP_pdf_36": {
+        "vision_scanned_pdf_tasks": 25,
+        "total": 36,
+        "old_text_only_vllm_pct": 27.78,
+        "pure_vllm_vision_on_1pass_pre": {
+          "passed": 19,
+          "total": 36,
+          "pct": 52.78,
+          "checks": "207/266 (77.82%)"
+        },
+        "vllm_vision_plus_cleanroom_v5_post": {
+          "passed": 20,
+          "total": 36,
+          "pct": 55.56,
+          "checks": "213/266 (80.08%)",
+          "false_veto_regressions": 0
+        },
+        "tier_anatomy": {
+          "pure_text_pdfs_11": {
+            "old": "3/11 (27.3%)",
+            "vllm_1pass": "8/11 (72.7%)",
+            "post": "8/11 (72.7%)"
+          },
+          "hybrid_1page_scan_21": {
+            "old": "2/21 (9.5%)",
+            "vllm_1pass": "11/21 (52.4%)",
+            "post": "12/21 (57.1%)"
+          },
+          "heavy_multiscan_7_to_13p_4": {
+            "old": "0/4 (0.0%)",
+            "vllm_image4": "0/4 (0.0%)",
+            "root_cause": "vLLM --limit-mm-per-prompt image=4 sliding eviction; v6.3 Vision-to-Notebook launched"
+          }
+        }
+      },
+      "Terminal_Bench_4_1_66": {
+        "vision_tasks": 10,
+        "direct_raster_8": [
+          "cad-model",
+          "cumulative-layout-shift",
+          "freecad-platform-drawing",
+          "heat-pump-warranty",
+          "layout-config-recreation",
+          "layout-config-recreation2",
+          "medical-claims-processing",
+          "vba-userform-port"
+        ],
+        "render_cad_aid_2": [
+          "freecad-impeller",
+          "freecad-spring-clip"
+        ],
+        "text_extractable_pdf_4": [
+          "foodstuff-beta-activity",
+          "intrastat-meldung",
+          "math-eval-grader",
+          "music-harmony"
+        ],
+        "pure_text_code_52": 52
+      },
+      "Terminal_Bench_Science_70": {
+        "vision_tasks": 4,
+        "raster_microscopy_dicom_3": [
+          "ankle-mri-findings",
+          "cilia-segmentation",
+          "dapi-he-alignment"
+        ],
+        "scanned_thesis_pdf_1": [
+          "duan-thesis"
+        ],
+        "pure_text_code_66": 66
+      }
+    }
+  },
+  "controlled_ab_proofs_dec28": {
+    "harbor_tb41_mvcc_lsm_compaction": {
+      "arm_a_legacy_v555_xhigh": {
+        "wall_s": 5402.5,
+        "turns": 91,
+        "peak_ctx_tok": 76840,
+        "ctrf": "3/15",
+        "reward": 0.0
+      },
+      "arm_b_v60_clean_epoch_no_preexit": {
+        "wall_s": 740.2,
+        "turns": 10,
+        "peak_ctx_tok": 14607,
+        "ctrf": "14/15",
+        "reward": 0.0
+      },
+      "arm_c_v621_weapon_aware_preexit_audit": {
+        "wall_s": 570.0,
+        "turns": 13,
+        "max_think_chars": 3721,
+        "ctrf": "15/15",
+        "reward": 1.0,
+        "speedup_vs_v555": "9.48x"
+      }
+    },
+    "v61_offline_compaction_boundary_replay_4of4": {
+      "tasks": [
+        "uefi-bootkit",
+        "ankle-mri-findings",
+        "vpp-loss-divergence",
+        "layout-config-recreation"
+      ],
+      "result": "4/4 clean win (uefi-bootkit -61% tokens & 0 panic after scrubbing 62 guard turns; ankle-mri timeout -> 7.4s immediate visual read; vpp-loss preserved Part 1 & appended Part 2)"
+    }
+  }
+}
