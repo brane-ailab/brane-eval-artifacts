@@ -38,8 +38,8 @@ Multi-turn workspace and tool-use evaluations are isolated below so that **infer
 
 | Full-Population Agentic Suite | Baseline Agent *(vLLM + Standard Loop, No Critic)* | **+ Brane Harness** *(+ Clean-Room Critic v5)* | Controlled Harness Effect *(Same Weights)* | Verified Raw Artifact & SHA-256 |
 | :--- | :---: | :---: | :---: | :--- |
-| **GDP.pdf Office & Scan — Strict Task Pass** *(N=36, 25/36 Scanned)* | **52.78%** *(19/36)* | **55.56%** *(20/36)* | **+2.78%p** *(0 false-veto regressions)* | `raw_gdppdf_full36_v12c_35b_spark_vision_cleanroom.json` (`531008ff22e9`) |
-| **GDP.pdf Office & Scan — Rubric Check Pass** *(266 Frozen-v7 Checks)* | **77.82%** *(207/266)* | **80.08%** *(213/266)* | **+2.26%p** *(+6 net rubric checks)* | `raw_gdppdf_full36_v12c_35b_spark_vision_cleanroom.json` (`531008ff22e9`) |
+| **Business Bench Desk (PDF/Scan 36 Subset) — Strict Task Pass** *(frozen-v7, 25/36 Scanned)* | **52.78%** *(19/36)* | **55.56%** *(20/36)* | **+2.78%p** *(0 false-veto regressions)* | `raw_gdppdf_full36_v12c_35b_spark_vision_cleanroom.json` (`531008ff22e9`) |
+| **Business Bench Desk (PDF/Scan 36 Subset) — Rubric Check Pass** *(266 frozen-v7 Checks)* | **77.82%** *(207/266)* | **80.08%** *(213/266)* | **+2.26%p** *(+6 net rubric checks)* | `raw_gdppdf_full36_v12c_35b_spark_vision_cleanroom.json` (`531008ff22e9`) |
 
 *(External orientation only — not directly comparable due to agent scaffold & vision window differences: AA v5.0.2 public table reports `31.4%` for `Qwen4-35B Base` and `38.8%` for `DeepSeek V4.1` on `GDP.pdf`.)*
 
@@ -53,7 +53,7 @@ Multi-turn workspace and tool-use evaluations are isolated below so that **infer
 
 To prevent cherry-picking or partial-denominator reporting, the following full-suite runs are executing under frozen protocols and will be added with raw logs & SHA-256 digests only upon 100% completion:
 - **LiveCodeBench v6 (`175/175`, `pp=0.15`, 32K, `len_cuts=0`)**
-- **AA-Briefcase (`151/151`, `Spark vLLM` + `pp=0.15` + Clean-Room Critic v5)**
+- **Business Bench — Desk Remainder (`151/151`, completing full `187/187` public `businessbench.org` Desk Track under `frozen-v7` `%` pass rate — distinct from proprietary `AA-Briefcase v1.1` Elo)**
 - **Terminal-Bench 4.1 & Terminal-Bench Science (frozen `Brane Harness v6.2` full-suite & matched `Cell A` baseline runs)**
 
 ## 3. Standalone Cryptographic Verification
