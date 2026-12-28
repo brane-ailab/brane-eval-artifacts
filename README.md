@@ -1,6 +1,6 @@
 # Brane Evaluation Artifacts (`brane-ailab`)
 
-Unedited raw model outputs and a zero-dependency standalone SHA-256 verifier (`python3 verify.py`) for **Brane Spark (`35B` total / `3B` active, single 32GB GPU)**, built on `Qwen4-35B-A3B`.
+Unedited raw model outputs and a zero-dependency standalone SHA-256 verifier (`python3 verify.py`) for **Brane Spark (`35B` total / `3B` active, single 32GB GPU)**, refined from `Qwen4-35B-A3B`.
 
 ## Brane Model Lineup
 
@@ -14,23 +14,25 @@ Unedited raw model outputs and a zero-dependency standalone SHA-256 verifier (`p
 
 All metrics below are reported uniformly in **`%`** on 100%-completed full benchmark splits (`Pass@1`).
 - **Brane Spark (`vLLM`)**: Standard single-pass `vLLM` serving (Native Vision ON, `T=0.0, pp=0.15`, zero external harness).
-- **Brane Spark (`+Brane Stack`)**: `Brane Engine` + `Brane Harness` (`Clean-Room Critic` & `Pre-Exit Constraint Audit`).
-- External reference figures are from the **Dec 2026 Artificial Analysis v5.0.2** public tables (`—` denotes not publicly reported on the identical split).
+- **Brane Spark (`+Brane Stack`)**: Adds inference-time `Brane Harness` verification (`Clean-Room Critic` / `Pre-Exit Constraint Audit`), separated explicitly from bare-weight scores.
+- External reference figures are from the **Dec 2026 Artificial Analysis v5.0.2** public tables (`—` denotes not publicly reported on the identical unit/split).
 
-| Benchmark (Full Split) | Qwen4-35B Base *(3B Active)* | **Brane Spark (`vLLM`)** *(3B Active)* | **Brane Spark (`+Brane Stack`)** *(3B Active)* | Qwen3.8-Flash *(125B / 6B)* | GLM-5.3 *(744B / 40B)* | DeepSeek V4.1 *(552B / 37B)* |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **GPQA Diamond** *(N=198, PhD Science)* | — | **74.2%** *(Physics 87.2%)* | **74.2%** *(Physics 87.2%)* | — | — | **88.4%** |
-| **SciCode** *(Dev-50, Research Coding)* | 38.0% | **72.9%** | **72.9%** | — | — | 46.5% |
-| **AA-Omniscience Factuality** *(N=300, Non-Halluc.)* | 79.6% | **80.0%** | **80.0%** | 53.2% | 61.1% | 35.8% |
-| **HMMT Feb 2025** *(N=30, Olympiad Math)* | — | **56.7%** | **56.7%** | — | — | — |
-| **GDP.pdf Office & Scan** *(N=36, Multimodal)* | 31.4% | **52.8%** | **55.6%** *(Rubric 80.1%)* | — | — | 38.8% |
-| **LiveBench** *(N=60, Contamination-Free)* | 48.5% | **46.7%** *(Reason 70.0%)* | **46.7%** *(Reason 70.0%)* | — | — | **68.2%** |
-| **LiveCodeBench v6** *(N=175, Competitive Code)* | 36.6% | **46.3%** *(Easy 93.0%)* | **46.3%** *(Easy 93.0%)* | — | — | **49.5%** |
-| **Core-7 Benchmark Average** *(7-Suite Mean)* | — | **61.4%** | **61.8%** | — | — | — |
+| Benchmark (Full Split & Scoring Unit) | Qwen4-35B Base *(3B Active)* | **Brane Spark (`vLLM`)** *(3B Active)* | **Brane Spark (`+Brane Stack`)** *(3B Active)* | DeepSeek V4.1 *(552B / 37B)* |
+| :--- | :---: | :---: | :---: | :---: |
+| **AA-Omniscience Non-Hallucination** *(N=300, Factuality)* | 79.6% | **80.0%** | **80.0%** | 35.8% |
+| **GPQA Diamond** *(N=198, PhD Science · Physics 87.2%)* | 74.2%* | **74.2%** | **74.2%** | **88.4%** |
+| **SciCode — Chained Substeps** *(Dev-50, 48 Substeps)* | —** | **72.9%** | **72.9%** | —** |
+| **SciCode — Main Problems** *(Dev-50, Strict Main Pass)* | 38.0% | **40.0%** | **40.0%** | **46.5%** |
+| **HMMT Feb 2025** *(N=30, Olympiad Math)* | — | **56.7%** | **56.7%** | — |
+| **GDP.pdf Office & Scan** *(N=36, Multimodal Agentic)* | 31.4% | **52.8%** | **55.6%** *(80.1% Rubric)* | 38.8% |
+| **LiveBench** *(N=60, Contamination-Free · Reason 70.0%)* | **48.5%** | 46.7% | 46.7% | **68.2%** |
+| **LiveCodeBench v6** *(N=175, Competitive Code · Easy 93.0%)* | 36.6% | **46.3%** | **46.3%** | **49.5%** |
 
-### Controlled Agentic Verification Highlights (`%`)
-- **DeepSWE (`abs-module-cache-flags` & `abs-stepped-slices`)**: **100.0%** unit-test pass rate (`23/23` and `12/12` official Harbor Docker tests).
-- **Terminal-Bench 4.1 (`mvcc-lsm-compaction` Controlled 3-Arm A/B)**: Legacy `xhigh` **20.0%** (`3/15`, 90 min) → `Brane Harness v6.0` **93.3%** (`14/15`, 12.3 min) → **`Brane Harness v6.2.1` 100.0% (`15/15`, Official `1.0` PASS in 9m 30s — 9.5× faster)**.
+### Scope & Scoring Unit Disclosures (Zero-Ambiguity Notes)
+1. **Weights-Only vs. Protocol/Harness Gains (`*`)**: Pure single-pass weight gains over `Qwen4-35B-A3B` Base are concentrated in competitive coding (**`LiveCodeBench v6` `36.6% → 46.3%`**, `+9.7%p` / `+26.5%` relative; `LCB-Hard` `6.3% → 16.3%`, `2.6×`) and epistemic abstention (`AA-Omniscience` Net `-62.1 → -4.0`), whereas PhD/academic knowledge QA (`GPQA Diamond` `74.24%` = `147/198` on matched local single-pass; `LiveBench` `46.7%` vs `48.5%`) retains the `3B`-active base model's parametric knowledge capacity.
+2. **`SciCode` Substep vs. Main-Problem Unit (`**`)**: Public AA tables report strict **Main-Problem** pass rates (`38.0%` Base, `46.5%` DeepSeek V4.1 vs `40.0%` Brane Spark chained baseline), whereas **`72.9%`** is `Brane Spark`'s **Chained Substep** pass rate (`35/48`). Both rows are shown explicitly to prevent unit conflation.
+3. **`AA-Omniscience` Calibration vs. Raw Recall**: **`80.0%` Non-Hallucination Rate** (vs `GLM-5.3` `61.1%`, `Qwen3.8-Flash` `53.2%`, `DeepSeek V4.1` `35.8%`) reflects calibrated abstention on uncertain items (`64.0%` abstention; raw recall `16.0%` vs Base `18.9%`).
+4. **Multimodal Office & External Harness Separation**: `GDP.pdf` (`N=36`, `25/36` containing scanned image PDFs) runs with native 27-layer vision (`view_image`) + `pp=0.15` (`52.8%` single-pass `vLLM`; `55.6%` with `Clean-Room Critic`). Long-horizon terminal wins (`DeepSWE` **100.0%**, `TB 4.1 mvcc-lsm-compaction` **20.0% → 100.0%** [`15/15`] in `9m 30s`) use the external **`Brane Harness`** and are strictly separated from bare model weights.
 
 > *Note: Sections 1–5 below preserve all historical and research-preview raw artifact tables (`73/73` SHA-256 digests) strictly for cryptographic audit continuity via `verify.py`.*
 
