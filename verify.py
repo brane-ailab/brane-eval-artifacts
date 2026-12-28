@@ -44,9 +44,9 @@ EXPECTED = [
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_livebench60_v12c_35b_spark.jsonl",
-    "sha256": "14a99d6a18b9ddb21adf59711e532558a041100de0a65d21c21663c54d05151f",
+    "sha256": "eb30a8fa80a6a00c34aeace557daeefcc47c8677a1b1740f342c59ad4d7ed621",
     "rows": 60,
-    "bytes": 537958
+    "bytes": 5529374
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_omniscience_v11_300_v12c_35b_spark.jsonl",

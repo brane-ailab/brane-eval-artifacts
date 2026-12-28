@@ -30,7 +30,7 @@ Every **Brane Spark** figure below is evaluated directly against the raw `vLLM` 
 | **SciCode — Chained Substeps** *(49 Evaluated)* | **59.18%** *(29/49)* | *(AA reports Main-Problem unit below)* | `raw_scicode_dev50_chained_v12c_35b_spark.jsonl` (`9003b100eddd`) |
 | **SciCode — Main Problems** *(15 Main, Chained)* | **40.00%** *(6/15)* | Qwen4-35B: 38.0% · DeepSeek V4.1: 46.5% | `raw_scicode_dev50_chained_v12c_35b_spark.jsonl` (`9003b100eddd`) |
 | **LiveCodeBench v6** *(N=175, 22K–32K Budget)* | **44.57%** *(78/175)* | Qwen4-35B: 36.6%† · DeepSeek V4.1: 49.5% | `raw_lcb_v6_full175_v12c_35b_spark.jsonl` (`2c8a4cd5828d`) |
-| **LiveBench** *(N=60: Reason 19/30 · Math 6/30)* | **41.67%** *(25/60)* | Qwen4-35B: 48.5% · DeepSeek V4.1: 68.2% | `raw_livebench60_v12c_35b_spark.jsonl` (`14a99d6a18b9`) |
+| **LiveBench** *(N=60: Reason 20/30 · Math 5/30)* | **41.67%** *(25/60)* | Qwen4-35B: 48.5% · DeepSeek V4.1: 68.2% | `raw_livebench60_v12c_35b_spark.jsonl` (`eb30a8fa80a6`) |
 | **HLE-Diamond (Text-100 Subset)** *(N=100)* | **9.00%** *(9/100)* | Qwen4-35B: 11.1%‡ *(Full 2,500 Multimodal)* | `raw_hle_diamond100_v12c_35b_spark.jsonl` (`c5651c35f1de`) |
 
 ## 1B. Controlled Agentic & Multimodal Workspace Ablation *(Same Model · Same Environment)*
