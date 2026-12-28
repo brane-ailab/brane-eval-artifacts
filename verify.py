@@ -20,9 +20,9 @@ EXPECTED = [
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_gpqa_diamond198_v12c_35b_spark.jsonl",
-    "sha256": "8f29351fdf7f0b738c4417315a00b3ac2443d3bbcb8e9a6e706d28bda650bc65",
+    "sha256": "ffbc280b4963937b6dc682c74dc428cb0405dd616fc704d4d7ab28bf64613424",
     "rows": 198,
-    "bytes": 39045
+    "bytes": 33655
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_hle_diamond100_v12c_35b_spark.jsonl",

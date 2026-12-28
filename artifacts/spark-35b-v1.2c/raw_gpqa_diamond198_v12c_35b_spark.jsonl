@@ -1,198 +1,198 @@
-{"id": "gpqa_d_011", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 397, "dt_s": 21.81, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_002", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 420, "dt_s": 23.03, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_006", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 495, "dt_s": 27.23, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_003", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 489, "dt_s": 28.43, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_000", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 497, "dt_s": 28.87, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_001", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 566, "dt_s": 31.18, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_009", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 586, "dt_s": 33.22, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_004", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 614, "dt_s": 33.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_007", "domain": "Biology", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 840, "dt_s": 45.89, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_005", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 893, "dt_s": 49.33, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_013", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 539, "dt_s": 29.48, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_016", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 456, "dt_s": 25.15, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_019", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 386, "dt_s": 21.05, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_012", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 812, "dt_s": 44.25, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_015", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 772, "dt_s": 41.87, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_020", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 462, "dt_s": 25.42, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_021", "domain": "Chemistry", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 501, "dt_s": 27.32, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_018", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 849, "dt_s": 45.91, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_014", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 1422, "dt_s": 77.68, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_029", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 516, "dt_s": 27.78, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_026", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 696, "dt_s": 37.48, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_025", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 922, "dt_s": 49.53, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_024", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1309, "dt_s": 70.21, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_028", "domain": "Biology", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1103, "dt_s": 59.32, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_017", "domain": "Physics", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 2127, "dt_s": 114.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_010", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2909, "dt_s": 156.98, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_034", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1144, "dt_s": 61.11, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_035", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1190, "dt_s": 63.43, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_031", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1885, "dt_s": 100.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_039", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 152, "dt_s": 8.5, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_038", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 561, "dt_s": 30.32, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_040", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 237, "dt_s": 12.89, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_041", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 406, "dt_s": 21.93, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_043", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 852, "dt_s": 45.45, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_036", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 2383, "dt_s": 126.68, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_030", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 3320, "dt_s": 177.31, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_022", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 4324, "dt_s": 231.14, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_046", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 575, "dt_s": 31.08, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_042", "domain": "Chemistry", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 1983, "dt_s": 105.24, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_049", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 464, "dt_s": 24.9, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_044", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1929, "dt_s": 102.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_033", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 4185, "dt_s": 224.06, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_050", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 528, "dt_s": 28.4, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_054", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 120, "dt_s": 6.58, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_045", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1940, "dt_s": 103.45, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_051", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 801, "dt_s": 43.03, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_052", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 804, "dt_s": 43.99, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_037", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 4212, "dt_s": 225.11, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_057", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 302, "dt_s": 16.38, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_055", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 775, "dt_s": 41.81, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_059", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 519, "dt_s": 28.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_058", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 669, "dt_s": 36.96, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_060", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 709, "dt_s": 38.55, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_061", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 803, "dt_s": 43.6, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_008", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 8419, "dt_s": 450.76, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_023", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 7666, "dt_s": 409.12, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_065", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 405, "dt_s": 21.96, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_066", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 398, "dt_s": 21.55, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_062", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1174, "dt_s": 64.81, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_070", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 375, "dt_s": 20.23, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_047", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 4415, "dt_s": 236.32, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_068", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1293, "dt_s": 69.25, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_072", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 572, "dt_s": 30.86, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_027", "domain": "Chemistry", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 9325, "dt_s": 498.53, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_073", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 741, "dt_s": 40.49, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_067", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2483, "dt_s": 134.06, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_075", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 502, "dt_s": 27.74, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_077", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 838, "dt_s": 45.36, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_063", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 5398, "dt_s": 291.57, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_076", "domain": "Chemistry", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 2618, "dt_s": 142.53, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_081", "domain": "Chemistry", "gold": "A", "pred": "B", "ok": false, "fr": "stop", "ct": 184, "dt_s": 10.33, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_080", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 543, "dt_s": 30.12, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_083", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 455, "dt_s": 25.17, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_082", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 978, "dt_s": 54.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_084", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 620, "dt_s": 34.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_086", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 950, "dt_s": 51.76, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_087", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 520, "dt_s": 28.91, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_069", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 8171, "dt_s": 444.19, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_053", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 11038, "dt_s": 598.0, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_032", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 15926, "dt_s": 860.15, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_085", "domain": "Chemistry", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 3685, "dt_s": 200.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_092", "domain": "Biology", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 696, "dt_s": 38.02, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_091", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1928, "dt_s": 105.43, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_089", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 4050, "dt_s": 221.51, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_078", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 10488, "dt_s": 572.17, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_095", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1057, "dt_s": 60.5, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_096", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 532, "dt_s": 29.86, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_071", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 14058, "dt_s": 768.03, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_093", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 5042, "dt_s": 277.13, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_097", "domain": "Chemistry", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 1893, "dt_s": 103.88, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_100", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 761, "dt_s": 42.17, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_090", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 7513, "dt_s": 412.06, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_099", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1669, "dt_s": 92.84, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_103", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 433, "dt_s": 24.75, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_104", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 755, "dt_s": 42.93, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_048", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "length_softclosed", "ct": 20437, "dt_s": 1115.62, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_105", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 760, "dt_s": 43.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_107", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 780, "dt_s": 44.07, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_106", "domain": "Biology", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 821, "dt_s": 46.59, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_102", "domain": "Chemistry", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 2387, "dt_s": 135.09, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_056", "domain": "Physics", "gold": "A", "pred": "B", "ok": false, "fr": "length_softclosed", "ct": 20414, "dt_s": 1120.97, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_112", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 597, "dt_s": 33.62, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_113", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 302, "dt_s": 17.58, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_111", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1249, "dt_s": 70.59, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_110", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1868, "dt_s": 105.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_064", "domain": "Chemistry", "gold": "B", "pred": "C", "ok": false, "fr": "length_softclosed", "ct": 20727, "dt_s": 1137.14, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_116", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 221, "dt_s": 12.59, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_109", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 2299, "dt_s": 129.95, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_117", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 564, "dt_s": 31.77, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_119", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 413, "dt_s": 23.5, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_114", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1665, "dt_s": 93.33, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_121", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 727, "dt_s": 40.65, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_122", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 570, "dt_s": 32.08, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_074", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "length_softclosed", "ct": 20569, "dt_s": 1134.16, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_124", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 462, "dt_s": 26.66, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_123", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1536, "dt_s": 86.09, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_118", "domain": "Chemistry", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 2970, "dt_s": 166.41, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_125", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1171, "dt_s": 65.53, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_129", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 364, "dt_s": 20.77, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_079", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "length_softclosed", "ct": 20468, "dt_s": 1132.81, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_101", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 9875, "dt_s": 553.28, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_131", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 2005, "dt_s": 110.64, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_132", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1005, "dt_s": 56.67, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_134", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 265, "dt_s": 15.01, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_130", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 3121, "dt_s": 173.17, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_135", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 353, "dt_s": 20.62, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_137", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 406, "dt_s": 23.29, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_136", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 560, "dt_s": 31.41, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_138", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 576, "dt_s": 32.01, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_088", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "length_softclosed", "ct": 20387, "dt_s": 1136.34, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_141", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 601, "dt_s": 33.64, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_140", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 952, "dt_s": 54.03, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_128", "domain": "Chemistry", "gold": "A", "pred": "B", "ok": false, "fr": "stop", "ct": 6534, "dt_s": 363.38, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_143", "domain": "Physics", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 655, "dt_s": 36.8, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_133", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 4254, "dt_s": 236.73, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_139", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 2654, "dt_s": 148.52, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_144", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 900, "dt_s": 50.31, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_148", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 570, "dt_s": 31.89, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_146", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 977, "dt_s": 54.57, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_094", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "length_softclosed", "ct": 20486, "dt_s": 1141.35, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_151", "domain": "Biology", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 278, "dt_s": 15.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_142", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 4102, "dt_s": 229.25, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_149", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1858, "dt_s": 104.7, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_152", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 897, "dt_s": 50.46, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_154", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 230, "dt_s": 13.56, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_153", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 450, "dt_s": 25.84, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_150", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2284, "dt_s": 128.82, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_156", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 518, "dt_s": 29.51, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_155", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 932, "dt_s": 52.8, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_157", "domain": "Biology", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 658, "dt_s": 37.66, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_098", "domain": "Chemistry", "gold": "C", "pred": "A", "ok": false, "fr": "length_softclosed", "ct": 20484, "dt_s": 1143.84, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_159", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 629, "dt_s": 36.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_160", "domain": "Physics", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 493, "dt_s": 28.78, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_161", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 819, "dt_s": 46.6, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_163", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 606, "dt_s": 34.41, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_162", "domain": "Chemistry", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 900, "dt_s": 52.53, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_167", "domain": "Biology", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 351, "dt_s": 20.22, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_166", "domain": "Physics", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 574, "dt_s": 33.09, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_165", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 799, "dt_s": 45.86, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_169", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 663, "dt_s": 37.58, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_171", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 527, "dt_s": 29.83, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_168", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 1829, "dt_s": 103.38, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_172", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 431, "dt_s": 24.69, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_174", "domain": "Physics", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 303, "dt_s": 17.45, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_158", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 4109, "dt_s": 232.98, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_170", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2007, "dt_s": 114.78, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_108", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "length_softclosed", "ct": 20482, "dt_s": 1148.64, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_177", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 473, "dt_s": 27.34, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_175", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1199, "dt_s": 69.36, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_176", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2150, "dt_s": 122.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_173", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 2769, "dt_s": 156.84, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_181", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 380, "dt_s": 21.8, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_180", "domain": "Physics", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 1354, "dt_s": 76.77, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_115", "domain": "Chemistry", "gold": "C", "pred": "D", "ok": false, "fr": "length_softclosed", "ct": 20486, "dt_s": 1149.64, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_178", "domain": "Physics", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 2402, "dt_s": 136.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_184", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 452, "dt_s": 26.14, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_182", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 630, "dt_s": 36.6, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_120", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 20417, "dt_s": 1145.77, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_188", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 577, "dt_s": 32.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_187", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 960, "dt_s": 53.7, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_186", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1347, "dt_s": 75.31, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_191", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 547, "dt_s": 30.56, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_183", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 2045, "dt_s": 115.82, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_189", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1016, "dt_s": 57.68, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_192", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 548, "dt_s": 31.44, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_190", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 1204, "dt_s": 67.24, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_193", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 360, "dt_s": 20.42, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_195", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 399, "dt_s": 22.38, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_196", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 536, "dt_s": 29.16, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_126", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "length_softclosed", "ct": 20668, "dt_s": 1156.9, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_197", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1000, "dt_s": 52.66, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_127", "domain": "Biology", "gold": "C", "pred": "B", "ok": false, "fr": "length_softclosed", "ct": 20474, "dt_s": 1146.04, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_194", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1701, "dt_s": 87.65, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_145", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "length_softclosed", "ct": 20731, "dt_s": 1067.26, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_147", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "length_softclosed", "ct": 20835, "dt_s": 1063.42, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_164", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "length_softclosed", "ct": 20580, "dt_s": 968.41, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_179", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "length_softclosed", "ct": 20483, "dt_s": 877.03, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "gpqa_d_185", "domain": "Chemistry", "gold": "B", "pred": "C", "ok": false, "fr": "length_softclosed", "ct": 20486, "dt_s": 828.89, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
+{"id": "gpqa_d_002", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 169, "think_chars": 222, "dt_s": 7.89, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_005", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 448, "think_chars": 314, "dt_s": 20.35, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_000", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 452, "think_chars": 313, "dt_s": 20.66, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_003", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 496, "think_chars": 953, "dt_s": 22.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_001", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 510, "think_chars": 517, "dt_s": 23.46, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_006", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 445, "think_chars": 207, "dt_s": 20.49, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_004", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 776, "think_chars": 978, "dt_s": 35.73, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_009", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 579, "think_chars": 854, "dt_s": 26.66, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_011", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 538, "think_chars": 347, "dt_s": 24.66, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_013", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 560, "think_chars": 2137, "dt_s": 25.53, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_007", "domain": "Biology", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1198, "think_chars": 2645, "dt_s": 55.08, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_014", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 500, "think_chars": 448, "dt_s": 22.91, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_016", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 517, "think_chars": 735, "dt_s": 23.63, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_015", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 672, "think_chars": 1071, "dt_s": 30.87, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_019", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 306, "think_chars": 647, "dt_s": 14.21, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_020", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 580, "think_chars": 775, "dt_s": 26.74, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_021", "domain": "Chemistry", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 345, "think_chars": 387, "dt_s": 17.43, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_018", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1408, "think_chars": 3039, "dt_s": 66.43, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_017", "domain": "Physics", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 2286, "think_chars": 5517, "dt_s": 117.52, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_022", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 3099, "think_chars": 7098, "dt_s": 152.47, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_023", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 4130, "think_chars": 11184, "dt_s": 201.95, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_026", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 340, "think_chars": 977, "dt_s": 16.58, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_027", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1830, "think_chars": 4913, "dt_s": 87.75, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_025", "domain": "Chemistry", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 3600, "think_chars": 7513, "dt_s": 173.06, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_029", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 254, "think_chars": 635, "dt_s": 14.33, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_028", "domain": "Biology", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1575, "think_chars": 3889, "dt_s": 78.2, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_030", "domain": "Chemistry", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 1669, "think_chars": 3891, "dt_s": 81.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_031", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 4896, "think_chars": 9404, "dt_s": 238.87, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_033", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 5329, "think_chars": 13723, "dt_s": 270.38, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_034", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1038, "think_chars": 1705, "dt_s": 52.82, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_035", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 5103, "think_chars": 13569, "dt_s": 240.81, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_036", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1378, "think_chars": 3421, "dt_s": 64.99, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_039", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 276, "think_chars": 928, "dt_s": 14.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_038", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 412, "think_chars": 236, "dt_s": 20.89, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_040", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 282, "think_chars": 167, "dt_s": 14.56, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_041", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 271, "think_chars": 276, "dt_s": 13.94, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_043", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 755, "think_chars": 1822, "dt_s": 37.74, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_044", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1577, "think_chars": 2779, "dt_s": 77.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_045", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1055, "think_chars": 2199, "dt_s": 51.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_042", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2291, "think_chars": 4670, "dt_s": 112.68, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_046", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 691, "think_chars": 365, "dt_s": 33.67, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_049", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 206, "think_chars": 140, "dt_s": 9.69, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_051", "domain": "Physics", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 673, "think_chars": 676, "dt_s": 31.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_050", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1192, "think_chars": 2319, "dt_s": 55.94, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_052", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2059, "think_chars": 4191, "dt_s": 95.18, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_054", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 287, "think_chars": 320, "dt_s": 13.61, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_053", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 3059, "think_chars": 5467, "dt_s": 142.26, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_048", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 4698, "think_chars": 12015, "dt_s": 219.7, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_057", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 202, "think_chars": 440, "dt_s": 9.65, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_058", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 534, "think_chars": 400, "dt_s": 25.51, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_055", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1871, "think_chars": 4694, "dt_s": 88.6, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_060", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 496, "think_chars": 971, "dt_s": 23.67, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_059", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1695, "think_chars": 2731, "dt_s": 80.6, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_056", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 2902, "think_chars": 4885, "dt_s": 139.68, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_047", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 8495, "think_chars": 26785, "dt_s": 408.36, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_062", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1680, "think_chars": 2359, "dt_s": 93.83, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_066", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 176, "think_chars": 183, "dt_s": 10.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_061", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 3098, "think_chars": 7727, "dt_s": 164.93, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_065", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 555, "think_chars": 1791, "dt_s": 31.57, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_067", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 822, "think_chars": 1841, "dt_s": 46.49, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_070", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 241, "think_chars": 214, "dt_s": 15.04, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_063", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 3987, "think_chars": 7194, "dt_s": 224.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_068", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2711, "think_chars": 5075, "dt_s": 150.6, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_072", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 519, "think_chars": 448, "dt_s": 28.03, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_074", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 919, "think_chars": 1716, "dt_s": 53.94, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_073", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1047, "think_chars": 1590, "dt_s": 61.27, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_076", "domain": "Chemistry", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 770, "think_chars": 1569, "dt_s": 44.9, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_077", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 446, "think_chars": 208, "dt_s": 24.93, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_075", "domain": "Biology", "gold": "D", "pred": "A", "ok": false, "fr": "stop", "ct": 1904, "think_chars": 7706, "dt_s": 106.1, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_078", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2032, "think_chars": 3070, "dt_s": 114.84, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_080", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1325, "think_chars": 2885, "dt_s": 78.49, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_079", "domain": "Biology", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 5673, "think_chars": 10057, "dt_s": 324.84, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_082", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 590, "think_chars": 828, "dt_s": 35.34, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_083", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 262, "think_chars": 825, "dt_s": 14.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_084", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 704, "think_chars": 760, "dt_s": 38.52, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_085", "domain": "Chemistry", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 1440, "think_chars": 3247, "dt_s": 82.41, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_086", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 1441, "think_chars": 3331, "dt_s": 85.89, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_087", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 249, "think_chars": 583, "dt_s": 13.4, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_089", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 4410, "think_chars": 12066, "dt_s": 254.31, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_088", "domain": "Chemistry", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 6120, "think_chars": 15570, "dt_s": 351.65, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_090", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 1870, "think_chars": 5983, "dt_s": 107.77, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_091", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1392, "think_chars": 1919, "dt_s": 80.47, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_092", "domain": "Biology", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 2164, "think_chars": 4963, "dt_s": 123.59, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_095", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1273, "think_chars": 1403, "dt_s": 60.03, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_096", "domain": "Biology", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 776, "think_chars": 1961, "dt_s": 35.84, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_099", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1359, "think_chars": 3751, "dt_s": 61.76, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_098", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 2902, "think_chars": 6051, "dt_s": 133.03, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_101", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 2113, "think_chars": 6894, "dt_s": 105.26, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_103", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 304, "think_chars": 206, "dt_s": 14.95, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_104", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1041, "think_chars": 1984, "dt_s": 51.55, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_105", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 932, "think_chars": 2128, "dt_s": 44.98, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_106", "domain": "Biology", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 443, "think_chars": 552, "dt_s": 21.73, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_107", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 875, "think_chars": 1249, "dt_s": 47.04, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_102", "domain": "Chemistry", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 7401, "think_chars": 21175, "dt_s": 367.33, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_108", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 4282, "think_chars": 8221, "dt_s": 212.39, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_109", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 3489, "think_chars": 7902, "dt_s": 171.86, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_111", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2361, "think_chars": 2681, "dt_s": 116.92, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_112", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 739, "think_chars": 1257, "dt_s": 35.9, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_110", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 6125, "think_chars": 14004, "dt_s": 300.71, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_113", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2913, "think_chars": 7582, "dt_s": 142.64, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_116", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 516, "think_chars": 766, "dt_s": 25.27, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_117", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 717, "think_chars": 1448, "dt_s": 35.95, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_119", "domain": "Physics", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 288, "think_chars": 152, "dt_s": 14.12, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_118", "domain": "Chemistry", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 4007, "think_chars": 8888, "dt_s": 195.98, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_120", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 4314, "think_chars": 9167, "dt_s": 210.92, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_122", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 294, "think_chars": 287, "dt_s": 14.48, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_121", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2044, "think_chars": 3638, "dt_s": 100.83, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_123", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1084, "think_chars": 1740, "dt_s": 54.15, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_124", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 520, "think_chars": 663, "dt_s": 25.71, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_125", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1594, "think_chars": 4115, "dt_s": 77.8, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_128", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2005, "think_chars": 4039, "dt_s": 104.9, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_129", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 587, "think_chars": 783, "dt_s": 29.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_131", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 1945, "think_chars": 5569, "dt_s": 96.04, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_130", "domain": "Chemistry", "gold": "A", "pred": "B", "ok": false, "fr": "stop", "ct": 2506, "think_chars": 6928, "dt_s": 123.64, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_133", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 787, "think_chars": 1260, "dt_s": 38.69, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_134", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 682, "think_chars": 1134, "dt_s": 33.7, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_135", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 344, "think_chars": 828, "dt_s": 17.02, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_136", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 386, "think_chars": 175, "dt_s": 20.08, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_137", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 270, "think_chars": 749, "dt_s": 13.4, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_138", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 786, "think_chars": 1240, "dt_s": 39.08, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_139", "domain": "Chemistry", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 1760, "think_chars": 3918, "dt_s": 86.67, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_115", "domain": "Chemistry", "gold": "C", "pred": "D", "ok": false, "fr": "stop", "ct": 20778, "think_chars": 55832, "dt_s": 1029.57, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_140", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1095, "think_chars": 2613, "dt_s": 54.72, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_141", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 357, "think_chars": 382, "dt_s": 17.84, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_143", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 228, "think_chars": 368, "dt_s": 11.36, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_144", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1511, "think_chars": 2966, "dt_s": 75.11, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_142", "domain": "Chemistry", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 3018, "think_chars": 6996, "dt_s": 150.12, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_146", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1146, "think_chars": 1264, "dt_s": 53.81, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_147", "domain": "Chemistry", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 1271, "think_chars": 2085, "dt_s": 64.25, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_148", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1651, "think_chars": 5514, "dt_s": 81.08, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_145", "domain": "Chemistry", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 7520, "think_chars": 21415, "dt_s": 370.55, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_151", "domain": "Biology", "gold": "B", "pred": "C", "ok": false, "fr": "stop", "ct": 231, "think_chars": 632, "dt_s": 11.66, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_150", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 2394, "think_chars": 3127, "dt_s": 119.79, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_152", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 488, "think_chars": 580, "dt_s": 24.15, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_153", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 263, "think_chars": 324, "dt_s": 13.09, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_154", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 355, "think_chars": 341, "dt_s": 17.71, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_156", "domain": "Biology", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 334, "think_chars": 284, "dt_s": 16.58, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_157", "domain": "Biology", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 663, "think_chars": 1778, "dt_s": 32.73, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_155", "domain": "Chemistry", "gold": "D", "pred": "B", "ok": false, "fr": "stop", "ct": 4230, "think_chars": 12550, "dt_s": 209.84, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_159", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 630, "think_chars": 569, "dt_s": 34.98, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_158", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 3655, "think_chars": 5647, "dt_s": 185.5, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_160", "domain": "Physics", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 658, "think_chars": 1897, "dt_s": 33.87, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_161", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1731, "think_chars": 2649, "dt_s": 86.94, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_163", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 625, "think_chars": 804, "dt_s": 30.96, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_162", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1974, "think_chars": 3238, "dt_s": 97.9, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_165", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 730, "think_chars": 1106, "dt_s": 36.36, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_166", "domain": "Physics", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 93, "think_chars": 320, "dt_s": 4.86, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_167", "domain": "Biology", "gold": "B", "pred": "D", "ok": false, "fr": "stop", "ct": 337, "think_chars": 1057, "dt_s": 24.2, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_164", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 1756, "think_chars": 6083, "dt_s": 94.53, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_170", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 1787, "think_chars": 4933, "dt_s": 87.58, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_171", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1333, "think_chars": 2593, "dt_s": 65.24, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_172", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 323, "think_chars": 123, "dt_s": 15.92, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_174", "domain": "Physics", "gold": "B", "pred": "A", "ok": false, "fr": "stop", "ct": 429, "think_chars": 754, "dt_s": 21.91, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_173", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 1038, "think_chars": 1684, "dt_s": 51.61, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_176", "domain": "Physics", "gold": "A", "pred": "C", "ok": false, "fr": "stop", "ct": 149, "think_chars": 210, "dt_s": 7.44, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_177", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 353, "think_chars": 140, "dt_s": 17.39, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_169", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 4531, "think_chars": 8519, "dt_s": 222.86, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_178", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1857, "think_chars": 3747, "dt_s": 90.93, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_179", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 1358, "think_chars": 1762, "dt_s": 66.61, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_181", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 167, "think_chars": 392, "dt_s": 9.2, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_182", "domain": "Chemistry", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 266, "think_chars": 494, "dt_s": 14.03, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_184", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 302, "think_chars": 602, "dt_s": 14.85, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_175", "domain": "Physics", "gold": "C", "pred": "C", "ok": true, "fr": "stop", "ct": 3751, "think_chars": 5164, "dt_s": 184.59, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_183", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 4790, "think_chars": 11474, "dt_s": 233.89, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_187", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 900, "think_chars": 704, "dt_s": 43.49, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_189", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 439, "think_chars": 763, "dt_s": 21.35, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_190", "domain": "Chemistry", "gold": "C", "pred": "A", "ok": false, "fr": "stop", "ct": 819, "think_chars": 1738, "dt_s": 39.88, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_191", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1329, "think_chars": 4253, "dt_s": 65.75, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_192", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1154, "think_chars": 2234, "dt_s": 55.71, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_193", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 557, "think_chars": 358, "dt_s": 26.92, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_194", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 5084, "think_chars": 11585, "dt_s": 248.05, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_010", "domain": "Biology", "gold": "D", "pred": "C", "ok": false, "fr": "stop", "ct": 839, "think_chars": 2968, "dt_s": 40.1, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_024", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 856, "think_chars": 1443, "dt_s": 40.98, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_064", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "stop", "ct": 578, "think_chars": 495, "dt_s": 27.43, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_032", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 1891, "think_chars": 5066, "dt_s": 91.09, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_037", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 5204, "think_chars": 12753, "dt_s": 256.33, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_093", "domain": "Chemistry", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 5012, "think_chars": 11485, "dt_s": 241.83, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_012", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 13454, "think_chars": 37303, "dt_s": 654.28, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_008", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "length", "ct": 32768, "think_chars": 77323, "dt_s": 1583.5, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_069", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "length", "ct": 32768, "think_chars": 83475, "dt_s": 1585.18, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_071", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "length", "ct": 32768, "think_chars": 94296, "dt_s": 1587.33, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_100", "domain": "Chemistry", "gold": "C", "pred": "B", "ok": false, "fr": "stop", "ct": 1749, "think_chars": 4997, "dt_s": 87.31, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_081", "domain": "Chemistry", "gold": "A", "pred": "B", "ok": false, "fr": "length", "ct": 32768, "think_chars": 130778, "dt_s": 1588.13, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_132", "domain": "Chemistry", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 1039, "think_chars": 690, "dt_s": 51.88, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_114", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 2326, "think_chars": 4776, "dt_s": 117.11, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_168", "domain": "Physics", "gold": "A", "pred": "A", "ok": true, "fr": "stop", "ct": 3964, "think_chars": 11910, "dt_s": 195.62, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_180", "domain": "Physics", "gold": "A", "pred": "D", "ok": false, "fr": "stop", "ct": 935, "think_chars": 1926, "dt_s": 45.86, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_094", "domain": "Chemistry", "gold": "A", "pred": "C", "ok": false, "fr": "length", "ct": 32768, "think_chars": 83929, "dt_s": 1597.52, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_097", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "length", "ct": 32768, "think_chars": 77613, "dt_s": 1601.28, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_126", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "length", "ct": 32768, "think_chars": 78089, "dt_s": 1607.47, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_127", "domain": "Biology", "gold": "C", "pred": "B", "ok": false, "fr": "length", "ct": 32768, "think_chars": 84647, "dt_s": 1607.88, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_195", "domain": "Physics", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 488, "think_chars": 829, "dt_s": 24.45, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_197", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 569, "think_chars": 376, "dt_s": 26.39, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_196", "domain": "Chemistry", "gold": "D", "pred": "D", "ok": true, "fr": "stop", "ct": 982, "think_chars": 1514, "dt_s": 44.96, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_149", "domain": "Chemistry", "gold": "A", "pred": "B", "ok": false, "fr": "length", "ct": 32768, "think_chars": 85956, "dt_s": 1602.96, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_185", "domain": "Chemistry", "gold": "B", "pred": "B", "ok": true, "fr": "length", "ct": 32768, "think_chars": 70822, "dt_s": 1549.6, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_186", "domain": "Physics", "gold": "D", "pred": "C", "ok": false, "fr": "length", "ct": 32768, "think_chars": 98505, "dt_s": 1517.93, "node_tag": "spark2_vllm"}
+{"id": "gpqa_d_188", "domain": "Physics", "gold": "B", "pred": "B", "ok": true, "fr": "length", "ct": 32768, "think_chars": 134952, "dt_s": 1479.72, "node_tag": "spark2_vllm"}
