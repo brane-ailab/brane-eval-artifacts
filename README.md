@@ -41,6 +41,10 @@ Multi-turn workspace and tool-use evaluations are isolated below on **Business B
 | :--- | :---: | :---: | :---: | :--- |
 | **Business Bench — Desk (Doc & Scan Split, N=36 of 187) — Strict Task Pass** *(25/36 Scanned)* | **55.56%** *(20/36)* | **58.33%** *(21/36)* | **+2.78%p** *(0 false-veto regressions)* | `raw_business_bench_desk_doc36_v12c_35b_spark_vision_cleanroom.json` (`0cf16f3d299f`) |
 | **Business Bench — Desk (Doc & Scan Split, N=36 of 187) — Rubric Check Pass** *(266 Frozen-v7 Checks)* | **76.32%** *(203/266)* | **80.08%** *(213/266)* | **+3.76%p** *(+10 net rubric checks)* | `raw_business_bench_desk_doc36_v12c_35b_spark_vision_cleanroom.json` (`0cf16f3d299f`) |
+| **Business Bench — Desk (Office & Ops Split, N=151 of 187) — Strict Task Pass** | **38.41%** *(58/151)* | **47.68%** *(72/151)* | **+9.27%p** *(0 false-veto regressions)* | `raw_business_bench_desk_ops151_v12c_35b_spark_vision_cleanroom.json` (`fb308f138351`) |
+| **Business Bench — Desk (Office & Ops Split, N=151 of 187) — Rubric Check Pass** *(1001 Frozen-v7 Checks)* | **65.63%** *(657/1001)* | **73.33%** *(734/1001)* | **+7.69%p** *(+77 net rubric checks)* | `raw_business_bench_desk_ops151_v12c_35b_spark_vision_cleanroom.json` (`fb308f138351`) |
+| **Business Bench — Desk (Full Track Total, N=187/187) — Strict Task Pass** | **41.71%** *(78/187)* | **49.73%** *(93/187)* | **+8.02%p** *(0 false-veto regressions)* | Combined `doc36` + `ops151` (`187/187`) |
+| **Business Bench — Desk (Full Track Total, N=187/187) — Rubric Check Pass** *(1267 Frozen-v7 Checks)* | **67.88%** *(860/1267)* | **74.74%** *(947/1267)* | **+6.87%p** *(+87 net rubric checks)* | Combined `doc36` + `ops151` (`187/187`) |
 
 *(Benchmark provenance note: `Business Bench — Desk` comprises `187` desk tasks total with planted ground-truth & executable `frozen-v7` acceptance checks, partitioned without overlap into the `36`-task Document & Scanned PDF split [`25/36` scanned visual inputs] and the `151`-task Office, Spreadsheet & Operations split. It is an open, reproducible benchmark distinct from proprietary Artificial Analysis `AA-Briefcase` / `GDPval` suites.)*
 
@@ -54,7 +58,6 @@ Multi-turn workspace and tool-use evaluations are isolated below on **Business B
 
 To prevent cherry-picking or partial-denominator reporting, the following full-suite runs are executing under frozen protocols and are committed with raw logs & SHA-256 digests only upon 100% completion:
 - **Section 1A Zero-Truncation Refresh (`HMMT Feb 2025`, `GPQA Diamond`, `LiveBench`, `LiveCodeBench v6`, `HLE-Diamond` at 32K–64K, `pp=0.15`, `T=0.0`)**
-- **Business Bench — Desk (`151/151` Office, Spreadsheet & Operations Split → Full `187/187` Desk Track Completion, `Spark vLLM` + LibreOffice `bench-recalc` + Clean-Room Critic v5)**
 - **Terminal-Bench 4.1 & Terminal-Bench Science (frozen `Brane Harness v6.2` full-suite & matched `Cell A` baseline runs)**
 
 ## 3. Standalone Cryptographic Verification

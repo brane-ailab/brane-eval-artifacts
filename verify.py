@@ -13,6 +13,12 @@ EXPECTED = [
     "bytes": 25901
   },
   {
+    "path": "artifacts/spark-35b-v1.2c/raw_business_bench_desk_ops151_v12c_35b_spark_vision_cleanroom.json",
+    "sha256": "fb308f138351fb16e448f7785dddb50c8959c3066c2c338098b7c461d8016388",
+    "rows": 151,
+    "bytes": 67995
+  },
+  {
     "path": "artifacts/spark-35b-v1.2c/raw_gpqa_diamond198_v12c_35b_spark.jsonl",
     "sha256": "8f29351fdf7f0b738c4417315a00b3ac2443d3bbcb8e9a6e706d28bda650bc65",
     "rows": 198,
