@@ -7,10 +7,10 @@ ROOT = Path(__file__).resolve().parent
 
 EXPECTED = [
   {
-    "path": "artifacts/spark-35b-v1.2c/raw_gdppdf_full36_v12c_35b_spark_vision_cleanroom.json",
-    "sha256": "531008ff22e9e61fa20f3d3d92c488a41a229320a3e3a3408cd7d249006c3fdd",
+    "path": "artifacts/spark-35b-v1.2c/raw_business_bench_desk_doc36_v12c_35b_spark_vision_cleanroom.json",
+    "sha256": "0cf16f3d299ffe8cec772eb497b01b43928dee8ca9bc0710737437310a3c8966",
     "rows": 36,
-    "bytes": 27955
+    "bytes": 25901
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_gpqa_diamond198_v12c_35b_spark.jsonl",
@@ -20,9 +20,9 @@ EXPECTED = [
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_hle_diamond100_v12c_35b_spark.jsonl",
-    "sha256": "c2fa6236bd118755d54a258129f78a493a7002ace3ee1fe393b7c88db20381ac",
+    "sha256": "c5651c35f1defb079887940d69a5da07d9516be8327ed8ef0bdfba171d5dbc4b",
     "rows": 100,
-    "bytes": 27588
+    "bytes": 27722
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_hmmt25_30_v12c_35b_spark.jsonl",
@@ -94,6 +94,9 @@ def summarize(rel: str, p: Path) -> str:
         for r in rows:
             s = r.get("suite", "?")
             suites[s] = suites.get(s, 0) + 1
+        if all("ok" in r for r in rows):
+            ok = sum(1 for r in rows if r.get("ok"))
+            return f"{ok}/{n} ({100*ok/n:.2f}%) across {suites}"
         return f"{n} full rows ({suites}, raw unedited completions)"
     return f"{n} rows"
 
