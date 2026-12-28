@@ -26,9 +26,9 @@ EXPECTED = [
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_hmmt25_30_v12c_35b_spark.jsonl",
-    "sha256": "00a1c0312a5afc212d6d38620fbf557f06e0f3ba77018b447a62fbf8d36ce887",
+    "sha256": "4f535ed1b87efab43f3b91dcc96dcf366965d7281da1caaaab8678a3b5cea681",
     "rows": 30,
-    "bytes": 6493
+    "bytes": 5555
   },
   {
     "path": "artifacts/spark-35b-v1.2c/raw_lcb_v6_full175_v12c_35b_spark.jsonl",

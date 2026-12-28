@@ -1,30 +1,30 @@
-{"id": "hmmt25_28", "sub": "hmmt25", "hardness_rank": 9, "gold": "\\sqrt{6}", "pred": "\\sqrt{6}", "ok": true, "fr": "stop", "ct": 3467, "dt_s": 191.98, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_9", "sub": "hmmt25", "hardness_rank": 10, "gold": "1037", "pred": "1037", "ok": true, "fr": "stop", "ct": 8621, "dt_s": 473.89, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_16", "sub": "hmmt25", "hardness_rank": 7, "gold": "6300", "pred": "10625", "ok": false, "fr": "stop", "ct": 6952, "dt_s": 397.5, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_8", "sub": "hmmt25", "hardness_rank": 9, "gold": "1-\\frac{2}{\\pi}", "pred": "1-\\dfrac{2}{\\pi}", "ok": true, "fr": "stop", "ct": 15562, "dt_s": 875.92, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_18", "sub": "hmmt25", "hardness_rank": 9, "gold": "\\frac{2025}{101}", "pred": "\\frac{41105475}{20503}", "ok": false, "fr": "stop", "ct": 17678, "dt_s": 995.68, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_29", "sub": "hmmt25", "hardness_rank": 10, "gold": "14+4\\sqrt{37}", "pred": "**48**", "ok": false, "fr": "length_softclosed", "ct": 28676, "dt_s": 1600.1, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_26", "sub": "hmmt25", "hardness_rank": 7, "gold": "9\\sqrt{15}", "pred": "9\\sqrt{15}", "ok": true, "fr": "stop", "ct": 17051, "dt_s": 974.2, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_15", "sub": "hmmt25", "hardness_rank": 6, "gold": "200", "pred": "120", "ok": false, "fr": "stop", "ct": 3051, "dt_s": 181.58, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_19", "sub": "hmmt25", "hardness_rank": 10, "gold": "\\frac{4}{9}", "pred": "\\frac{1}{3}", "ok": false, "fr": "length_softclosed", "ct": 28682, "dt_s": 1613.86, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_27", "sub": "hmmt25", "hardness_rank": 8, "gold": "\\frac{7}{18}", "pred": "\\dfrac{7}{18}", "ok": true, "fr": "stop", "ct": 22341, "dt_s": 1264.71, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_14", "sub": "hmmt25", "hardness_rank": 5, "gold": "2304", "pred": "341", "ok": false, "fr": "stop", "ct": 4595, "dt_s": 252.4, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_25", "sub": "hmmt25", "hardness_rank": 6, "gold": "\\sqrt{23}-2 \\sqrt{3}", "pred": "\\sqrt{23}-2\\sqrt{3}", "ok": true, "fr": "stop", "ct": 8872, "dt_s": 487.84, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_7", "sub": "hmmt25", "hardness_rank": 8, "gold": "\\frac{9 \\sqrt{23}}{23}", "pred": "\\frac{9\\sqrt{23}}{23}", "ok": true, "fr": "stop", "ct": 23971, "dt_s": 1332.41, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_4", "sub": "hmmt25", "hardness_rank": 5, "gold": "-984", "pred": "-984", "ok": true, "fr": "stop", "ct": 6595, "dt_s": 346.92, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_17", "sub": "hmmt25", "hardness_rank": 8, "gold": "2^{25} \\cdot 26!", "pred": "15 \\cdot 26!", "ok": false, "fr": "length_softclosed", "ct": 28683, "dt_s": 1556.43, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_24", "sub": "hmmt25", "hardness_rank": 5, "gold": "20", "pred": "20", "ok": true, "fr": "stop", "ct": 12686, "dt_s": 640.61, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_5", "sub": "hmmt25", "hardness_rank": 6, "gold": "890", "pred": "890", "ok": true, "fr": "stop", "ct": 13090, "dt_s": 657.55, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_6", "sub": "hmmt25", "hardness_rank": 7, "gold": "\\frac{1311}{2017}", "pred": "0", "ok": false, "fr": "length_softclosed", "ct": 28628, "dt_s": 1343.35, "single_host": "192.168.1.81:8000", "err": ""}
-{"id": "hmmt25_21", "sub": "hmmt25", "hardness_rank": 2, "gold": "26", "pred": "26", "ok": true, "fr": "stop", "ct": 716, "dt_s": 38.0, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_1", "sub": "hmmt25", "hardness_rank": 2, "gold": "103", "pred": "103", "ok": true, "fr": "stop", "ct": 1037, "dt_s": 55.12, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_2", "sub": "hmmt25", "hardness_rank": 3, "gold": "3375", "pred": "3375", "ok": true, "fr": "stop", "ct": 1123, "dt_s": 60.2, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_11", "sub": "hmmt25", "hardness_rank": 2, "gold": "56", "pred": "144", "ok": false, "fr": "stop", "ct": 4280, "dt_s": 227.94, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_3", "sub": "hmmt25", "hardness_rank": 4, "gold": "\\frac{1}{576}", "pred": "\\dfrac{1}{576}", "ok": true, "fr": "stop", "ct": 2307, "dt_s": 123.08, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_22", "sub": "hmmt25", "hardness_rank": 3, "gold": "63", "pred": "63", "ok": true, "fr": "stop", "ct": 4027, "dt_s": 214.16, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_12", "sub": "hmmt25", "hardness_rank": 3, "gold": "29", "pred": "29", "ok": true, "fr": "stop", "ct": 5615, "dt_s": 297.24, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_23", "sub": "hmmt25", "hardness_rank": 4, "gold": "8\\sqrt{10}", "pred": "8\\sqrt{10}", "ok": true, "fr": "stop", "ct": 3043, "dt_s": 157.61, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_10", "sub": "hmmt25", "hardness_rank": 1, "gold": "\\frac{-1+\\sqrt{17}}{2}, \\frac{-1-\\sqrt{17}}{2}", "pred": "-3, 18", "ok": false, "fr": "length_softclosed", "ct": 28679, "dt_s": 1358.85, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_20", "sub": "hmmt25", "hardness_rank": 1, "gold": "\\frac{448}{3}", "pred": "**45**", "ok": false, "fr": "length_softclosed", "ct": 28677, "dt_s": 1353.41, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_30", "sub": "hmmt25", "hardness_rank": 1, "gold": "\\sqrt{\\frac{95}{24}}", "pred": "\\frac{165}{\\sqrt{146}}", "ok": false, "fr": "length_softclosed", "ct": 28689, "dt_s": 1344.36, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
-{"id": "hmmt25_13", "sub": "hmmt25", "hardness_rank": 4, "gold": "105", "pred": "444", "ok": false, "fr": "length_softclosed", "ct": 28676, "dt_s": 1259.49, "single_host": "192.168.1.81:8000", "node_tag": "spark1_vllm", "err": ""}
+{"id": "hmmt25_1", "sub": "hmmt25", "gold": "103", "pred": "103", "ok": true, "fr": "stop", "ct": 1950, "think_chars": 2830, "dt_s": 81.2, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_2", "sub": "hmmt25", "gold": "3375", "pred": "3375", "ok": true, "fr": "stop", "ct": 2139, "think_chars": 2636, "dt_s": 89.13, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_4", "sub": "hmmt25", "gold": "-984", "pred": "-984", "ok": true, "fr": "stop", "ct": 2451, "think_chars": 3392, "dt_s": 102.26, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_9", "sub": "hmmt25", "gold": "1037", "pred": "1037", "ok": true, "fr": "stop", "ct": 3004, "think_chars": 4901, "dt_s": 126.55, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_5", "sub": "hmmt25", "gold": "890", "pred": "9000", "ok": false, "fr": "stop", "ct": 7578, "think_chars": 12812, "dt_s": 318.22, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_3", "sub": "hmmt25", "gold": "\\frac{1}{576}", "pred": "\\dfrac{1}{576}", "ok": true, "fr": "stop", "ct": 9549, "think_chars": 17372, "dt_s": 402.42, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_6", "sub": "hmmt25", "gold": "\\frac{1311}{2017}", "pred": "\\frac{1311}{2017}", "ok": true, "fr": "stop", "ct": 11807, "think_chars": 19979, "dt_s": 499.32, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_12", "sub": "hmmt25", "gold": "29", "pred": "29", "ok": true, "fr": "stop", "ct": 4068, "think_chars": 9662, "dt_s": 176.24, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_11", "sub": "hmmt25", "gold": "56", "pred": "8", "ok": false, "fr": "stop", "ct": 6057, "think_chars": 12830, "dt_s": 261.29, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_7", "sub": "hmmt25", "gold": "\\frac{9 \\sqrt{23}}{23}", "pred": "\\frac{9\\sqrt{23}}{23}", "ok": true, "fr": "stop", "ct": 18399, "think_chars": 26755, "dt_s": 793.23, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_15", "sub": "hmmt25", "gold": "200", "pred": "**120**", "ok": false, "fr": "stop", "ct": 12141, "think_chars": 25056, "dt_s": 533.76, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_16", "sub": "hmmt25", "gold": "6300", "pred": "13300", "ok": false, "fr": "stop", "ct": 17336, "think_chars": 32585, "dt_s": 767.88, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_10", "sub": "hmmt25", "gold": "\\frac{-1+\\sqrt{17}}{2}, \\frac{-1-\\sqrt{17}}{2}", "pred": "\\dfrac{-1+\\sqrt{17}}{2},\\ \\dfrac{-1-\\sqrt{17}}{2}", "ok": true, "fr": "stop", "ct": 39993, "think_chars": 67829, "dt_s": 1759.52, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_18", "sub": "hmmt25", "gold": "\\frac{2025}{101}", "pred": "\\frac{2025}{101}", "ok": true, "fr": "stop", "ct": 17458, "think_chars": 35989, "dt_s": 746.94, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_17", "sub": "hmmt25", "gold": "2^{25} \\cdot 26!", "pred": "13532215908553332190020108288000000", "ok": true, "fr": "stop", "ct": 41446, "think_chars": 95970, "dt_s": 1674.71, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_21", "sub": "hmmt25", "gold": "26", "pred": "26", "ok": true, "fr": "stop", "ct": 852, "think_chars": 714, "dt_s": 35.59, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_22", "sub": "hmmt25", "gold": "63", "pred": "63", "ok": true, "fr": "stop", "ct": 11447, "think_chars": 28446, "dt_s": 496.4, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_23", "sub": "hmmt25", "gold": "8\\sqrt{10}", "pred": "8\\sqrt{10}", "ok": true, "fr": "stop", "ct": 2226, "think_chars": 2721, "dt_s": 98.34, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_14", "sub": "hmmt25", "gold": "2304", "pred": "241", "ok": false, "fr": "stop", "ct": 14735, "think_chars": 25576, "dt_s": 639.57, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_25", "sub": "hmmt25", "gold": "\\sqrt{23}-2 \\sqrt{3}", "pred": "\\sqrt{23}-2\\sqrt3", "ok": true, "fr": "stop", "ct": 7859, "think_chars": 13204, "dt_s": 346.22, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_26", "sub": "hmmt25", "gold": "9\\sqrt{15}", "pred": "9\\sqrt{15}", "ok": true, "fr": "stop", "ct": 7080, "think_chars": 10772, "dt_s": 314.7, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_27", "sub": "hmmt25", "gold": "\\frac{7}{18}", "pred": "\\dfrac{7}{18}", "ok": true, "fr": "stop", "ct": 16566, "think_chars": 23952, "dt_s": 737.67, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_28", "sub": "hmmt25", "gold": "\\sqrt{6}", "pred": "\\sqrt{6}", "ok": true, "fr": "stop", "ct": 7440, "think_chars": 13605, "dt_s": 331.42, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_29", "sub": "hmmt25", "gold": "14+4\\sqrt{37}", "pred": "17+\\sqrt{481}", "ok": false, "fr": "stop", "ct": 7782, "think_chars": 13077, "dt_s": 347.2, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_13", "sub": "hmmt25", "gold": "105", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 253676, "dt_s": 2898.87, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_8", "sub": "hmmt25", "gold": "1-\\frac{2}{\\pi}", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 69152, "dt_s": 2898.98, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_19", "sub": "hmmt25", "gold": "\\frac{4}{9}", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 191475, "dt_s": 2898.98, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_20", "sub": "hmmt25", "gold": "\\frac{448}{3}", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 238237, "dt_s": 2898.98, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_24", "sub": "hmmt25", "gold": "20", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 113735, "dt_s": 2773.85, "node_tag": "spark2_vllm"}
+{"id": "hmmt25_30", "sub": "hmmt25", "gold": "\\sqrt{\\frac{95}{24}}", "pred": "", "ok": false, "fr": "length", "ct": 65536, "think_chars": 128129, "dt_s": 2367.03, "node_tag": "spark2_vllm"}

@@ -26,7 +26,7 @@ Every **Brane Spark** figure below is evaluated directly against the raw `vLLM` 
 | **GPQA Diamond** *(N=198, Physics 87.2%)* | **74.24%** *(147/198)* | Qwen4-35B: 74.2%* · DeepSeek V4.1: 88.4% | `raw_gpqa_diamond198_v12c_35b_spark.jsonl` (`8f29351fdf7f`) |
 | **AA-Omniscience — Non-Hallucination** *(N=300)* | **80.00%** *(240/300)* | Qwen4-35B: ~19%** · GLM-5.3: 61.1% · DS V4.1: 35.8% | `raw_omniscience_v11_300_v12c_35b_spark.jsonl` (`745518e3e4c9`) |
 | **AA-Omniscience — Net Score** *(Correct − Incorrect)* | **-4.00%** *(48C / 60I / 192A)* | Qwen4-35B: -62.1% · DeepSeek V4.1: -12.4% | `raw_omniscience_v11_300_v12c_35b_spark.jsonl` (`745518e3e4c9`) |
-| **HMMT Feb 2025** *(N=30, Olympiad Math)* | **56.67%** *(17/30)* | — | `raw_hmmt25_30_v12c_35b_spark.jsonl` (`00a1c0312a5a`) |
+| **HMMT Feb 2025** *(N=30, Olympiad Math)* | **60.00%** *(18/30)* | — | `raw_hmmt25_30_v12c_35b_spark.jsonl` (`4f535ed1b87e`) |
 | **SciCode — Chained Substeps** *(49 Evaluated)* | **59.18%** *(29/49)* | *(AA reports Main-Problem unit below)* | `raw_scicode_dev50_chained_v12c_35b_spark.jsonl` (`9003b100eddd`) |
 | **SciCode — Main Problems** *(15 Main, Chained)* | **40.00%** *(6/15)* | Qwen4-35B: 38.0% · DeepSeek V4.1: 46.5% | `raw_scicode_dev50_chained_v12c_35b_spark.jsonl` (`9003b100eddd`) |
 | **LiveCodeBench v6** *(N=175, 22K–32K Budget)* | **44.57%** *(78/175)* | Qwen4-35B: 36.6%† · DeepSeek V4.1: 49.5% | `raw_lcb_v6_full175_v12c_35b_spark.jsonl` (`2c8a4cd5828d`) |
